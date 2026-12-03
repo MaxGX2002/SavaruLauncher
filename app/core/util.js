@@ -110,6 +110,29 @@ function unzip(buf) {
   return entries;
 }
 
+// Reads only the wanted entries of a zip on disk (central directory + those entries), so scanning hundreds of
+// mod jars for a few lang files does not read gigabytes. Same limits as unzip.
+function zipPick(file, want) {
+  const fd = fs.openSync(file, 'r');
+  const at = (len, pos) => { const b = Buffer.alloc(len); fs.readSync(fd, b, 0, len, pos); return b; };
+  try {
+    const size = fs.fstatSync(fd).size, tail = at(Math.min(size, 65557), Math.max(0, size - 65557));
+    let e = -1;
+    for (let p = tail.length - 22; p >= 0; p--) if (tail.readUInt32LE(p) === 0x06054b50) { e = p; break; }
+    if (e < 0) return [];
+    const n = tail.readUInt16LE(e + 10), cd = at(tail.readUInt32LE(e + 12), tail.readUInt32LE(e + 16)), out = [];
+    for (let p = 0, k = 0; k < n && p + 46 <= cd.length; k++) {
+      const method = cd.readUInt16LE(p + 10), csize = cd.readUInt32LE(p + 20), nlen = cd.readUInt16LE(p + 28);
+      const local = cd.readUInt32LE(p + 42), name = cd.toString('utf8', p + 46, p + 46 + nlen);
+      p += 46 + nlen + cd.readUInt16LE(p + 30) + cd.readUInt16LE(p + 32);
+      if (!want(name)) continue;
+      const lh = at(30, local), raw = at(csize, local + 30 + lh.readUInt16LE(26) + lh.readUInt16LE(28));
+      out.push({ name, data: method === 8 ? zlib.inflateRawSync(raw) : raw });
+    }
+    return out;
+  } finally { fs.closeSync(fd); }
+}
+
 // Resolve an entry name under root, refusing anything that would escape it (../, absolute paths).
 function safeJoin(root, rel) {
   const out = path.resolve(root, rel);
@@ -117,4 +140,4 @@ function safeJoin(root, rel) {
   return out;
 }
 
-module.exports = { UA, fetchJson, cachedJson, sha1File, sha1, download, pool, unzip, safeJoin };
+module.exports = { UA, fetchJson, cachedJson, sha1File, sha1, download, pool, unzip, zipPick, safeJoin };

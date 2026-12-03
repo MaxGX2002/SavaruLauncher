@@ -16,16 +16,21 @@ function readVarint(buf, pos) {
 }
 
 // Addresses without a port use the _minecraft._tcp SRV record (playit.gg tunnels live on one), like the
-// game does. Some machines point Node at a resolver that refuses SRV queries, so public DNS is the fallback.
+// game does. Some machines point Node at a resolver that refuses (or sits on) SRV queries, so the system and the
+// public resolvers are asked at once and the first answer wins; the answer is kept for 10 minutes.
+const srvCache = new Map();
 async function locate(address) {
   const [host, p] = address.split(':');
   if (p || net.isIP(host)) return [host, Number(p) || 25565];
-  const pub = new dns.Resolver({ timeout: 3000, tries: 1 });
+  const hit = srvCache.get(host);
+  if (hit && hit.until > Date.now()) return hit.to;
+  const pub = new dns.Resolver({ timeout: 2500, tries: 1 });
   pub.setServers(['1.1.1.1', '8.8.8.8']);
-  for (const r of [dns, pub]) {
-    try { const [s] = await r.resolveSrv('_minecraft._tcp.' + host); if (s) return [s.name, s.port]; } catch {}
-  }
-  return [host, 25565];
+  const sys = new dns.Resolver({ timeout: 2500, tries: 1 });
+  const ask = r => r.resolveSrv('_minecraft._tcp.' + host).then(([s]) => (s ? [s.name, s.port] : Promise.reject(new Error('no srv'))));
+  const to = await Promise.any([ask(sys), ask(pub)]).catch(() => [host, 25565]);
+  srvCache.set(host, { to, until: Date.now() + 10 * 60 * 1000 });
+  return to;
 }
 
 async function ping(address, timeoutMs = 5000) {

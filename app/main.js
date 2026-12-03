@@ -7,6 +7,7 @@ const game = require('./core/game');
 const auth = require('./core/auth');
 const { ping } = require('./core/ping');
 const U = require('./core/util');
+const O = require('./core/options');
 const CONFIG = require('./config.json');
 
 // Game files live beside .minecraft, not in Electron's userData (which also holds browser caches).
@@ -188,18 +189,150 @@ function gameRunning() {
   try { fs.renameSync(log, log + '.chk'); fs.renameSync(log + '.chk', log); return false; } catch (e) { return e.code !== 'ENOENT'; }
 }
 
-// Auto-update (setting, on by default): once the pack is installed, a newer pack version is fetched in the
-// background at start and every 10 minutes, unless the game is running or another task is busy.
+// Auto-update (setting, on by default): once the pack is installed, a newer pack version is installed in the
+// background (poll() checks the feed every minute), unless the game is running or another task is busy.
 // ponytail: a first install still waits for Play, it is several GB.
 async function autoUpdate() {
   if (!settings().autoUpdate || busy || gameRunning()) return;
-  await loadFeed();
   const inst = game.isInstalled(BASE, feed);
   if (!feedOnline || !inst.version || inst.upToDate || busy || gameRunning()) return;
   try {
     await exclusive(() => ensureInstalled(false));
     send('auto-update', { ok: true, view: view() });
   } catch (e) { send('auto-update', { ok: false, error: e.message, view: view() }); }
+}
+
+// The feed (pack version, launcher version, server) is checked a few seconds after start and then every minute;
+// the page hears about any change at once, and auto-update / self-update start from here.
+async function poll() {
+  if (busy) return;
+  const key = () => JSON.stringify([feed?.pack?.version, feed?.launcher?.version, feed?.server, feed?.news?.[0]?.date]);
+  const was = key();
+  await loadFeed();
+  if (key() !== was) send('feed', view());
+  await autoUpdate();
+}
+
+/* ---------- game settings page: options.txt, Modern KeyBinding's keys file, the SaveMyKeybinds presets ---------- */
+const optPath = rel => U.safeJoin(game.layout(BASE).game, rel);
+const readOpt = rel => { try { return O.load(fs.readFileSync(optPath(rel), 'utf8'), rel); } catch { return null; } };
+const writeOpt = (rel, m) => { fs.mkdirSync(path.dirname(optPath(rel)), { recursive: true }); fs.writeFileSync(optPath(rel), O.dump(m, rel)); };
+// The pack's own values: the copy saved at the last install, else straight from the installed pack zip.
+function packDefault(rel) {
+  const L = game.layout(BASE);
+  try { return O.load(fs.readFileSync(U.safeJoin(path.join(L.cache, 'override-base'), rel), 'utf8'), rel); } catch {}
+  try {
+    const v = JSON.parse(fs.readFileSync(L.state, 'utf8')).packVersion;
+    const e = U.zipPick(path.join(L.cache, 'packs', v + '.zip'), n => n === 'overrides/' + rel)[0];
+    if (e) return O.load(e.data.toString('utf8'), rel);
+  } catch {}
+  return new Map();
+}
+// Options the page edits; anything else in options.txt is left alone.
+const OPTIONS = ['renderDistance', 'simulationDistance', 'maxFps', 'guiScale', 'fov', 'gamma', 'fullscreen',
+  ...['master', 'music', 'record', 'weather', 'block', 'hostile', 'neutral', 'player', 'ambient', 'voice'].map(c => 'soundCategory_' + c)];
+const LABELS = /^(key\.keyboard\.|key\.mouse\.|soundCategory\.|options\.(renderDistance|simulationDistance|framerateLimit|framerate\.unlimited|guiScale|guiScale\.auto|fov|gamma|fullscreen)$)/;
+const bindOf = v => String(v).split(':')[0];
+function presets() {
+  const dir = optPath(O.PRESETS);
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.preset.json')) : [];
+  // WASD first, as the pack names them
+  return files.map(f => f.slice(0, -'.preset.json'.length)).sort((a, b) => (b === 'WASD') - (a === 'WASD') || a.localeCompare(b));
+}
+// The preset in use = the one whose binds options.txt matches best (SaveMyKeybinds copies a loaded preset into it).
+function activePreset(opts, list) {
+  let best = null, bestMiss = Infinity, tie = false;
+  for (const name of list) {
+    const p = readOpt(`${O.PRESETS}/${name}.preset.json`) || new Map();
+    let miss = 0;
+    for (const [id, v] of p) { const o = opts.get('key_' + id); if (o !== undefined && bindOf(o) !== JSON.parse(v).key) miss++; }
+    if (miss < bestMiss) { best = name; bestMiss = miss; tie = false; } else if (miss === bestMiss) tie = true;
+  }
+  return tie ? null : best;
+}
+let namesCache = null;
+function gameOptions() {
+  const opts = readOpt('options.txt');
+  if (!opts) return { installed: false };
+  const defs = packDefault('options.txt'), list = presets(), active = activePreset(opts, list);
+  const ids = [...opts.keys()].filter(k => k.startsWith('key_')).map(k => k.slice(4));
+  const lang = settings().lang, ver = game.isInstalled(BASE, feed).version;
+  if (namesCache?.lang !== lang || namesCache?.ver !== ver) {
+    const file = path.join(game.layout(BASE).cache, `names-${ver}-${lang}.json`);
+    let n = readJson(file, null);
+    if (!n) {
+      const want = new Set(ids);
+      n = O.names(game.layout(BASE), feed || { minecraft: '1.21.1' }, lang, k => want.has(k) || LABELS.test(k));
+      writeJson(file, n);
+    }
+    namesCache = { lang, ver, names: n };
+  }
+  const binds = m => Object.fromEntries([...m].map(([id, v]) => [id, JSON.parse(v).key]));
+  return {
+    installed: true, running: gameRunning(),
+    options: Object.fromEntries(OPTIONS.filter(k => opts.has(k)).map(k => [k, opts.get(k)])),
+    defaults: Object.fromEntries(OPTIONS.filter(k => defs.has(k)).map(k => [k, defs.get(k)])),
+    keys: ids,
+    current: Object.fromEntries(ids.map(id => [id, bindOf(opts.get('key_' + id))])),
+    presets: list.map(name => {
+      const rel = `${O.PRESETS}/${name}.preset.json`;
+      return { name, active: name === active, binds: binds(readOpt(rel) || new Map()), defaults: binds(packDefault(rel)) };
+    }),
+    names: namesCache.names,
+  };
+}
+// { option, value } or { preset, id, key }. Refused while the game runs: it rewrites options.txt itself on exit.
+function setGameOption(c = {}) {
+  if (gameRunning()) throw new Error('game_running');
+  const opts = readOpt('options.txt');
+  if (!opts) throw new Error('not_installed');
+  if (c.option) {
+    if (!OPTIONS.includes(c.option) || !/^[\w.-]{1,16}$/.test(String(c.value))) throw new Error('bad_option');
+    opts.set(c.option, String(c.value));
+    writeOpt('options.txt', opts);
+  } else {
+    const key = String(c.key), id = String(c.id);
+    if (!/^key\.(keyboard|mouse)\.[\w.]{1,40}$/.test(key) || !opts.has('key_' + id) || !presets().includes(c.preset)) throw new Error('bad_option');
+    const rel = `${O.PRESETS}/${c.preset}.preset.json`, p = readOpt(rel) || new Map();
+    const inUse = activePreset(opts, presets()) === c.preset;
+    p.set(id, JSON.stringify({ ...JSON.parse(p.get(id) || '{}'), key }));
+    writeOpt(rel, p);
+    if (inUse) {
+      opts.set('key_' + id, key);
+      writeOpt('options.txt', opts);
+      // Modern KeyBinding keeps its own copy (with a modifier after the key) and loads it over options.txt.
+      const mkb = readOpt('config/mkb/keys-options.txt');
+      if (mkb?.has('key_' + id)) { mkb.set('key_' + id, [key, ...mkb.get('key_' + id).split(':').slice(1)].join(':')); writeOpt('config/mkb/keys-options.txt', mkb); }
+    }
+  }
+  return gameOptions();
+}
+
+/* ---------- skin (the launcher's own Microsoft sign-in; the token never leaves this process) ---------- */
+const PROFILE = 'https://api.minecraftservices.com/minecraft/profile';
+async function skin() {
+  const acc = await session();
+  const r = await fetch(PROFILE, { headers: { Authorization: 'Bearer ' + acc.token, 'User-Agent': U.UA } });
+  if (r.status === 401) throw new Error('login_required');
+  if (!r.ok) throw new Error(`profile_${r.status}`);
+  const p = await r.json(), s = p.skins?.find(x => x.state === 'ACTIVE');
+  let png = null;
+  if (s?.url) { const t = await fetch(s.url.replace(/^http:/, 'https:')).catch(() => null); if (t?.ok) png = Buffer.from(await t.arrayBuffer()).toString('base64'); }
+  return { name: p.name, variant: String(s?.variant || 'classic').toLowerCase(), png };
+}
+async function setSkin({ png, variant } = {}) {
+  const buf = Buffer.from(String(png || ''), 'base64');
+  // PNG signature, then IHDR width/height: 64x64, or the old 64x32 layout
+  const ok = buf.length > 24 && buf.length < 1048576 && buf.readUInt32BE(0) === 0x89504e47 && buf.readUInt32BE(16) === 64 && [64, 32].includes(buf.readUInt32BE(20));
+  if (!ok) throw new Error('skin_size');
+  const acc = await session();
+  const form = new FormData();
+  form.append('variant', variant === 'slim' ? 'slim' : 'classic');
+  form.append('file', new Blob([buf], { type: 'image/png' }), 'skin.png');
+  const r = await fetch(PROFILE + '/skins', { method: 'POST', headers: { Authorization: 'Bearer ' + acc.token, 'User-Agent': U.UA }, body: form });
+  if (r.status === 401) throw new Error('login_required');
+  if (!r.ok) throw new Error(`skin_upload_${r.status}`);
+  return skin();
 }
 
 const handlers = {
@@ -281,6 +414,10 @@ const handlers = {
     const r = await fetch(c.post, { method: 'POST', body: new URLSearchParams({ [c.entry]: `【${name}】${text}` }) }).catch(() => null);
     if (!r?.ok) throw new Error('comment_failed');
   },
+  'game-options': () => gameOptions(),
+  'game-option-set': c => setGameOption(c),
+  skin: () => skin(),
+  'skin-set': s => setSkin(s),
   copy: text => clipboard.writeText(String(text)),
   win: action => { if (action === 'min') win.minimize(); else if (action === 'close') win.close(); },
 };
@@ -293,6 +430,7 @@ for (const [ch, fn] of Object.entries(handlers)) {
 }
 
 app.whenReady().then(() => {
+  feed = readJson(F.feed, null); // the last feed, so the server status can be asked before the network answers
   win = new BrowserWindow({
     width: 1200, height: 720, minWidth: 1040, minHeight: 640,
     frame: false, backgroundColor: '#15120e', show: false,
@@ -310,7 +448,7 @@ app.whenReady().then(() => {
   win.webContents.setWindowOpenHandler(({ url }) => { handlers.link(url); return { action: 'deny' }; });
   win.webContents.on('will-navigate', e => e.preventDefault());
   win.loadFile(path.join(__dirname, 'ui', 'index.html'));
-  setTimeout(autoUpdate, 10000);
-  setInterval(autoUpdate, 10 * 60 * 1000);
+  setTimeout(poll, 3000);
+  setInterval(poll, 60 * 1000);
 });
 app.on('window-all-closed', () => app.quit());

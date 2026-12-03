@@ -4,6 +4,7 @@ const fs = require('fs');
 const fsp = fs.promises;
 const path = require('path');
 const U = require('./util');
+const O = require('./options');
 
 const VERSION_MANIFEST = 'https://piston-meta.mojang.com/mc/game/version_manifest_v2.json';
 const JAVA_ALL = 'https://launchermeta.mojang.com/v1/products/java-runtime/2ec0cc96c44e5a76b9c8b7c39df7210883d12871/all.json';
@@ -157,26 +158,7 @@ async function install(base, feed, { repair = false, onProgress = () => {} } = {
   }
 
   const state = readState(L);
-  // Overrides: a file is (re)written when it is missing or the pack changed it since the last
-  // install, so a player's own config edits survive updates that leave that file alone.
-  const newOv = {};
-  for (const e of U.unzip(await fsp.readFile(p.zipPath))) {
-    if (!e.name.startsWith('overrides/')) continue;
-    const rel = e.name.slice('overrides/'.length);
-    const data = e.read();
-    const h = U.sha1(data);
-    newOv[rel] = h;
-    const dst = U.safeJoin(L.game, rel);
-    if (!fs.existsSync(dst) || state.overrides?.[rel] !== h) {
-      await fsp.mkdir(path.dirname(dst), { recursive: true });
-      await fsp.writeFile(dst, data);
-    }
-  }
-  for (const [rel, h] of Object.entries(state.overrides || {})) {
-    if (rel in newOv) continue;
-    const dst = U.safeJoin(L.game, rel);
-    if (fs.existsSync(dst) && (await U.sha1File(dst)) === h) await fsp.unlink(dst);
-  }
+  const newOv = await applyOverrides(L, p.zipPath, state);
   // Feed files that left the pack (old mod versions) go, or the game would load both copies.
   const keep = new Set(feed.files.map(f => f.path));
   for (const rel of Object.keys(state.files || {})) {
@@ -190,6 +172,40 @@ async function install(base, feed, { repair = false, onProgress = () => {} } = {
   for (const z of await fsp.readdir(path.dirname(p.zipPath))) if (path.join(path.dirname(p.zipPath), z) !== p.zipPath) await fsp.rm(path.join(path.dirname(p.zipPath), z), { force: true });
   onProgress({ phase: 'done' });
   return next;
+}
+
+// Writes the pack zip's overrides into the game folder; returns { rel: sha1 } for the next install's state.
+// A file is (re)written when it is missing or the pack changed it since the last install, so a player's own
+// edits survive updates that leave that file alone. Option files and key presets (options.js) are merged
+// instead, and the pack's copy is kept under cache/override-base as the base of the next merge.
+async function applyOverrides(L, zipPath, state) {
+  const newOv = {};
+  for (const e of U.unzip(await fsp.readFile(zipPath))) {
+    if (!e.name.startsWith('overrides/')) continue;
+    const rel = e.name.slice('overrides/'.length), data = e.read(), h = U.sha1(data);
+    newOv[rel] = h;
+    const dst = U.safeJoin(L.game, rel), changed = state.overrides?.[rel] !== h, exists = fs.existsSync(dst);
+    if (O.merged(rel)) {
+      const baseFile = U.safeJoin(path.join(L.cache, 'override-base'), rel);
+      if (exists && changed) {
+        const base = fs.existsSync(baseFile) ? O.load(await fsp.readFile(baseFile, 'utf8'), rel) : null;
+        await fsp.writeFile(dst, O.dump(O.merge(base, O.load(data.toString('utf8'), rel), O.load(await fsp.readFile(dst, 'utf8'), rel)), rel));
+      }
+      await fsp.mkdir(path.dirname(baseFile), { recursive: true });
+      await fsp.writeFile(baseFile, data);
+      if (exists) continue;
+    }
+    if (!exists || changed) {
+      await fsp.mkdir(path.dirname(dst), { recursive: true });
+      await fsp.writeFile(dst, data);
+    }
+  }
+  for (const [rel, h] of Object.entries(state.overrides || {})) {
+    if (rel in newOv) continue;
+    const dst = U.safeJoin(L.game, rel);
+    if (fs.existsSync(dst) && (await U.sha1File(dst)) === h) await fsp.unlink(dst);
+  }
+  return newOv;
 }
 
 // Adds the pack's server to the multiplayer list when it is not there yet (servers.dat, uncompressed NBT).
@@ -265,4 +281,4 @@ function launchCommand(base, feed, account, { memoryMb = 8192, server, msaClient
   return { java: path.join(L.runtime, component, 'bin', 'javaw.exe'), args, cwd: L.game };
 }
 
-module.exports = { layout, install, isInstalled, launchCommand, offlineUuid, writeServers, officialProfile };
+module.exports = { layout, install, applyOverrides, isInstalled, launchCommand, offlineUuid, writeServers, officialProfile };

@@ -32,8 +32,16 @@ const ERR = {
   comment_empty: '請填寫名稱和留言。',
   comment_failed: '留言送出失敗，請稍後再試。',
   comments_off: '留言板還沒開放。',
+  game_running: '遊戲執行中，關閉遊戲後才能修改遊戲設定。',
+  not_installed: '請先安裝模組包。',
+  bad_option: '這個設定值無法使用。',
+  skin_size: '皮膚必須是 64×64 或 64×32 的 PNG 圖檔。',
 };
-const errText = e => { const m = e?.message || String(e); return ERR[m] ? t(ERR[m]) : t('發生錯誤：') + m; };
+const errText = e => {
+  const m = e?.message || String(e);
+  if (/^skin_upload_/.test(m)) return t('皮膚上傳失敗（{code}），請稍後再試。', { code: m.slice(12) });
+  return ERR[m] ? t(ERR[m]) : t('發生錯誤：') + m;
+};
 
 let V = null, phase = null, running = false, pendingPlay = false, loginUri = null;
 
@@ -176,9 +184,11 @@ function go(view) {
     if (b.dataset.view === view) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
   }
   const cur = $(`.nav button[data-view="${view}"]`), mark = $('.nav-mark');
-  mark.style.height = cur.offsetHeight + 'px';
-  mark.style.transform = `translateY(${cur.offsetTop}px)`;
-  for (const id of ['home', 'gallery', 'mods', 'community', 'notes', 'settings']) $('#view-' + id).hidden = id !== view;
+  mark.hidden = !cur; // the account page has no nav entry
+  if (cur) { mark.style.height = cur.offsetHeight + 'px'; mark.style.transform = `translateY(${cur.offsetTop}px)`; }
+  for (const id of ['home', 'gallery', 'mods', 'community', 'notes', 'game', 'settings', 'account']) $('#view-' + id).hidden = id !== view;
+  if (view === 'game') loadGameOptions();
+  if (view === 'account') loadSkin();
   if (view !== 'gallery') $('#reel').pause();
   // HUD-less combat clips loop silently while the gallery is open (posters only under reduced motion).
   const loop = view === 'gallery' && !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -464,6 +474,8 @@ api.on('auto-update', r => {
   else if (r.error !== 'busy') failed(new Error(r.error));
 });
 api.on('self-update', s => { if (V) V.selfUpdate = s; selfUpdate(s); });
+// The feed changed (checked every minute): new pack / launcher version, server, changelog.
+api.on('feed', v => { if (!phase && !running) render(v); pingServer(); });
 
 /* ---------- login ---------- */
 async function openLogin() {
@@ -495,8 +507,9 @@ api.on('login-code', d => {
 $('#login-open').addEventListener('click', () => api.call('link', loginUri || 'https://www.microsoft.com/link'));
 $('#login-copy').addEventListener('click', async () => { await api.call('copy', $('#login-code').textContent); toast(t('已複製登入代碼')); });
 $('#login-cancel').addEventListener('click', () => { api.call('login-cancel'); $('#login').hidden = true; pendingPlay = false; });
-$('#account').addEventListener('click', () => (V.account ? go('settings') : openLogin()));
-$('#logout').addEventListener('click', async () => { render(await api.call('logout')); toast(t('已登出')); });
+$('#account').addEventListener('click', () => (V.account ? go('account') : openLogin()));
+$('#acct-login').addEventListener('click', () => openLogin());
+$('#logout').addEventListener('click', async () => { render(await api.call('logout')); toast(t('已登出')); if (!$('#view-account').hidden) loadSkin(); });
 
 /* ---------- settings ---------- */
 $('#lang').addEventListener('change', async e => render(await api.call('settings', { lang: e.target.value })));
@@ -510,14 +523,214 @@ $$('[data-open]').forEach(b => b.addEventListener('click', () => api.call('open'
 $$('[data-win]').forEach(b => b.addEventListener('click', () => api.call('win', b.dataset.win)));
 $('#launcher-update-get').addEventListener('click', () => V.launcherUpdate?.url && api.call('link', V.launcherUpdate.url));
 
-/* ---------- server status ---------- */
+/* ---------- server status: every 15 s, every 5 s while it does not answer ---------- */
+let pingTimer;
 async function pingServer() {
-  const r = await api.call('ping').catch(() => null);
-  const el = $('#server');
-  el.classList.toggle('online', !!r);
-  el.classList.toggle('offline', !r && !!V?.feed);
-  $('#server-line').textContent = r ? t('{online} / {max} 人在線・{ms} ms', r) : V?.feed ? t('目前無法連線') : '—';
+  clearTimeout(pingTimer);
+  const r = document.hidden ? undefined : await api.call('ping').catch(() => null);
+  if (r !== undefined) {
+    const el = $('#server');
+    el.classList.toggle('online', !!r);
+    el.classList.toggle('offline', !r);
+    $('#server-line').textContent = r ? t('{online} / {max} 人在線・{ms} ms', r) : t('目前無法連線');
+  }
+  pingTimer = setTimeout(pingServer, r ? 15000 : 5000);
 }
+
+/* ---------- game settings: volume, video and the two key presets (WASD, Click to Move), written into the game's files ---------- */
+let GO = null, keyTab = null, capturing = null;
+const nm = k => GO?.names?.[k]?.name;
+// Option rows: [options.txt key, label key, min, max, step, value -> slider, slider -> value, slider -> text]
+const pct = v => Math.round(v) + '%';
+const SOUND = ['master', 'music', 'record', 'weather', 'block', 'hostile', 'neutral', 'player', 'ambient', 'voice']
+  .map(c => ['soundCategory_' + c, 'soundCategory.' + c, 0, 100, 1, s => Math.round(s * 100), v => String(v / 100), pct]);
+const VIDEO = [
+  ['renderDistance', 'options.renderDistance', 2, 32, 1, Number, String, v => v],
+  ['simulationDistance', 'options.simulationDistance', 5, 32, 1, Number, String, v => v],
+  ['maxFps', 'options.framerateLimit', 10, 260, 10, Number, String, v => (v >= 260 ? nm('options.framerate.unlimited') || '∞' : v)],
+  ['guiScale', 'options.guiScale', 0, 6, 1, Number, String, v => (v == 0 ? nm('options.guiScale.auto') || t('自動') : v)],
+  ['fov', 'options.fov', 30, 110, 1, s => Math.round(70 + 40 * s), v => String((v - 70) / 40), v => v],
+  ['gamma', 'options.gamma', 0, 100, 1, s => Math.round(s * 100), v => String(v / 100), pct],
+];
+// The game's own key names: KeyboardEvent.code -> key.keyboard.<name>
+const CODES = { Space: 'space', Enter: 'enter', Tab: 'tab', Backspace: 'backspace', CapsLock: 'caps.lock', ShiftLeft: 'left.shift', ShiftRight: 'right.shift',
+  ControlLeft: 'left.control', ControlRight: 'right.control', AltLeft: 'left.alt', AltRight: 'right.alt', MetaLeft: 'left.win', MetaRight: 'right.win',
+  ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right', Insert: 'insert', Delete: 'delete', Home: 'home', End: 'end', PageUp: 'page.up', PageDown: 'page.down',
+  Minus: 'minus', Equal: 'equal', BracketLeft: 'left.bracket', BracketRight: 'right.bracket', Backslash: 'backslash', Semicolon: 'semicolon', Quote: 'apostrophe',
+  Backquote: 'grave.accent', Comma: 'comma', Period: 'period', Slash: 'slash', NumpadAdd: 'keypad.add', NumpadSubtract: 'keypad.subtract', NumpadMultiply: 'keypad.multiply',
+  NumpadDivide: 'keypad.divide', NumpadDecimal: 'keypad.decimal', NumpadEnter: 'keypad.enter', NumpadEqual: 'keypad.equal', PrintScreen: 'print.screen',
+  ScrollLock: 'scroll.lock', Pause: 'pause', NumLock: 'num.lock', ContextMenu: 'menu', IntlBackslash: 'world.1' };
+const codeKey = c => { const m = c.match(/^Key([A-Z])$|^Digit(\d)$|^(F\d{1,2})$|^Numpad(\d)$/); return m ? 'key.keyboard.' + (m[1] ? m[1].toLowerCase() : m[2] ?? (m[3] ? m[3].toLowerCase() : 'keypad.' + m[4])) : CODES[c] && 'key.keyboard.' + CODES[c]; };
+const keyLabel = k => (!k || k === 'key.keyboard.unknown' ? t('無') : nm(k) || k.replace(/^key\.(keyboard|mouse)\./, '').replace(/\./g, ' ').toUpperCase());
+
+async function loadGameOptions() {
+  const note = $('#go-note');
+  note.hidden = false; note.textContent = t('讀取中…');
+  try { GO = await api.call('game-options'); } catch (e) { note.textContent = errText(e); $('#go-body').hidden = true; return; }
+  if (!GO.installed) { note.textContent = t('安裝模組包後（第一次按「開始遊戲」）就能在這裡調整遊戲設定。'); $('#go-body').hidden = true; return; }
+  note.hidden = !GO.running;
+  note.textContent = t('遊戲執行中，關閉遊戲後才能修改（遊戲關閉時會覆寫設定檔）。');
+  $('#go-body').hidden = false;
+  if (!GO.presets.some(p => p.name === keyTab)) keyTab = (GO.presets.find(p => p.active) || GO.presets[0])?.name ?? null;
+  renderGameOptions();
+}
+function optRows(box, rows) {
+  box.innerHTML = rows.filter(r => r[0] in GO.options).map(([k, label, min, max, step, toS, , txt]) => {
+    const v = toS(Number(GO.options[k])), d = k in GO.defaults ? toS(Number(GO.defaults[k])) : v;
+    return `<label class="opt"><span>${esc(nm(label) || k)}</span><input type="range" data-opt="${k}" min="${min}" max="${max}" step="${step}" value="${v}" ${GO.running ? 'disabled' : ''}>`
+      + `<output>${esc(txt(v))}</output><button type="button" class="reset" data-reset="${k}" title="${esc(t('還原預設值'))}" ${v === d || GO.running ? 'hidden' : ''}>↺</button></label>`;
+  }).join('');
+}
+function renderGameOptions() {
+  optRows($('#go-sound'), SOUND);
+  optRows($('#go-video'), VIDEO);
+  if ('fullscreen' in GO.options) {
+    $('#go-video').insertAdjacentHTML('beforeend', `<label class="check"><input type="checkbox" data-opt="fullscreen" ${GO.options.fullscreen === 'true' ? 'checked' : ''} ${GO.running ? 'disabled' : ''}><span>${esc(nm('options.fullscreen') || 'Fullscreen')}</span></label>`);
+  }
+  $('#key-tabs').innerHTML = GO.presets.map(p => `<button type="button" role="tab" data-tab="${esc(p.name)}" aria-selected="${p.name === keyTab}">${esc(p.name)}${p.active ? `<em>${esc(t('使用中'))}</em>` : ''}</button>`).join('');
+  const cur = GO.presets.find(p => p.name === keyTab);
+  $('#key-hint').textContent = !cur ? t('找不到按鍵設定組。')
+    : cur.active ? t('遊戲目前使用這一組，修改會直接套用。')
+    : t('遊戲目前沒有使用這一組。修改後，在遊戲的「控制」→「按鍵設定」用 SaveMyKeybinds 載入「{name}」才會生效。', { name: cur.name });
+  renderKeys();
+}
+function renderKeys() {
+  const cur = GO.presets.find(p => p.name === keyTab), box = $('#key-list');
+  if (!cur) return void (box.innerHTML = '');
+  const bind = id => cur.binds[id] ?? GO.current[id];
+  const used = {};
+  for (const id of GO.keys) { const b = bind(id); if (b && b !== 'key.keyboard.unknown') used[b] = (used[b] || 0) + 1; }
+  const q = $('#key-filter').value.trim().toLowerCase(), groups = {};
+  for (const id of GO.keys) {
+    const name = nm(id) || id, g = GO.names[id]?.group || t('其他');
+    if (q && !`${name} ${g} ${keyLabel(bind(id))} ${id}`.toLowerCase().includes(q)) continue;
+    (groups[g] ||= []).push({ id, name });
+  }
+  const order = Object.keys(groups).sort((a, b) => (b === 'Minecraft') - (a === 'Minecraft') || (a === t('其他')) - (b === t('其他')) || a.localeCompare(b));
+  box.innerHTML = order.map(g => `<h4>${esc(g)}</h4>` + groups[g].map(({ id, name }) => {
+    const b = bind(id), d = cur.defaults[id] ?? b, dup = used[b] > 1;
+    return `<div class="key-row${dup ? ' dup' : ''}"><span title="${esc(id)}">${esc(name)}</span>`
+      + `<button type="button" class="bind" data-bind="${esc(id)}" ${GO.running ? 'disabled' : ''} title="${dup ? esc(t('和其他按鍵重複')) : ''}">${esc(keyLabel(b))}</button>`
+      + `<button type="button" class="reset" data-key-reset="${esc(id)}" title="${esc(t('還原預設值'))}" ${b === d || GO.running ? 'hidden' : ''}>↺</button></div>`;
+  }).join('')).join('') || `<p class="hint">${t('沒有符合的按鍵。')}</p>`;
+}
+async function setOpt(c) {
+  try { GO = { ...await api.call('game-option-set', c), names: GO.names }; }
+  catch (e) { toast(errText(e), true); if (e.message === 'game_running') loadGameOptions(); return false; }
+  return true;
+}
+$('#view-game').addEventListener('input', e => {
+  const k = e.target.dataset.opt, row = [...SOUND, ...VIDEO].find(r => r[0] === k);
+  if (row) e.target.nextElementSibling.textContent = row[7](Number(e.target.value));
+});
+$('#view-game').addEventListener('change', async e => {
+  const k = e.target.dataset.opt;
+  if (!k) return;
+  const row = [...SOUND, ...VIDEO].find(r => r[0] === k);
+  if (await setOpt({ option: k, value: row ? row[6](Number(e.target.value)) : String(e.target.checked) })) renderGameOptions();
+});
+$('#view-game').addEventListener('click', async e => {
+  const tab = e.target.closest('[data-tab]'), reset = e.target.closest('[data-reset]'), kr = e.target.closest('[data-key-reset]'), bind = e.target.closest('[data-bind]');
+  if (tab) { keyTab = tab.dataset.tab; renderGameOptions(); }
+  else if (reset && (await setOpt({ option: reset.dataset.reset, value: GO.defaults[reset.dataset.reset] }))) renderGameOptions();
+  else if (kr) { const id = kr.dataset.keyReset, p = GO.presets.find(x => x.name === keyTab); if (await setOpt({ preset: keyTab, id, key: p.defaults[id] })) renderGameOptions(); }
+  else if (bind && !capturing) startCapture(bind);
+});
+$('#key-filter').addEventListener('input', () => renderKeys());
+// Rebinding like the game: press a key or a mouse button on the key's button; Esc clears the key; a left click anywhere else cancels.
+function startCapture(btn) {
+  capturing = btn;
+  btn.classList.add('capturing');
+  btn.textContent = t('按下按鍵…（Esc 清除）');
+  const done = async key => {
+    removeEventListener('keydown', onKey, true); removeEventListener('mousedown', onMouse, true); removeEventListener('blur', cancel);
+    capturing = null;
+    btn.classList.remove('capturing');
+    if (key && (await setOpt({ preset: keyTab, id: btn.dataset.bind, key }))) renderGameOptions(); else renderKeys();
+  };
+  const onKey = e => {
+    e.preventDefault(); e.stopPropagation();
+    if (e.code === 'Escape') return done('key.keyboard.unknown');
+    const k = codeKey(e.code);
+    if (k) done(k);
+  };
+  const onMouse = e => {
+    e.preventDefault(); e.stopPropagation();
+    addEventListener('click', ev => { ev.preventDefault(); ev.stopPropagation(); }, { capture: true, once: true }); // or this click would start a new capture
+    if (e.target.closest('[data-bind]') !== btn && e.button === 0) return done(null); // a left click elsewhere cancels
+    done(['key.mouse.left', 'key.mouse.middle', 'key.mouse.right', 'key.mouse.4', 'key.mouse.5'][e.button] || null);
+  };
+  const cancel = () => done(null);
+  setTimeout(() => { addEventListener('keydown', onKey, true); addEventListener('mousedown', onMouse, true); addEventListener('blur', cancel); }, 0);
+}
+$('#key-list').addEventListener('contextmenu', e => { if (capturing) e.preventDefault(); });
+
+/* ---------- account & skin (the launcher's own Microsoft sign-in) ---------- */
+let skinNew = null;
+const pngImage = b64 => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = 'data:image/png;base64,' + b64; });
+// Front and back of the player, flat, 5 px per skin pixel. Old 64x32 skins reuse the right arm/leg and have no body overlays.
+function drawSkin(cv, img, slim) {
+  const g = cv.getContext('2d'), S = 5;
+  g.imageSmoothingEnabled = false;
+  g.clearRect(0, 0, cv.width, cv.height);
+  if (!img) return;
+  const old = img.height === 32, a = slim ? 3 : 4;
+  // [front x, y, overlay x, y, w, h, depth, front-view x, back-view x, y]
+  const P = [
+    [8, 8, 40, 8, 8, 8, 8, 4, 4, 0],
+    [20, 20, 20, 36, 8, 12, 4, 4, 4, 8],
+    [44, 20, 44, 36, a, 12, 4, 4 - a, 12, 8],
+    old ? [44, 20, -1, 0, a, 12, 4, 12, 4 - a, 8] : [36, 52, 52, 52, a, 12, 4, 12, 4 - a, 8],
+    [4, 20, 4, 36, 4, 12, 4, 4, 8, 20],
+    old ? [4, 20, -1, 0, 4, 12, 4, 8, 4, 20] : [20, 52, 4, 52, 4, 12, 4, 8, 4, 20],
+  ];
+  for (const layer of [0, 1]) {
+    for (const [fx, fy, ox, oy, w, h, d, xf, xb, y] of P) {
+      const sx = layer ? ox : fx, sy = layer ? oy : fy;
+      if (sx < 0 || (layer && old && fy !== 8)) continue;
+      g.drawImage(img, sx, sy, w, h, xf * S, y * S, w * S, h * S);
+      g.drawImage(img, sx + w + d, sy, w, h, 100 + xb * S, y * S, w * S, h * S);
+    }
+  }
+}
+async function loadSkin() {
+  $('#acct-out').hidden = !!V?.account;
+  $('#acct-in').hidden = !V?.account;
+  if (!V?.account) return;
+  try {
+    const s = await api.call('skin');
+    $$('input[name="skin-model"]').forEach(r => { r.checked = r.value === s.variant; });
+    drawSkin($('#skin-now'), s.png && await pngImage(s.png), s.variant === 'slim');
+  } catch (e) {
+    if (e.message === 'login_required') { render(await api.call('refresh')); return openLogin(); }
+    toast(errText(e), true);
+  }
+}
+$('#skin-pick').addEventListener('click', () => $('#skin-file').click());
+$('#skin-file').addEventListener('change', async e => {
+  const f = e.target.files[0];
+  e.target.value = '';
+  if (!f) return;
+  const b64 = btoa(String.fromCharCode(...new Uint8Array(await f.arrayBuffer())));
+  const img = await pngImage(b64).catch(() => null);
+  if (!img || img.width !== 64 || (img.height !== 64 && img.height !== 32)) { skinNew = null; $('#skin-apply').disabled = true; return toast(t(ERR.skin_size), true); }
+  skinNew = { b64, img };
+  $('#skin-new-cap').textContent = f.name;
+  drawSkin($('#skin-new'), img, $('input[name="skin-model"]:checked').value === 'slim');
+  $('#skin-apply').disabled = false;
+});
+$$('input[name="skin-model"]').forEach(r => r.addEventListener('change', () => { if (skinNew) drawSkin($('#skin-new'), skinNew.img, r.value === 'slim'); }));
+$('#skin-apply').addEventListener('click', async () => {
+  if (!skinNew) return;
+  const b = $('#skin-apply');
+  b.disabled = true;
+  try {
+    const s = await api.call('skin-set', { png: skinNew.b64, variant: $('input[name="skin-model"]:checked').value });
+    drawSkin($('#skin-now'), s.png && await pngImage(s.png), s.variant === 'slim');
+    skinNew = null; drawSkin($('#skin-new'), null); $('#skin-new-cap').textContent = t('選擇檔案後在這裡預覽');
+    toast(t('皮膚已更新'));
+  } catch (e) { b.disabled = false; toast(errText(e), true); }
+});
 
 /* ---------- toast ---------- */
 let toastTimer;
@@ -535,7 +748,6 @@ function toast(text, error = false) {
 (async () => {
   show(0);
   go('home');
+  pingServer(); // main already holds the last feed, so this does not wait for the network
   try { render(await api.call('init')); } catch (e) { failed(e); }
-  pingServer();
-  setInterval(() => { if (!document.hidden) pingServer(); }, 30000);
 })();

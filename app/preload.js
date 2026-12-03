@@ -1,7 +1,8 @@
 const { contextBridge, ipcRenderer } = require('electron');
 
-const CALLS = ['init', 'refresh', 'install', 'play', 'login', 'login-cancel', 'logout', 'settings', 'ping', 'open', 'link', 'copy', 'win', 'comments', 'comment'];
-const EVENTS = ['progress', 'game', 'login-code'];
+const CALLS = ['init', 'refresh', 'install', 'play', 'login', 'login-cancel', 'logout', 'settings', 'ping', 'open', 'link', 'copy', 'win', 'comments', 'comment', 'game-options', 'game-option-set', 'skin', 'skin-set'];
+// auto-update / self-update were sent but never let through before 0.7.0, so the page only caught up on Play.
+const EVENTS = ['progress', 'game', 'login-code', 'auto-update', 'self-update', 'feed'];
 
 contextBridge.exposeInMainWorld('savaru', {
   call: async (ch, arg) => {

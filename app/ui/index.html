@@ -23,6 +23,7 @@
     <button type="button" data-view="mods"><span>自製模組</span></button>
     <button type="button" data-view="community"><span>社群</span></button>
     <button type="button" data-view="notes"><span>更新日誌</span><em id="nav-version"></em></button>
+    <button type="button" data-view="game"><span>遊戲設定</span></button>
     <button type="button" data-view="settings"><span>設定</span></button>
   </nav>
 
@@ -108,6 +109,60 @@
     <div class="sheet-body news" id="news"></div>
   </section>
 
+  <section class="view sheet" id="view-game" hidden>
+    <h2>遊戲設定</h2>
+    <div class="sheet-body settings game-opts">
+      <p class="note" id="go-note" hidden></p>
+      <div id="go-body" hidden>
+        <section>
+          <h3>音量</h3>
+          <div class="opt-grid" id="go-sound" data-no-t></div>
+        </section>
+        <section>
+          <h3>畫面</h3>
+          <div class="opt-grid" id="go-video" data-no-t></div>
+        </section>
+        <section>
+          <h3>按鍵</h3>
+          <div class="key-tabs" id="key-tabs" role="tablist" aria-label="按鍵設定組" data-no-t></div>
+          <p class="hint" id="key-hint"></p>
+          <input class="key-filter" id="key-filter" type="search" placeholder="搜尋按鍵或模組" aria-label="搜尋按鍵或模組">
+          <div class="key-list" id="key-list" data-no-t></div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="view sheet" id="view-account" hidden>
+    <h2>帳號與外觀</h2>
+    <div class="sheet-body settings account-page">
+      <section id="acct-out">
+        <p class="lead">登入 Microsoft 後，可以在這裡預覽並更換你的 Minecraft 皮膚。</p>
+        <button type="button" class="small solid" id="acct-login">登入 Microsoft</button>
+      </section>
+      <section id="acct-in" hidden>
+        <h3>皮膚</h3>
+        <div class="skins">
+          <figure><canvas id="skin-now" width="180" height="160"></canvas><figcaption>目前的皮膚</figcaption></figure>
+          <figure><canvas id="skin-new" width="180" height="160"></canvas><figcaption id="skin-new-cap">選擇檔案後在這裡預覽</figcaption></figure>
+        </div>
+        <div class="skin-model">
+          <label class="check"><input type="radio" name="skin-model" value="classic" checked><span>標準手臂</span></label>
+          <label class="check"><input type="radio" name="skin-model" value="slim"><span>纖細手臂</span></label>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="small" id="skin-pick">選擇皮膚檔案…</button>
+          <button type="button" class="small solid" id="skin-apply" disabled>套用皮膚</button>
+        </div>
+        <input type="file" id="skin-file" accept="image/png" hidden>
+        <p class="hint">皮膚是 64×64（或舊式 64×32）的 PNG 圖檔。套用後重新進入伺服器，其他玩家就會看到新皮膚。</p>
+      </section>
+      <section>
+        <p class="hint">也可以到 Minecraft 官網更換皮膚：<button type="button" class="inline-link" data-link="https://www.minecraft.net/msaprofile/mygames/editskin">minecraft.net</button></p>
+      </section>
+    </div>
+  </section>
+
   <section class="view sheet" id="view-settings" hidden>
     <h2>設定</h2>
     <div class="sheet-body settings">
@@ -151,7 +206,7 @@
       </section>
       <section>
         <h3>帳號</h3>
-        <div class="acct-row"><span id="acct-name">尚未登入</span><button type="button" class="small" id="logout">登出</button></div>
+        <div class="acct-row"><span id="acct-name">尚未登入</span><span class="btn-row"><button type="button" class="small" data-view="account">帳號與外觀</button><button type="button" class="small" id="logout">登出</button></span></div>
       </section>
     </div>
   </section>
