@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "generated": "2026-12-04T10:58:15.640Z",
+  "generated": "2026-12-04T10:59:21.839Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
     "version": "v3.0.12",
-    "fileId": 0,
+    "fileId": 10031877,
     "zip": {
       "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.0.12/Savaru-IV-v3.0.12.zip",
       "sha1": "e8c39b3a078fe671f05c70bfa46c467039c2b5fd",
