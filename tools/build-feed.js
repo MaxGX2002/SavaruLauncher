@@ -59,17 +59,26 @@ async function probe(url) {
   const extra = JSON.parse(fs.readFileSync(`${PB}/pack-extra.json`, 'utf8'));
   const refs = JSON.parse(fs.readFileSync(`${PB}/packmap-extra.json`, 'utf8')).referenced;
 
+  const PREV = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).files : [];
   const files = [];
   for (const m of manifest.files) {
     const a = addons.get(m.fileID);
     if (a) {
       const f = a.installedFile;
       const dir = path.basename(a.modFolderPath || 'mods');
-      files.push({ path: `${dir}/${f.fileName}`, name: a.name, sha1: f.hashes.find(h => h.type === 1).value, size: f.fileLength, cf: cdn(f.id, f.fileName), dist: a.allowModDistribution !== false });
+      // ponytail: the fallback instance json (feed-main) has no hashes; reuse the live feed's entry for the same CDN file
+      const prev = f.hashes ? null : PREV.find(p => p.urls.includes(cdn(f.id, f.fileName))) || {};
+      const sha = f.hashes ? f.hashes.find(h => h.type === 1).value : prev.sha1;
+      if (!sha) { console.error(`no sha1 for ${f.fileName}`); process.exit(1); }
+      files.push({ path: `${dir}/${f.fileName}`, name: a.name, sha1: sha, size: f.fileLength ?? prev.size, cf: cdn(f.id, f.fileName), dist: a.allowModDistribution !== false });
       continue;
     }
     const x = extra.find(e => e.fileID === m.fileID), r = refs.find(e => e.fileID === m.fileID);
     const rel = x ? `mods/${x.jar}` : r ? `${r.dir}/${r.file}` : null;
+    if (!rel) { // ponytail: the test instance moved past this file (newer CF update); keep the live feed's entry for it
+      const seg = `/files/${Math.floor(m.fileID / 1000)}/${m.fileID % 1000}/`, p = PREV.find(p => p.urls.some(u => u.includes(seg)));
+      if (p) { files.push({ ...p, keep: true }); continue; }
+    }
     if (!rel || !fs.existsSync(`${INST}/${rel}`)) { console.error(`unresolved manifest entry ${m.projectID}/${m.fileID}`); process.exit(1); }
     // ponytail: pack-extra files are the author's own uploads (or ones already checked), so CF distribution is allowed
     files.push({ path: rel, name: path.basename(rel), sha1: sha1(`${INST}/${rel}`), size: fs.statSync(`${INST}/${rel}`).size, cf: cdn(m.fileID, path.basename(rel)), dist: true, own: `${INST}/${rel}` });
@@ -82,6 +91,7 @@ async function probe(url) {
 
   const out = [], dropped = [];
   for (const f of files) {
+    if (f.keep) { out.push({ path: f.path, sha1: f.sha1, size: f.size, urls: f.urls }); continue; }
     const urls = [];
     const v = mr[f.sha1];
     const mf = v?.files.find(x => x.hashes.sha1 === f.sha1);
