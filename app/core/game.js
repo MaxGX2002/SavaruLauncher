@@ -15,17 +15,21 @@ const ARCH = { x64: '', arm64: '-arm64', ia32: '-x86' }[process.arch] ?? '';
 const NATIVE = 'natives-windows' + ARCH;
 const JAVA_PLATFORM = 'windows' + ({ x64: '-x64', arm64: '-arm64', ia32: '-x86' }[process.arch] ?? '-x64');
 
-function layout(base) {
+// inst = '' for the main game folder, else an extra instance (its own game folder, options, saves and mods state;
+// Minecraft, libraries, assets and Java stay shared).
+function layout(base, inst = '') {
   const mc = path.join(base, 'minecraft');
+  const tag = inst ? '-' + inst : '';
   return {
-    base, mc,
+    base, mc, inst,
     versions: path.join(mc, 'versions'),
     libraries: path.join(mc, 'libraries'),
     assets: path.join(mc, 'assets'),
     runtime: path.join(base, 'runtime'),
-    game: path.join(base, 'game'),
+    game: inst ? path.join(base, 'instances', inst) : path.join(base, 'game'),
     cache: path.join(base, 'cache'),
-    state: path.join(base, 'state.json'),
+    overrideBase: path.join(base, 'cache', 'override-base' + tag),
+    state: path.join(base, `state${tag}.json`),
   };
 }
 
@@ -113,7 +117,12 @@ async function plan(L, feed) {
   const zip = feed.pack.zip;
   const zipPath = path.join(L.cache, 'packs', feed.pack.version + '.zip');
   tasks.push({ path: zipPath, urls: [zip.url], sha1: zip.sha1, size: zip.size });
-  for (const f of feed.files) tasks.push({ path: U.safeJoin(L.game, f.path), urls: f.urls, sha1: f.sha1, size: f.size });
+  // A mod the player switched off (renamed to .disabled on the mods page) is not downloaded again.
+  // ponytail: by file name, so a pack update that changes that mod's version turns it back on.
+  for (const f of feed.files) {
+    const dst = U.safeJoin(L.game, f.path);
+    if (!fs.existsSync(dst + '.disabled')) tasks.push({ path: dst, urls: f.urls, sha1: f.sha1, size: f.size });
+  }
 
   return { tasks, libs, zipPath, vanilla, fabric, javaDir };
 }
@@ -130,8 +139,8 @@ async function needed(t, repair) {
 const readState = L => { try { return JSON.parse(fs.readFileSync(L.state, 'utf8')); } catch { return {}; } };
 
 // onProgress({ phase, done, total, files, filesTotal })
-async function install(base, feed, { repair = false, onProgress = () => {} } = {}) {
-  const L = layout(base);
+async function install(base, feed, { repair = false, onProgress = () => {}, inst = '' } = {}) {
+  const L = layout(base, inst);
   onProgress({ phase: 'plan' });
   const p = await plan(L, feed);
   const todo = [];
@@ -162,7 +171,7 @@ async function install(base, feed, { repair = false, onProgress = () => {} } = {
   // Feed files that left the pack (old mod versions) go, or the game would load both copies.
   const keep = new Set(feed.files.map(f => f.path));
   for (const rel of Object.keys(state.files || {})) {
-    if (!keep.has(rel)) await fsp.rm(U.safeJoin(L.game, rel), { force: true });
+    if (!keep.has(rel)) for (const x of ['', '.disabled']) await fsp.rm(U.safeJoin(L.game, rel) + x, { force: true });
   }
   await writeServers(L.game, feed.server);
 
@@ -185,8 +194,9 @@ async function applyOverrides(L, zipPath, state) {
     const rel = e.name.slice('overrides/'.length), data = e.read(), h = U.sha1(data);
     newOv[rel] = h;
     const dst = U.safeJoin(L.game, rel), changed = state.overrides?.[rel] !== h, exists = fs.existsSync(dst);
+    if (fs.existsSync(dst + '.disabled')) continue; // a pack jar in overrides/mods the player switched off
     if (O.merged(rel)) {
-      const baseFile = U.safeJoin(path.join(L.cache, 'override-base'), rel);
+      const baseFile = U.safeJoin(L.overrideBase, rel);
       if (exists && changed) {
         const base = fs.existsSync(baseFile) ? O.load(await fsp.readFile(baseFile, 'utf8'), rel) : null;
         await fsp.writeFile(dst, O.dump(O.merge(base, O.load(data.toString('utf8'), rel), O.load(await fsp.readFile(dst, 'utf8'), rel)), rel));
@@ -221,21 +231,24 @@ async function writeServers(gameDir, server) {
 // Hands the installed pack to the official Minecraft Launcher, which signs in and checks ownership itself:
 // copies the Fabric version JSON into <mcDir>/versions (the launcher fetches vanilla + libraries from it) and
 // adds or refreshes a "Savaru IV" installation that runs our game dir. Other installations are left alone.
-async function officialProfile(base, feed, mcDir, { memoryMb = 8192, icon } = {}) {
-  const L = layout(base), fid = fabricId(feed);
+async function officialProfile(base, feed, mcDir, { memoryMb = 8192, icon, inst = '', name = '', width = 0, height = 0, java = '', jvmArgs = '' } = {}) {
+  const L = layout(base, inst), fid = fabricId(feed);
   const dst = path.join(mcDir, 'versions', fid, fid + '.json');
   await fsp.mkdir(path.dirname(dst), { recursive: true });
   await fsp.copyFile(path.join(L.versions, fid, fid + '.json'), dst);
   const file = path.join(mcDir, 'launcher_profiles.json');
   const j = fs.existsSync(file) ? JSON.parse(await fsp.readFile(file, 'utf8')) : { profiles: {}, settings: {}, version: 3 };
-  const now = new Date().toISOString(), old = j.profiles?.['savaru-iv'] || {};
-  j.profiles = { ...j.profiles, 'savaru-iv': { ...old, name: 'Savaru IV - Kohtalon Mies', type: 'custom', icon, lastVersionId: fid, gameDir: L.game, javaArgs: `-Xmx${memoryMb}M`, created: old.created || now, lastUsed: now } };
+  const id = 'savaru-iv' + (inst ? '-' + inst : ''), now = new Date().toISOString(), old = j.profiles?.[id] || {};
+  const p = { ...old, name: 'Savaru IV - Kohtalon Mies' + (inst ? ` (${name || inst})` : ''), type: 'custom', icon, lastVersionId: fid, gameDir: L.game, javaArgs: [`-Xmx${memoryMb}M`, jvmArgs].filter(Boolean).join(' '), created: old.created || now, lastUsed: now };
+  if (width && height) p.resolution = { width, height }; else delete p.resolution;
+  if (java) p.javaDir = java; else delete p.javaDir;
+  j.profiles = { ...j.profiles, [id]: p };
   await fsp.writeFile(file + '.tmp', JSON.stringify(j, null, 2));
   await fsp.rename(file + '.tmp', file);
 }
 
-function isInstalled(base, feed) {
-  const L = layout(base);
+function isInstalled(base, feed, inst = '') {
+  const L = layout(base, inst);
   const s = readState(L);
   return { version: s.packVersion || null, upToDate: !!feed && s.packVersion === feed.pack.version };
 }
@@ -248,8 +261,11 @@ function offlineUuid(name) {
 }
 
 // Builds the java command line from the installed version files.
-function launchCommand(base, feed, account, { memoryMb = 8192, server, msaClientId = '' } = {}) {
-  const L = layout(base);
+// Extra JVM arguments as typed: split on spaces, "quoted parts" kept together.
+const splitArgs = s => (String(s || '').match(/"[^"]*"|\S+/g) || []).map(a => a.replace(/^"(.*)"$/, '$1'));
+
+function launchCommand(base, feed, account, { memoryMb = 8192, server, msaClientId = '', inst = '', width = 0, height = 0, java = '', jvmArgs = '' } = {}) {
+  const L = layout(base, inst);
   const vanilla = JSON.parse(fs.readFileSync(path.join(L.versions, feed.minecraft, feed.minecraft + '.json'), 'utf8'));
   const fid = fabricId(feed);
   const fabric = JSON.parse(fs.readFileSync(path.join(L.versions, fid, fid + '.json'), 'utf8'));
@@ -273,12 +289,13 @@ function launchCommand(base, feed, account, { memoryMb = 8192, server, msaClient
     }
     return out.map(s => s.replace(/\$\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m)));
   };
-  const args = [`-Xmx${memoryMb}M`, ...expand(fabric.arguments?.jvm), ...expand(vanilla.arguments.jvm)];
+  const args = [`-Xmx${memoryMb}M`, ...splitArgs(jvmArgs), ...expand(fabric.arguments?.jvm), ...expand(vanilla.arguments.jvm)];
   const log = vanilla.logging?.client;
   if (log) args.push(log.argument.replace('${path}', path.join(L.assets, 'log_configs', log.file.id)));
   args.push(fabric.mainClass, ...expand(vanilla.arguments.game), ...expand(fabric.arguments?.game));
+  if (width && height) args.push('--width', String(width), '--height', String(height));
   if (server) args.push('--quickPlayMultiplayer', server);
-  return { java: path.join(L.runtime, component, 'bin', 'javaw.exe'), args, cwd: L.game };
+  return { java: java || path.join(L.runtime, component, 'bin', 'javaw.exe'), args, cwd: L.game };
 }
 
-module.exports = { layout, install, applyOverrides, isInstalled, launchCommand, offlineUuid, writeServers, officialProfile };
+module.exports = { layout, install, applyOverrides, isInstalled, launchCommand, offlineUuid, writeServers, officialProfile, splitArgs };

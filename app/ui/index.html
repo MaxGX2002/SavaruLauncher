@@ -24,6 +24,7 @@
     <button type="button" data-view="community"><span>社群</span></button>
     <button type="button" data-view="notes"><span>更新日誌</span><em id="nav-version"></em></button>
     <button type="button" data-view="game"><span>遊戲設定</span></button>
+    <button type="button" data-view="manage"><span>實例與模組</span></button>
     <button type="button" data-view="settings"><span>設定</span></button>
   </nav>
 
@@ -133,6 +134,31 @@
     </div>
   </section>
 
+  <section class="view sheet" id="view-manage" hidden>
+    <h2>實例與模組</h2>
+    <div class="sheet-body settings">
+      <section>
+        <h3>遊戲實例</h3>
+        <div class="inst-row"><select id="inst" aria-label="遊戲實例" data-no-t></select><span class="btn-row"><button type="button" class="small" id="inst-add">新增實例</button><button type="button" class="small" id="inst-del">刪除</button><button type="button" class="small" data-open="game">開啟資料夾</button></span></div>
+        <p class="hint">每個實例有自己的設定、存檔與模組開關，模組包第一次按「開始遊戲」時安裝進去；Minecraft 本體與 Java 共用。刪除的實例會移到資源回收筒。</p>
+        <form class="inst-form" id="inst-form" hidden><input id="inst-name" maxlength="24" placeholder="實例名稱" aria-label="實例名稱" required><button type="submit" class="small solid">建立</button><button type="button" class="small" id="inst-cancel">取消</button></form>
+      </section>
+      <section>
+        <h3>模組</h3>
+        <p class="hint" id="mods-note"></p>
+        <div class="inst-row"><input class="key-filter" id="mods-filter" type="search" placeholder="搜尋模組" aria-label="搜尋模組"><button type="button" class="small" data-open="mods">開啟模組資料夾</button></div>
+        <div class="mod-list" id="mod-list" data-no-t></div>
+        <p class="hint">關閉的模組不會載入，更新或修復時也不會再下載；模組包換成新版本時會重新開啟。關閉伺服器也有的模組會無法進入伺服器。</p>
+      </section>
+      <section>
+        <h3>紀錄檔與回報</h3>
+        <div class="inst-row"><select id="log-file" aria-label="紀錄檔" data-no-t></select><span class="btn-row"><button type="button" class="small solid" id="log-upload">上傳並複製連結</button><button type="button" class="small" data-open="logs">開啟紀錄檔資料夾</button></span></div>
+        <pre class="log-view" id="log-view" data-no-t></pre>
+        <p class="hint">遊戲出問題時，選擇 latest.log 或最新的崩潰報告，按「上傳並複製連結」，再把連結貼到 Discord 回報。上傳到 mclo.gs 後，拿到連結的人都能看到內容。</p>
+      </section>
+    </div>
+  </section>
+
   <section class="view sheet" id="view-account" hidden>
     <h2>帳號與外觀</h2>
     <div class="sheet-body settings account-page">
@@ -189,6 +215,26 @@
         <h3>更新</h3>
         <label class="check"><input type="checkbox" id="auto-update"><span>自動更新遊戲</span></label>
         <p class="hint">偵測到模組包新版本時，在背景自動下載安裝；遊戲執行中會等關閉後再更新。</p>
+        <div class="btn-row gap"><button type="button" class="small" id="check-update">檢查更新</button></div>
+      </section>
+      <section>
+        <h3>遊戲視窗</h3>
+        <div class="inst-row"><label class="num">寬<input type="number" id="win-w" min="640" max="7680" step="1" placeholder="自動"></label><label class="num">高<input type="number" id="win-h" min="480" max="4320" step="1" placeholder="自動"></label><button type="button" class="small" id="win-auto">自動</button></div>
+        <p class="hint">遊戲開啟時的視窗大小，空白＝遊戲預設。全螢幕在「遊戲設定」→「畫面」。</p>
+      </section>
+      <section>
+        <h3>Java</h3>
+        <label class="check"><input type="radio" name="java" value="auto"><span>自動（啟動器安裝的 Java 21）</span></label>
+        <label class="check"><input type="radio" name="java" value="custom"><span>自訂</span></label>
+        <div class="inst-row"><input class="text" id="java-path" readonly placeholder="javaw.exe 的位置" aria-label="Java 執行檔" data-no-t><button type="button" class="small" id="java-pick">選擇…</button></div>
+        <label class="field">額外 JVM 參數<input class="text" id="jvm-args" placeholder="例如 -XX:+UseZGC" spellcheck="false" data-no-t></label>
+        <p class="hint">Minecraft 1.21.1 需要 Java 21 以上。記憶體請用上面的滑桿調整，不要在參數裡另外寫 -Xmx。</p>
+      </section>
+      <section>
+        <h3>伺服器</h3>
+        <label class="field">伺服器位址<input class="text" id="server-addr" spellcheck="false" data-no-t></label>
+        <label class="check"><input type="checkbox" id="auto-join"><span>開始遊戲後直接連線到伺服器</span></label>
+        <p class="hint">直接連線只在「使用 Savaru 啟動器直接啟動」時有效；官方啟動器請在遊戲的多人遊戲清單選擇伺服器。</p>
       </section>
       <section>
         <h3>啟動</h3>
@@ -199,7 +245,7 @@
         <h3>遊戲檔案</h3>
         <div class="btn-row">
           <button type="button" class="small" data-open="game">開啟遊戲資料夾</button>
-          <button type="button" class="small" data-open="logs">開啟紀錄檔</button>
+          <button type="button" class="small" data-view="manage">紀錄檔與回報</button>
           <button type="button" class="small" id="repair">檢查並修復</button>
         </div>
         <p class="hint">遊戲出錯或模組遺失時使用「檢查並修復」：逐一比對每個檔案，損壞或遺失的會重新下載。</p>

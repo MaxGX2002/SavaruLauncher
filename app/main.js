@@ -1,4 +1,4 @@
-const { app, BrowserWindow, ipcMain, shell, safeStorage, clipboard } = require('electron');
+const { app, BrowserWindow, ipcMain, shell, safeStorage, clipboard, dialog } = require('electron');
 const path = require('path');
 const fs = require('fs');
 const os = require('os');
@@ -42,9 +42,16 @@ function systemLang() {
 }
 function settings() {
   // launcher: 'official' = hand off to the official Minecraft Launcher (default), 'direct' = our own Microsoft sign-in.
-  const def = { memoryMb: totalMemMb >= 15000 ? 8192 : totalMemMb >= 11000 ? 6144 : 4096, hideOnLaunch: true, uiSound: true, autoUpdate: true, launcher: 'official', lang: systemLang() };
-  return { ...def, ...readJson(F.settings, {}) };
+  // width/height 0 = the game's own window size; javaPath '' = the Java the launcher installs; server '' = the feed's.
+  const def = { memoryMb: totalMemMb >= 15000 ? 8192 : totalMemMb >= 11000 ? 6144 : 4096, hideOnLaunch: true, uiSound: true, autoUpdate: true, launcher: 'official', lang: systemLang(),
+    width: 0, height: 0, javaPath: '', jvmArgs: '', server: '', autoJoin: false, instance: '', instances: [] };
+  const s = { ...def, ...readJson(F.settings, {}) };
+  if (s.instance && !s.instances.some(i => i.id === s.instance)) s.instance = '';
+  return s;
 }
+// The selected instance's folders (see game.layout).
+const LAY = () => game.layout(BASE, settings().instance);
+const launchOpts = s => ({ memoryMb: s.memoryMb, inst: s.instance, name: s.instances.find(i => i.id === s.instance)?.name, width: s.width, height: s.height, java: s.javaPath, jvmArgs: s.jvmArgs });
 
 // Account: Microsoft refresh token + the current Minecraft session, encrypted with Windows DPAPI.
 function loadAccount() {
@@ -140,7 +147,7 @@ function applySelfUpdate(src) {
 const newer = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
 
 function view() {
-  const inst = game.isInstalled(BASE, feed);
+  const inst = game.isInstalled(BASE, feed, settings().instance);
   const acc = DEV_OFFLINE ? { name: DEV_OFFLINE } : loadAccount()?.mc;
   return {
     feed: feed && { version: feed.pack.version, minecraft: feed.minecraft, loader: feed.loader, server: feed.server, news: feed.news, files: feed.files.length, sizeMb: Math.round(feed.files.reduce((s, f) => s + f.size, 0) / 1048576) },
@@ -178,14 +185,14 @@ async function exclusive(fn) {
 async function ensureInstalled(repair) {
   await loadFeed();
   if (!feed) throw new Error('no_feed');
-  await game.install(BASE, feed, { repair, onProgress: p => send('progress', p) });
+  await game.install(BASE, feed, { repair, onProgress: p => send('progress', p), inst: settings().instance });
 }
 
 // The game holds logs/latest.log open while it runs (from either launcher), and Windows refuses to rename an
 // open file, so this also sees a game the official launcher started. Mod jars must not change under it.
 function gameRunning() {
   if (gameProc) return true;
-  const log = path.join(game.layout(BASE).game, 'logs', 'latest.log');
+  const log = path.join(LAY().game, 'logs', 'latest.log');
   try { fs.renameSync(log, log + '.chk'); fs.renameSync(log + '.chk', log); return false; } catch (e) { return e.code !== 'ENOENT'; }
 }
 
@@ -194,7 +201,7 @@ function gameRunning() {
 // ponytail: a first install still waits for Play, it is several GB.
 async function autoUpdate() {
   if (!settings().autoUpdate || busy || gameRunning()) return;
-  const inst = game.isInstalled(BASE, feed);
+  const inst = game.isInstalled(BASE, feed, settings().instance);
   if (!feedOnline || !inst.version || inst.upToDate || busy || gameRunning()) return;
   try {
     await exclusive(() => ensureInstalled(false));
@@ -214,13 +221,13 @@ async function poll() {
 }
 
 /* ---------- game settings page: options.txt, Modern KeyBinding's keys file, the SaveMyKeybinds presets ---------- */
-const optPath = rel => U.safeJoin(game.layout(BASE).game, rel);
+const optPath = rel => U.safeJoin(LAY().game, rel);
 const readOpt = rel => { try { return O.load(fs.readFileSync(optPath(rel), 'utf8'), rel); } catch { return null; } };
 const writeOpt = (rel, m) => { fs.mkdirSync(path.dirname(optPath(rel)), { recursive: true }); fs.writeFileSync(optPath(rel), O.dump(m, rel)); };
 // The pack's own values: the copy saved at the last install, else straight from the installed pack zip.
 function packDefault(rel) {
-  const L = game.layout(BASE);
-  try { return O.load(fs.readFileSync(U.safeJoin(path.join(L.cache, 'override-base'), rel), 'utf8'), rel); } catch {}
+  const L = LAY();
+  try { return O.load(fs.readFileSync(U.safeJoin(L.overrideBase, rel), 'utf8'), rel); } catch {}
   try {
     const v = JSON.parse(fs.readFileSync(L.state, 'utf8')).packVersion;
     const e = U.zipPick(path.join(L.cache, 'packs', v + '.zip'), n => n === 'overrides/' + rel)[0];
@@ -256,7 +263,7 @@ function gameOptions() {
   if (!opts) return { installed: false };
   const defs = packDefault('options.txt'), list = presets(), active = activePreset(opts, list);
   const ids = [...opts.keys()].filter(k => k.startsWith('key_')).map(k => k.slice(4));
-  const lang = settings().lang, ver = game.isInstalled(BASE, feed).version;
+  const lang = settings().lang, ver = game.isInstalled(BASE, feed, settings().instance).version;
   if (namesCache?.lang !== lang || namesCache?.ver !== ver) {
     const file = path.join(game.layout(BASE).cache, `names-${ver}-${lang}.json`);
     let n = readJson(file, null);
@@ -335,6 +342,65 @@ async function setSkin({ png, variant } = {}) {
   return skin();
 }
 
+// Game window, Java and server fields of a settings change; a value that does not check out keeps the old one.
+function checkLaunch(s, cur) {
+  const size = (v, min, max, d) => (v === undefined ? d : Number(v) === 0 ? 0 : Number.isInteger(Number(v)) && v >= min && v <= max ? Number(v) : d);
+  const java = s.javaPath === undefined ? cur.javaPath : s.javaPath === '' || (/^javaw?\.exe$/i.test(path.basename(String(s.javaPath))) && fs.existsSync(String(s.javaPath))) ? String(s.javaPath) : cur.javaPath;
+  const args = s.jvmArgs === undefined ? cur.jvmArgs : String(s.jvmArgs).replace(/[\r\n]+/g, ' ').trim().slice(0, 1000);
+  const server = s.server === undefined ? cur.server : /^([a-zA-Z0-9.-]{1,253}(:\d{1,5})?)?$/.test(String(s.server).trim()) ? String(s.server).trim() : cur.server;
+  return { width: size(s.width, 640, 7680, cur.width), height: size(s.height, 480, 4320, cur.height), javaPath: java, jvmArgs: args, server, autoJoin: s.autoJoin ?? cur.autoJoin };
+}
+
+/* ---------- mods page: the selected instance's mods folder; switching off = renaming to .jar.disabled ---------- */
+const modInfo = new Map(); // file|size|mtime → { id, name, version }
+function mods() {
+  const dir = path.join(LAY().game, 'mods');
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => /\.jar(\.disabled)?$/.test(f)) : [];
+  const pack = new Set([...(feed?.files || []).map(f => f.path), ...Object.keys(readJson(LAY().state, {}).overrides || {})].filter(p => p.startsWith('mods/')).map(p => p.slice(5)));
+  return { running: gameRunning(), list: files.map(f => {
+    const full = path.join(dir, f), st = fs.statSync(full), key = `${f}|${st.size}|${st.mtimeMs}`;
+    if (!modInfo.has(key)) {
+      let m = {};
+      try { const e = U.zipPick(full, n => n === 'fabric.mod.json')[0]; if (e) m = JSON.parse(e.data.toString('utf8').replace(/^\uFEFF/, '')); } catch {}
+      modInfo.set(key, { id: m.id || '', name: typeof m.name === 'string' ? m.name : '', version: typeof m.version === 'string' ? m.version : '' });
+    }
+    const jar = f.replace(/\.disabled$/, '');
+    return { file: jar, on: f === jar, pack: pack.has(jar), size: st.size, ...modInfo.get(key) };
+  }).sort((a, b) => (a.name || a.file).localeCompare(b.name || b.file)) };
+}
+function modToggle({ file, on } = {}) {
+  if (gameRunning()) throw new Error('game_running');
+  const dir = path.join(LAY().game, 'mods'), jar = path.basename(String(file));
+  if (!/\.jar$/.test(jar)) throw new Error('bad_option');
+  const [from, to] = on ? [jar + '.disabled', jar] : [jar, jar + '.disabled'];
+  if (fs.existsSync(path.join(dir, from))) fs.renameSync(path.join(dir, from), path.join(dir, to));
+  return mods();
+}
+
+/* ---------- logs page: latest.log and crash reports; "report" uploads one to mclo.gs and returns its link ---------- */
+function logFiles() {
+  const L = LAY(), out = [];
+  const add = (rel, label) => { try { const st = fs.statSync(path.join(L.game, rel)); out.push({ rel, label, size: st.size, at: st.mtimeMs }); } catch {} };
+  add('logs/latest.log', 'latest.log');
+  const cr = path.join(L.game, 'crash-reports');
+  if (fs.existsSync(cr)) for (const f of fs.readdirSync(cr).filter(f => f.endsWith('.txt')).sort().reverse().slice(0, 10)) add('crash-reports/' + f, f);
+  return out;
+}
+const logPath = rel => { if (!logFiles().some(f => f.rel === rel)) throw new Error('bad_option'); return path.join(LAY().game, rel); };
+function logRead(rel) {
+  const file = logPath(rel), size = fs.statSync(file).size, n = Math.min(size, 262144), b = Buffer.alloc(n);
+  const fd = fs.openSync(file, 'r'); try { fs.readSync(fd, b, 0, n, size - n); } finally { fs.closeSync(fd); }
+  return { text: b.toString('utf8'), cut: size > n };
+}
+async function logUpload(rel) {
+  const text = fs.readFileSync(logPath(rel), 'utf8').slice(-10 * 1048576); // mclo.gs takes up to 10 MB
+  const r = await fetch('https://api.mclo.gs/1/log', { method: 'POST', headers: { 'User-Agent': U.UA }, body: new URLSearchParams({ content: text }) }).catch(() => null);
+  const j = r?.ok ? await r.json().catch(() => null) : null;
+  if (!j?.success || !/^https:\/\//.test(j.url)) throw new Error('upload_failed');
+  clipboard.writeText(j.url);
+  return j.url;
+}
+
 const handlers = {
   init: async () => { await loadFeed(); return view(); },
   refresh: async () => { await loadFeed(); return view(); },
@@ -345,7 +411,7 @@ const handlers = {
     if (!DEV_OFFLINE && settings().launcher !== 'direct') {
       const launch = officialLauncher();
       await ensureInstalled(false);
-      await game.officialProfile(BASE, feed, MC_DIR, { memoryMb: settings().memoryMb, icon: 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'img', 'profile-icon.png')).toString('base64') });
+      await game.officialProfile(BASE, feed, MC_DIR, { ...launchOpts(settings()), icon: 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'img', 'profile-icon.png')).toString('base64') });
       launch();
       return { ...view(), official: true };
     }
@@ -353,7 +419,7 @@ const handlers = {
     await ensureInstalled(false);
     send('progress', { phase: 'launch' });
     const s = settings();
-    const cmd = game.launchCommand(BASE, feed, acc, { memoryMb: s.memoryMb, msaClientId: CLIENT_ID });
+    const cmd = game.launchCommand(BASE, feed, acc, { ...launchOpts(s), msaClientId: CLIENT_ID, server: s.autoJoin ? s.server || feed.server?.address : '' });
     gameProc = spawn(cmd.java, cmd.args, { cwd: cmd.cwd, stdio: 'ignore', windowsHide: false });
     const started = Date.now();
     gameProc.on('exit', code => {
@@ -381,15 +447,16 @@ const handlers = {
   settings: s => {
     const cur = settings();
     const next = { memoryMb: Math.max(2048, Math.min(Number(s.memoryMb) || cur.memoryMb, totalMemMb - 1024)), hideOnLaunch: s.hideOnLaunch ?? cur.hideOnLaunch, uiSound: s.uiSound ?? cur.uiSound, autoUpdate: s.autoUpdate ?? cur.autoUpdate,
-      launcher: ['official', 'direct'].includes(s.launcher) ? s.launcher : cur.launcher, lang: LANGS.includes(s.lang) ? s.lang : cur.lang };
+      launcher: ['official', 'direct'].includes(s.launcher) ? s.launcher : cur.launcher, lang: LANGS.includes(s.lang) ? s.lang : cur.lang,
+      ...checkLaunch(s, cur), instances: cur.instances, instance: s.instance !== undefined && (s.instance === '' || cur.instances.some(i => i.id === s.instance)) ? s.instance : cur.instance };
     writeJson(F.settings, next);
     if (next.autoUpdate && !cur.autoUpdate) setTimeout(autoUpdate, 500);
     return view();
   },
   ping: async () => { if (!feed?.server) return null; try { return await ping(feed.server.address); } catch { return null; } },
   open: what => {
-    const L = game.layout(BASE);
-    const target = { game: L.game, logs: path.join(L.game, 'logs'), crash: path.join(L.game, 'crash-reports') }[what];
+    const L = LAY();
+    const target = { game: L.game, logs: path.join(L.game, 'logs'), crash: path.join(L.game, 'crash-reports'), mods: path.join(L.game, 'mods') }[what];
     if (target) { fs.mkdirSync(target, { recursive: true }); return shell.openPath(target); }
   },
   link: url => { if (/^https:\/\//.test(url)) return shell.openExternal(url); },
@@ -415,6 +482,39 @@ const handlers = {
     if (!r?.ok) throw new Error('comment_failed');
   },
   'game-options': () => gameOptions(),
+  mods: () => mods(),
+  'mod-toggle': c => modToggle(c),
+  logs: () => logFiles(),
+  'log-read': rel => logRead(String(rel)),
+  'log-upload': rel => logUpload(String(rel)),
+  'pick-java': async () => {
+    const r = await dialog.showOpenDialog(win, { properties: ['openFile'], filters: [{ name: 'Java', extensions: ['exe'] }] });
+    if (r.canceled || !r.filePaths[0]) return view();
+    let p = r.filePaths[0];
+    const w = path.join(path.dirname(p), 'javaw.exe');
+    if (/^java\.exe$/i.test(path.basename(p)) && fs.existsSync(w)) p = w; // javaw opens no console window
+    return handlers.settings({ javaPath: p });
+  },
+  // Instances: extra game folders beside the main one (see game.layout). The pack installs into one on its first Play.
+  'instance-add': name => {
+    if (busy || gameRunning()) throw new Error('busy');
+    const s = settings(), n = String(name ?? '').trim().slice(0, 24);
+    if (!n || s.instances.length >= 10) throw new Error('bad_option');
+    const id = Date.now().toString(36);
+    writeJson(F.settings, { ...s, instances: [...s.instances, { id, name: n }], instance: id });
+    return view();
+  },
+  'instance-del': async id => {
+    if (busy || gameRunning()) throw new Error('busy');
+    const s = settings();
+    if (!id || !s.instances.some(i => i.id === id)) throw new Error('bad_option');
+    const L = game.layout(BASE, id);
+    // to the Recycle Bin, saves included, so a wrong click can be undone
+    if (fs.existsSync(L.game)) await shell.trashItem(L.game);
+    for (const f of [L.state, L.overrideBase]) fs.rmSync(f, { recursive: true, force: true });
+    writeJson(F.settings, { ...s, instances: s.instances.filter(i => i.id !== id), instance: s.instance === id ? '' : s.instance });
+    return view();
+  },
   'game-option-set': c => setGameOption(c),
   skin: () => skin(),
   'skin-set': s => setSkin(s),

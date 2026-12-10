@@ -36,6 +36,7 @@ const ERR = {
   not_installed: '請先安裝模組包。',
   bad_option: '這個設定值無法使用。',
   skin_size: '皮膚必須是 64×64 或 64×32 的 PNG 圖檔。',
+  upload_failed: '上傳失敗，請稍後再試。',
 };
 const errText = e => {
   const m = e?.message || String(e);
@@ -84,11 +85,7 @@ function render(v) {
   $('#nav-version').textContent = v.feed?.version || '';
   $('#build').textContent = t('啟動器 {v}', { v: v.launcherVersion }) + (v.installed ? t('・已安裝 {v}', { v: v.installed }) : '');
 
-  const acc = $('#account');
-  acc.classList.toggle('signed-out', !v.account);
-  acc.innerHTML = v.account
-    ? `<span class="avatar">${esc(v.account.name[0].toUpperCase())}</span><span><b>${esc(v.account.name)}</b><small>${t('Microsoft 帳號')}</small></span>`
-    : `<span class="avatar">✦</span><span><b>${t('登入 Microsoft')}</b><small>${t('直接啟動需要正版帳號')}</small></span>`;
+  renderAccount();
   $('#acct-name').textContent = v.account ? v.account.name : t('尚未登入');
   $('#logout').hidden = !v.account;
 
@@ -104,6 +101,16 @@ function render(v) {
   $$('input[name="launcher"]').forEach(r => { r.checked = r.value === v.settings.launcher; });
   $('#ui-sound').checked = v.settings.uiSound;
   $('#auto-update').checked = v.settings.autoUpdate;
+  // a field the player is typing in keeps their text
+  const put = (el, val) => { if (document.activeElement !== el) el.value = val; };
+  put($('#win-w'), v.settings.width || ''); put($('#win-h'), v.settings.height || '');
+  $$('input[name="java"]').forEach(r => { r.checked = r.value === (v.settings.javaPath ? 'custom' : 'auto'); });
+  $('#java-path').value = v.settings.javaPath;
+  put($('#jvm-args'), v.settings.jvmArgs);
+  $('#server-addr').placeholder = v.feed?.server?.address || '';
+  put($('#server-addr'), v.settings.server);
+  $('#auto-join').checked = v.settings.autoJoin;
+  renderInstances();
   if (v.account && !$('#c-name').value) $('#c-name').value = v.account.name;
 
   selfUpdate(v.selfUpdate);
@@ -111,6 +118,32 @@ function render(v) {
 
   if (!phase && !running) idleStatus();
   setButtons();
+}
+
+// The sidebar account button; signed in, the avatar is the face of the player's own skin.
+let face = null, faceBusy = false;
+function renderAccount() {
+  const v = V, acc = $('#account');
+  acc.classList.toggle('signed-out', !v.account);
+  const pic = v.account && face?.name === v.account.name ? `<img src="${face.url}" alt="">` : esc(v.account?.name[0].toUpperCase() || '✦');
+  acc.innerHTML = v.account
+    ? `<span class="avatar">${pic}</span><span><b>${esc(v.account.name)}</b><small>${t('Microsoft 帳號')}</small></span>`
+    : `<span class="avatar">✦</span><span><b>${t('登入 Microsoft')}</b><small>${t('直接啟動需要正版帳號')}</small></span>`;
+  if (v.account && face?.name !== v.account.name) loadFace(v.account.name);
+}
+async function loadFace(name) {
+  if (faceBusy) return;
+  faceBusy = true;
+  try {
+    const s = await api.call('skin');
+    const img = s.png && await pngImage(s.png), c = document.createElement('canvas');
+    c.width = c.height = 64;
+    const g = c.getContext('2d');
+    g.imageSmoothingEnabled = false;
+    if (img) { g.drawImage(img, 8, 8, 8, 8, 0, 0, 64, 64); g.drawImage(img, 40, 8, 8, 8, 0, 0, 64, 64); } // face, then the hat layer
+    face = img ? { name, url: c.toDataURL() } : { name, url: '' };
+    if (face.url) renderAccount();
+  } catch { face = { name, url: '' }; } finally { faceBusy = false; } // ponytail: no retry; a sign-in or skin change resets it
 }
 
 // Launcher update banner. Packaged builds update themselves (download → restart); a build without that,
@@ -186,7 +219,8 @@ function go(view) {
   const cur = $(`.nav button[data-view="${view}"]`), mark = $('.nav-mark');
   mark.hidden = !cur; // the account page has no nav entry
   if (cur) { mark.style.height = cur.offsetHeight + 'px'; mark.style.transform = `translateY(${cur.offsetTop}px)`; }
-  for (const id of ['home', 'gallery', 'mods', 'community', 'notes', 'game', 'settings', 'account']) $('#view-' + id).hidden = id !== view;
+  for (const id of ['home', 'gallery', 'mods', 'community', 'notes', 'game', 'manage', 'settings', 'account']) $('#view-' + id).hidden = id !== view;
+  if (view === 'manage') { renderInstances(); loadMods(); loadLogs(); }
   if (view === 'game') loadGameOptions();
   if (view === 'account') loadSkin();
   if (view !== 'gallery') $('#reel').pause();
@@ -461,7 +495,7 @@ api.on('game', g => {
   running = g.running;
   if (g.running) { setStatus(t('遊戲執行中'), t('關閉遊戲後會回到這裡')); setBar(100, 'full'); }
   else if (g.error) failed(new Error(g.error));
-  else if (g.code) { setStatus(t('遊戲異常結束（代碼 {code}）', { code: g.code }), '', { error: true, action: { label: t('開啟紀錄檔'), run: () => api.call('open', 'logs') } }); setBar(0); }
+  else if (g.code) { setStatus(t('遊戲異常結束（代碼 {code}）', { code: g.code }), '', { error: true, action: { label: t('紀錄檔與回報'), run: () => go('manage') } }); setBar(0); }
   else idleStatus();
   setButtons();
   selfUpdate(V?.selfUpdate);
@@ -521,6 +555,103 @@ $('#ui-sound').addEventListener('change', async e => render(await api.call('sett
 $('#auto-update').addEventListener('change', async e => render(await api.call('settings', { autoUpdate: e.target.checked })));
 $$('[data-open]').forEach(b => b.addEventListener('click', () => api.call('open', b.dataset.open)));
 $$('[data-win]').forEach(b => b.addEventListener('click', () => api.call('win', b.dataset.win)));
+$('#check-update').addEventListener('click', async e => {
+  const b = e.currentTarget;
+  b.disabled = true;
+  try {
+    const v = await api.call('refresh');
+    if (!phase && !running) render(v);
+    if (!v.feedOnline) toast(t('無法連線檢查更新，請檢查網路。'), true);
+    else if (v.launcherUpdate) toast(t('有新版啟動器 {v}，正在下載，完成後會自動重新開啟。', { v: v.launcherUpdate.version }));
+    else if (v.installed && !v.upToDate) toast(t('模組包有新版本 {v}，按「開始遊戲」就會更新。', { v: v.feed.version }));
+    else toast(t('啟動器和模組包都是最新版本。'));
+  } catch (err) { toast(errText(err), true); } finally { b.disabled = false; }
+});
+const setting = async (c, el) => {
+  const v = await api.call('settings', c);
+  render(v);
+  if (el && el.value.trim() !== String(v.settings[Object.keys(c)[0]] || '')) { toast(t(ERR.bad_option), true); el.value = v.settings[Object.keys(c)[0]] || ''; }
+};
+$('#win-w').addEventListener('change', e => setting({ width: Number(e.target.value) || 0 }, e.target));
+$('#win-h').addEventListener('change', e => setting({ height: Number(e.target.value) || 0 }, e.target));
+$('#win-auto').addEventListener('click', () => setting({ width: 0, height: 0 }));
+$$('input[name="java"]').forEach(r => r.addEventListener('change', async e => {
+  if (e.target.value === 'auto') return setting({ javaPath: '' });
+  render(await api.call('pick-java'));
+}));
+$('#java-pick').addEventListener('click', async () => render(await api.call('pick-java')));
+$('#jvm-args').addEventListener('change', e => setting({ jvmArgs: e.target.value }));
+$('#server-addr').addEventListener('change', e => setting({ server: e.target.value.trim() }, e.target));
+$('#auto-join').addEventListener('change', e => setting({ autoJoin: e.target.checked }));
+
+/* ---------- instances, mods, logs (實例與模組 page) ---------- */
+function renderInstances() {
+  const s = V?.settings;
+  if (!s) return;
+  $('#inst').innerHTML = [{ id: '', name: t('主要實例') }, ...s.instances].map(i => `<option value="${esc(i.id)}">${esc(i.name)}</option>`).join('');
+  $('#inst').value = s.instance;
+  $('#inst-del').disabled = !s.instance;
+}
+$('#inst').addEventListener('change', async e => {
+  try { render(await api.call('settings', { instance: e.target.value })); toast(t('已切換到「{name}」', { name: e.target.selectedOptions[0].textContent })); } catch (err) { toast(errText(err), true); }
+  if (!$('#view-manage').hidden) { loadMods(); loadLogs(); }
+  if (!$('#view-game').hidden) loadGameOptions();
+});
+$('#inst-add').addEventListener('click', () => { $('#inst-form').hidden = false; $('#inst-name').focus(); });
+$('#inst-cancel').addEventListener('click', () => { $('#inst-form').hidden = true; });
+$('#inst-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  try { render(await api.call('instance-add', $('#inst-name').value)); $('#inst-form').hidden = true; $('#inst-name').value = ''; toast(t('已建立實例，按「開始遊戲」會把模組包安裝進去。')); loadMods(); loadLogs(); }
+  catch (err) { toast(errText(err), true); }
+});
+$('#inst-del').addEventListener('click', async () => {
+  const cur = V.settings.instances.find(i => i.id === V.settings.instance);
+  if (!cur || !confirm(t('刪除實例「{name}」？整個資料夾（包括存檔）會移到資源回收筒。', { name: cur.name }))) return;
+  try { render(await api.call('instance-del', cur.id)); toast(t('已刪除實例')); loadMods(); loadLogs(); } catch (err) { toast(errText(err), true); }
+});
+
+let MODLIST = null;
+async function loadMods() {
+  try { MODLIST = await api.call('mods'); } catch (e) { MODLIST = null; $('#mod-list').innerHTML = ''; $('#mods-note').textContent = errText(e); return; }
+  renderModList();
+}
+function renderModList() {
+  if (!MODLIST) return;
+  const q = $('#mods-filter').value.trim().toLowerCase(), all = MODLIST.list;
+  const list = all.filter(m => !q || `${m.name} ${m.file} ${m.id}`.toLowerCase().includes(q));
+  $('#mods-note').textContent = !all.length ? t('安裝模組包後（第一次按「開始遊戲」）就會出現在這裡。')
+    : t('共 {n} 個模組，已關閉 {off} 個。', { n: num(all.length), off: num(all.filter(m => !m.on).length) }) + (MODLIST.running ? ' ' + t('遊戲執行中，關閉遊戲後才能切換。') : '');
+  $('#mod-list').innerHTML = list.map(m => `<label class="mod-row${m.on ? '' : ' off'}"><input type="checkbox" data-mod="${esc(m.file)}" ${m.on ? 'checked' : ''} ${MODLIST.running ? 'disabled' : ''}>`
+    + `<span><b>${esc(m.name || m.file)}</b>${m.version ? `<em>${esc(m.version)}</em>` : ''}<small>${esc(m.file)}${m.pack ? '' : ' · ' + esc(t('自行加入'))}</small></span></label>`).join('')
+    || (all.length ? `<p class="hint">${t('沒有符合的模組。')}</p>` : '');
+}
+$('#mods-filter').addEventListener('input', renderModList);
+$('#mod-list').addEventListener('change', async e => {
+  const c = e.target.closest('[data-mod]');
+  if (!c) return;
+  try { MODLIST = await api.call('mod-toggle', { file: c.dataset.mod, on: c.checked }); renderModList(); } catch (err) { c.checked = !c.checked; toast(errText(err), true); }
+});
+
+async function loadLogs() {
+  const files = await api.call('logs').catch(() => []), sel = $('#log-file'), keep = sel.value;
+  sel.innerHTML = files.map(f => `<option value="${esc(f.rel)}">${esc(f.label)} · ${new Date(f.at).toLocaleString(LANG === 'en' ? 'en' : 'zh-TW', { dateStyle: 'short', timeStyle: 'short' })}</option>`).join('');
+  if (files.some(f => f.rel === keep)) sel.value = keep;
+  $('#log-upload').disabled = !files.length;
+  showLog();
+}
+async function showLog() {
+  const rel = $('#log-file').value, box = $('#log-view');
+  if (!rel) return void (box.textContent = t('還沒有紀錄檔。'));
+  try { const r = await api.call('log-read', rel); box.textContent = (r.cut ? '…\n' : '') + r.text; box.scrollTop = box.scrollHeight; } catch (e) { box.textContent = errText(e); }
+}
+$('#log-file').addEventListener('change', showLog);
+$('#log-upload').addEventListener('click', async e => {
+  const b = e.currentTarget, rel = $('#log-file').value;
+  if (!rel) return;
+  b.disabled = true;
+  try { const url = await api.call('log-upload', rel); toast(t('已上傳，連結已複製：{url}', { url })); } catch (err) { toast(errText(err), true); } finally { b.disabled = false; }
+});
+
 $('#launcher-update-get').addEventListener('click', () => V.launcherUpdate?.url && api.call('link', V.launcherUpdate.url));
 
 /* ---------- server status: every 15 s, every 5 s while it does not answer ---------- */
@@ -727,6 +858,7 @@ $('#skin-apply').addEventListener('click', async () => {
   try {
     const s = await api.call('skin-set', { png: skinNew.b64, variant: $('input[name="skin-model"]:checked').value });
     drawSkin($('#skin-now'), s.png && await pngImage(s.png), s.variant === 'slim');
+    face = null; renderAccount();
     skinNew = null; drawSkin($('#skin-new'), null); $('#skin-new-cap').textContent = t('選擇檔案後在這裡預覽');
     toast(t('皮膚已更新'));
   } catch (e) { b.disabled = false; toast(errText(e), true); }
