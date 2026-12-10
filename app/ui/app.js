@@ -682,7 +682,22 @@ const VIDEO = [
   ['guiScale', 'options.guiScale', 0, 6, 1, Number, String, v => (v == 0 ? nm('options.guiScale.auto') || t('自動') : v)],
   ['fov', 'options.fov', 30, 110, 1, s => Math.round(70 + 40 * s), v => String((v - 70) / 40), v => v],
   ['gamma', 'options.gamma', 0, 100, 1, s => Math.round(s * 100), v => String(v / 100), pct],
+  ['fovEffectScale', 'options.fovEffectScale', 0, 100, 1, s => Math.round(s * 100), v => String(v / 100), pct],
+  ['screenEffectScale', 'options.screenEffectScale', 0, 100, 1, s => Math.round(s * 100), v => String(v / 100), pct],
+  ['entityDistanceScaling', 'options.entityDistanceScaling', 50, 500, 25, s => Math.round(s * 100), v => String(v / 100), pct],
+  ['particles', 'options.particles', 0, 2, 1, Number, String, v => nm('options.particles.' + ['all', 'decreased', 'minimal'][v]) || v],
+  ['biomeBlendRadius', 'options.biomeBlendRadius', 0, 7, 1, Number, String, v => (v == 0 ? nm('options.off') || 'OFF' : `${2 * v + 1}x${2 * v + 1}`)],
+  ['mipmapLevels', 'options.mipmapLevels', 0, 4, 1, Number, String, v => (v == 0 ? nm('options.off') || 'OFF' : v)],
 ];
+const CONTROL = [
+  ['mouseSensitivity', 'options.sensitivity', 0, 200, 1, s => Math.round(s * 200), v => String(v / 200), pct],
+  ['damageTiltStrength', 'options.damageTiltStrength', 0, 100, 1, s => Math.round(s * 100), v => String(v / 100), pct],
+];
+// Checkboxes: [options.txt key, label keys (joined with ：)]
+const VIDEO_CHECKS = [['fullscreen', ['options.fullscreen']], ['enableVsync', ['options.vsync']], ['ao', ['options.ao']], ['entityShadows', ['options.entityShadows']], ['bobView', ['options.viewBobbing']]];
+const CONTROL_CHECKS = [['toggleCrouch', ['key.sneak', 'options.key.toggle']], ['toggleSprint', ['key.sprint', 'options.key.toggle']], ['invertYMouse', ['options.invertMouse']]];
+const checks = (box, list) => box.insertAdjacentHTML('beforeend', list.filter(([k]) => k in GO.options).map(([k, labels]) =>
+  `<label class="check"><input type="checkbox" data-opt="${k}" ${GO.options[k] === 'true' ? 'checked' : ''} ${GO.running ? 'disabled' : ''}><span>${esc(labels.map(l => nm(l) || l).join('：'))}</span></label>`).join(''));
 // The game's own key names: KeyboardEvent.code -> key.keyboard.<name>
 const CODES = { Space: 'space', Enter: 'enter', Tab: 'tab', Backspace: 'backspace', CapsLock: 'caps.lock', ShiftLeft: 'left.shift', ShiftRight: 'right.shift',
   ControlLeft: 'left.control', ControlRight: 'right.control', AltLeft: 'left.alt', AltRight: 'right.alt', MetaLeft: 'left.win', MetaRight: 'right.win',
@@ -715,9 +730,9 @@ function optRows(box, rows) {
 function renderGameOptions() {
   optRows($('#go-sound'), SOUND);
   optRows($('#go-video'), VIDEO);
-  if ('fullscreen' in GO.options) {
-    $('#go-video').insertAdjacentHTML('beforeend', `<label class="check"><input type="checkbox" data-opt="fullscreen" ${GO.options.fullscreen === 'true' ? 'checked' : ''} ${GO.running ? 'disabled' : ''}><span>${esc(nm('options.fullscreen') || 'Fullscreen')}</span></label>`);
-  }
+  checks($('#go-video'), VIDEO_CHECKS);
+  optRows($('#go-control'), CONTROL);
+  checks($('#go-control'), CONTROL_CHECKS);
   $('#key-tabs').innerHTML = GO.presets.map(p => `<button type="button" role="tab" data-tab="${esc(p.name)}" aria-selected="${p.name === keyTab}">${esc(p.name)}${p.active ? `<em>${esc(t('使用中'))}</em>` : ''}</button>`).join('');
   const cur = GO.presets.find(p => p.name === keyTab);
   $('#key-hint').textContent = !cur ? t('找不到按鍵設定組。')
@@ -751,13 +766,13 @@ async function setOpt(c) {
   return true;
 }
 $('#view-game').addEventListener('input', e => {
-  const k = e.target.dataset.opt, row = [...SOUND, ...VIDEO].find(r => r[0] === k);
+  const k = e.target.dataset.opt, row = [...SOUND, ...VIDEO, ...CONTROL].find(r => r[0] === k);
   if (row) e.target.nextElementSibling.textContent = row[7](Number(e.target.value));
 });
 $('#view-game').addEventListener('change', async e => {
   const k = e.target.dataset.opt;
   if (!k) return;
-  const row = [...SOUND, ...VIDEO].find(r => r[0] === k);
+  const row = [...SOUND, ...VIDEO, ...CONTROL].find(r => r[0] === k);
   if (await setOpt({ option: k, value: row ? row[6](Number(e.target.value)) : String(e.target.checked) })) renderGameOptions();
 });
 $('#view-game').addEventListener('click', async e => {

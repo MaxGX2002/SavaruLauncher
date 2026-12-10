@@ -29,7 +29,8 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
 body {
-  display: grid; grid-template-columns: 284px 1fr;
+  /* the row is the window: a sidebar taller than the window must not stretch it and push the dock (Play) out of view */
+  display: grid; grid-template-columns: 284px 1fr; grid-template-rows: minmax(0, 1fr);
   background: var(--night); color: var(--on-dark);
   font: 14px/1.55 var(--font);
   overflow: hidden; user-select: none;
@@ -47,7 +48,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--ember); out
 .sidebar {
   position: relative; display: flex; flex-direction: column;
   padding: 30px 22px 18px; color: var(--ink); background: var(--paper);
-  z-index: 2;
+  z-index: 2; min-height: 0; overflow-y: auto; scrollbar-width: none;
 }
 .drag-strip { position: absolute; inset: 0 0 auto; height: 28px; -webkit-app-region: drag; }
 .logo { width: 240px; margin: 0 auto 2px; display: block; animation: drop 0.9s var(--ease) 0.1s both; }
@@ -87,14 +88,15 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--ember); out
 
 /* Discord / CurseForge: flat icon buttons under the page list (Simple Icons paths, CC0) */
 .socials { display: flex; gap: 8px; padding: 14px 0 0 28px; animation: rise 0.7s var(--ease) 0.95s both; }
-/* the sidebar needs ~706 px at full spacing (8 pages since 0.7.0); the window can be 640 px tall */
-@media (max-height: 700px) {
+/* the sidebar needs ~750 px at full spacing (9 pages since 0.8.0); the window can be 640 px tall */
+@media (max-height: 780px) {
   .sidebar { padding-top: 18px; }
   .tagline { margin: 0 -6px 10px; }
   .tagline p + p { display: none; }
   .nav button { padding-top: 7px; padding-bottom: 7px; }
   .socials { padding-top: 8px; }
 }
+@media (max-height: 680px) { .tagline { display: none; } .logo { margin-bottom: 14px; } }
 .social {
   display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 0; border-radius: 4px;
   background: var(--paper-2); color: var(--ink-2); transition: background 0.25s ease, color 0.25s ease, transform 0.3s var(--ease);
@@ -320,7 +322,7 @@ video.bg-img { width: 100%; height: 100%; object-fit: cover; }
 .opt > span { color: var(--on-dark-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .opt input { accent-color: var(--crimson-hi); min-width: 0; }
 .opt output { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
-.opt-grid .check { grid-column: 1 / -1; margin-top: 4px; font-size: 13px; }
+.opt-grid .check { margin-top: 4px; font-size: 13px; }
 .reset { border: 0; background: none; padding: 0; width: 20px; color: var(--on-dark-3); font-size: 14px; transition: color 0.2s ease, transform 0.3s var(--ease); }
 .reset:hover { color: var(--ember); transform: rotate(-90deg); }
 .key-tabs { display: flex; gap: 6px; margin-bottom: 4px; }

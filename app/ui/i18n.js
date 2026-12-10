@@ -145,6 +145,7 @@ const ROWS = [
   ['遊戲設定', '游戏设置', 'Game Settings'],
   ['音量', '音量', 'Volume'],
   ['畫面', '画面', 'Video'],
+  ['操作', '操作', 'Mouse & movement'],
   ['按鍵', '按键', 'Controls'],
   ['按鍵設定組', '按键设置组', 'Key presets'],
   ['搜尋按鍵或模組', '搜索按键或模组', 'Search keys or mods'],

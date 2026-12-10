@@ -237,8 +237,10 @@ function packDefault(rel) {
 }
 // Options the page edits; anything else in options.txt is left alone.
 const OPTIONS = ['renderDistance', 'simulationDistance', 'maxFps', 'guiScale', 'fov', 'gamma', 'fullscreen',
+  'fovEffectScale', 'screenEffectScale', 'entityDistanceScaling', 'particles', 'biomeBlendRadius', 'mipmapLevels',
+  'enableVsync', 'ao', 'entityShadows', 'bobView', 'mouseSensitivity', 'damageTiltStrength', 'toggleCrouch', 'toggleSprint', 'invertYMouse',
   ...['master', 'music', 'record', 'weather', 'block', 'hostile', 'neutral', 'player', 'ambient', 'voice'].map(c => 'soundCategory_' + c)];
-const LABELS = /^(key\.keyboard\.|key\.mouse\.|soundCategory\.|options\.(renderDistance|simulationDistance|framerateLimit|framerate\.unlimited|guiScale|guiScale\.auto|fov|gamma|fullscreen)$)/;
+const LABELS = /^(key\.keyboard\.|key\.mouse\.|soundCategory\.|key\.(sneak|sprint)$|options\.(renderDistance|simulationDistance|framerateLimit|framerate\.unlimited|guiScale|guiScale\.auto|fov|gamma|fullscreen|off|fovEffectScale|screenEffectScale|entityDistanceScaling|particles|particles\.(all|decreased|minimal)|biomeBlendRadius|mipmapLevels|vsync|ao|entityShadows|viewBobbing|sensitivity|damageTiltStrength|invertMouse|key\.toggle)$)/;
 const bindOf = v => String(v).split(':')[0];
 function presets() {
   const dir = optPath(O.PRESETS);
@@ -265,7 +267,7 @@ function gameOptions() {
   const ids = [...opts.keys()].filter(k => k.startsWith('key_')).map(k => k.slice(4));
   const lang = settings().lang, ver = game.isInstalled(BASE, feed, settings().instance).version;
   if (namesCache?.lang !== lang || namesCache?.ver !== ver) {
-    const file = path.join(game.layout(BASE).cache, `names-${ver}-${lang}.json`);
+    const file = path.join(game.layout(BASE).cache, `names2-${ver}-${lang}.json`);
     let n = readJson(file, null);
     if (!n) {
       const want = new Set(ids);
