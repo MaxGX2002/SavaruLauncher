@@ -40,9 +40,12 @@ if (require.main === module) {
   const file = path.join(__dirname, '..', 'feed', 'launcher.json');
   const feed = JSON.parse(fs.readFileSync(file, 'utf8'));
   if (!version || feed.pack.version !== version) { console.error(`usage: news.js <version>  (the feed is ${feed.pack.version})`); process.exit(1); }
-  const date = feed.news[0]?.date;
-  feed.news = news(version);
-  if (date && feed.news[0]) feed.news[0].date = date;
+  const previous = feed.news ?? [];
+  const current = news(version);
+  if (!current.length) { console.error(`no changelog for ${version}`); process.exit(1); }
+  const date = previous.find(entry => entry.title === version)?.date;
+  if (date) current[0].date = date;
+  feed.news = [...current, ...previous.filter(entry => entry.title !== version)];
   fs.writeFileSync(file, JSON.stringify(feed, null, 2));
   console.log(`news ${version}: ${Object.keys(feed.news[0]?.i18n || {}).join(', ') || 'English only'}`);
 }

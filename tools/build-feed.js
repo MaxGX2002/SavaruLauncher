@@ -59,7 +59,8 @@ async function probe(url) {
   const extra = JSON.parse(fs.readFileSync(`${PB}/pack-extra.json`, 'utf8'));
   const refs = JSON.parse(fs.readFileSync(`${PB}/packmap-extra.json`, 'utf8')).referenced;
 
-  const PREV = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).files : [];
+  const previous = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
+  const PREV = previous.files ?? [];
   const files = [];
   for (const m of manifest.files) {
     const a = addons.get(m.fileID);
@@ -129,7 +130,7 @@ async function probe(url) {
     pack: { version, fileId, zip },
     recommendedMemoryMb: 8192,
     server: { name: 'SAVARU', address: 'china-sensors.gl.joinmc.link' },
-    news: require('./news').news(version, CHANGELOG),
+    news: [...require('./news').news(version, CHANGELOG), ...(previous.news ?? []).filter(entry => entry.title !== version)],
     launcher: JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'feed', 'launcher-release.json'), 'utf8')),
     files: out,
   };
