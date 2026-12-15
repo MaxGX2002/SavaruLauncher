@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-15T17:42:23.327Z",
+  "generated": "2026-12-15T17:54:05.076Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.9",
-    "fileId": 10334612,
+    "version": "v3.1.10",
+    "fileId": 10334828,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.9/Savaru-IV-v3.1.9.zip",
-      "sha1": "bdaff9e6e05635e5f088e73819b390b716bb5e7e",
-      "size": 16171636
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.10/Savaru-IV-v3.1.10.zip",
+      "sha1": "502caf8b1f5b45ee2c163d1c608cd353ee7fa673",
+      "size": 16171639
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.10",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.10\n\n## Growthology 0.5.14\n\n- Fixed: in the divine realm (world level 301+) the panel showed the new 150 skill cap, but skills still could not be raised past 70.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.10\n\n## 成長學 0.5.14\n\n- 修正：進入神域（世界等級 301 起）後，面板顯示技能上限 150，但實際仍無法點超過 70。\n",
+        "zh-Hans": "# Savaru IV v3.1.10\n\n## 成长学 0.5.14\n\n- 修正：进入神域（世界等级 301 起）后，面板显示技能上限 150，但实际仍无法点超过 70。\n"
+      }
+    },
     {
       "title": "v3.1.9",
       "date": "2026-12-16",
@@ -4007,11 +4016,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.13.jar",
-      "sha1": "646b8709b34d80397e056f6c8f1b8fbd8b849fe8",
-      "size": 508221,
+      "path": "mods/savaru-growthology-0.5.14.jar",
+      "sha1": "6006e2ba30095f05943de4651fd7d6043b15f6d8",
+      "size": 508274,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10333/925/savaru-growthology-0.5.13.jar"
+        "https://mediafilez.forgecdn.net/files/10334/665/savaru-growthology-0.5.14.jar"
       ]
     },
     {
