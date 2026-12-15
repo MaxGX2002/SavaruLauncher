@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-15T07:27:39.636Z",
+  "generated": "2026-12-15T10:48:14.202Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.5_hf",
-    "fileId": 10321306,
+    "version": "v3.1.6",
+    "fileId": 10323672,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.5_hf/Savaru-IV-v3.1.5_hf.zip",
-      "sha1": "2d0b76effb42480a105c9ae9f951ec78ff6f131d",
-      "size": 16269247
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.6/Savaru-IV-v3.1.6.zip",
+      "sha1": "e25d56db1b5c40633ca01ae825050c9e90c4eb08",
+      "size": 16270943
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.6",
+      "date": "2026-12-15",
+      "markdown": "# Savaru IV v3.1.6\n\n## Progression and Quests\n\n- Starting at level 301, XP from higher-level monsters is now one-third of the v3.1.5 amount, up from one-twentieth in v3.1.5_hf. This applies to solo and shared party XP.\n- Season Quests are now available in the Savaru Quest Book (K).\n\n## Server\n\n- The affected Tom's Storage terminal now stays loaded on the server so it remains available for remote access.\n\n## Mage Classes\n\n- Mage class bonuses that granted +5% critical chance now grant +5% spell critical chance.\n- Basic mage skills, including Druid skills, now gain twice as much power per rank.\n\n## Earth Mage\n\n- Stone Flesh grants +5 armor and +25% armor toughness per stack.\n- Impale's base damage is 5 × (1.2 × all-spell power bonus + 2 × Earth spell power).\n- Terra Circle's base damage is 1.2 × Earth spell power × 3.7 × armor.\n- Earth Golem deals 5× its previous damage.\n- Earthquake's base damage is 3 × Earth spell power × 5.8 × armor.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.6\n\n## 世界學與任務\n\n- 301 級起，擊殺高於自身等級的怪物所得經驗由 v3.1.5 的二十分之一調整為三分之一，適用於單人與隊伍共享經驗。\n- 按 K 開啟薩瓦魯任務書，即可進入「賽季任務」。\n\n## 伺服器\n\n- 正式服會常駐載入受影響的 Tom's Storage 終端區塊，遠端使用時仍可讀取終端。\n\n## 法師系職業\n\n- 原本提供 +5% 爆擊率的法師系職業加成，改為 +5% 法術爆擊機率。\n- 所有法師系職業（含德魯伊）的基礎技能，每級獲得的強度加成加倍。\n\n## 大地法師\n\n- 石化肌膚每層提供 +5 盔甲與 +25% 盔甲韌性。\n- 穿刺基礎傷害為 5 ×（1.2 × 全法術強度加成 + 2 × 大地法術強度）。\n- 鐘乳石陣基礎傷害為 1.2 × 大地法術強度 × 3.7 × 自身盔甲。\n- 大地模像傷害提高至原本的 5 倍。\n- 地震術基礎傷害為 3 × 大地法術強度 × 5.8 × 自身盔甲。\n",
+        "zh-Hans": "# Savaru IV v3.1.6\n\n## 世界学与任务\n\n- 从 301 级起，击杀高于自身等级的怪物所获经验由 v3.1.5 的二十分之一调整为三分之一，适用于单人和队伍共享经验。\n- 按 K 打开萨瓦鲁任务书，即可进入「赛季任务」。\n\n## 服务器\n\n- 正式服会持续加载受影响的 Tom's Storage 终端区块，远程使用时仍可读取终端。\n\n## 法师系职业\n\n- 原本提供 +5% 暴击率的法师系职业加成，改为 +5% 法术暴击率。\n- 所有法师系职业（含德鲁伊）的基础技能，每级获得的强度加成翻倍。\n\n## 大地法师\n\n- 石化肌肤每层提供 +5 护甲与 +25% 盔甲韧性。\n- 穿刺基础伤害为 5 ×（1.2 × 全法术强度加成 + 2 × 大地法术强度）。\n- 钟乳石阵基础伤害为 1.2 × 大地法术强度 × 3.7 × 自身护甲。\n- 大地魔像伤害提高至原来的 5 倍。\n- 地震术基础伤害为 3 × 大地法术强度 × 5.8 × 自身护甲。\n"
+      }
+    },
     {
       "title": "v3.1.5_hf",
       "date": "2026-12-15",
@@ -2968,11 +2977,11 @@
       ]
     },
     {
-      "path": "mods/savaru-seasonology-0.2.3.jar",
-      "sha1": "5e9dda9667785465dde473a544a82433c85013ef",
-      "size": 135273,
+      "path": "mods/savaru-seasonology-0.2.4.jar",
+      "sha1": "ac8bbaabd8413ca2ed20f659b6de534841f9d04a",
+      "size": 135499,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10249/532/savaru-seasonology-0.2.3.jar"
+        "https://mediafilez.forgecdn.net/files/10323/641/savaru-seasonology-0.2.4.jar"
       ]
     },
     {
@@ -3971,19 +3980,19 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.11.jar",
-      "sha1": "cb28de7e876ab3ebcc168a30cbe926d3c4e8ee10",
-      "size": 493420,
+      "path": "mods/savaru-growthology-0.5.12.jar",
+      "sha1": "abec6a9e5f7ca1d26e832442d96c3b39c540c0a1",
+      "size": 499446,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10321/155/savaru-growthology-0.5.11.jar"
+        "https://mediafilez.forgecdn.net/files/10323/640/savaru-growthology-0.5.12.jar"
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.6.jar",
-      "sha1": "7fda1e75acdef6ab0d103c63ce1a1875c5df084d",
-      "size": 380277,
+      "path": "mods/savaru-worldology-1.3.7.jar",
+      "sha1": "23f54ce28167a2485f3468ecbf5492d910c0bdd1",
+      "size": 380283,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10321/291/savaru-worldology-1.3.6.jar"
+        "https://mediafilez.forgecdn.net/files/10323/639/savaru-worldology-1.3.7.jar"
       ]
     },
     {
@@ -3995,11 +4004,11 @@
       ]
     },
     {
-      "path": "mods/svr-quests-0.7.11.jar",
-      "sha1": "eb2b3601691725e257d6ec1b9fc2721e4749996f",
-      "size": 913412,
+      "path": "mods/svr-quests-0.7.12.jar",
+      "sha1": "7e68504b6f4543952d2b83f936f49e9a91902057",
+      "size": 915514,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10305/664/svr-quests-0.7.11.jar"
+        "https://mediafilez.forgecdn.net/files/10323/642/svr-quests-0.7.12.jar"
       ]
     }
   ]
