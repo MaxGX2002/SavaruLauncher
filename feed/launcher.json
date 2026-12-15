@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-15T17:32:38.231Z",
+  "generated": "2026-12-15T17:42:23.327Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.8",
-    "fileId": 10334226,
+    "version": "v3.1.9",
+    "fileId": 10334612,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.8/Savaru-IV-v3.1.8.zip",
-      "sha1": "7c9da5932fa300a8fbfdd6d617b3c50572e8c81e",
-      "size": 16171862
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.9/Savaru-IV-v3.1.9.zip",
+      "sha1": "bdaff9e6e05635e5f088e73819b390b716bb5e7e",
+      "size": 16171636
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.9",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.9\n\n## Performance\n\n- Fixed the FPS drop at the main spawn. The Excalibur resource pack's chest model made Entity Model Features switch off Enhanced Block Entities for chests, so the hundreds of chests in the town storage were drawn one by one every frame. Chests are optimized again; Excalibur's chest shape now only shows while a chest opens or closes.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.9\n\n## 效能\n\n- 修正主重生點掉 FPS：Excalibur 材質包的箱子模型讓 Entity Model Features 關掉了 Enhanced Block Entities 的箱子優化，主城倉庫數百個箱子每一幀都要單獨繪製。現在箱子恢復優化；Excalibur 的箱子造型只在開關箱子時顯示。\n",
+        "zh-Hans": "# Savaru IV v3.1.9\n\n## 效能\n\n- 修正主重生点掉 FPS：Excalibur 材质包的箱子模型让 Entity Model Features 关掉了 Enhanced Block Entities 的箱子优化，主城仓库数百个箱子每一帧都要单独绘制。现在箱子恢复优化；Excalibur 的箱子造型只在开关箱子时显示。\n"
+      }
+    },
     {
       "title": "v3.1.8",
       "date": "2026-12-16",
