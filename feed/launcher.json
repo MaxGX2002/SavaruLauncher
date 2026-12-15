@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-15T10:48:14.202Z",
+  "generated": "2026-12-15T14:00:37.647Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.6",
-    "fileId": 10323672,
+    "version": "v3.1.7",
+    "fileId": 10326351,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.6/Savaru-IV-v3.1.6.zip",
-      "sha1": "e25d56db1b5c40633ca01ae825050c9e90c4eb08",
-      "size": 16270943
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.7/Savaru-IV-v3.1.7.zip",
+      "sha1": "6ee9512edc2c6cc36795af46b40d14bcd2649105",
+      "size": 16268529
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.7",
+      "date": "2026-12-15",
+      "markdown": "# Savaru IV v3.1.7\n\n## Storage\n\n- Added Storage Drawers for bulk materials. Connected drawers can be accessed from the existing Tom's Storage terminals, including the wireless terminal.\n- Moved 26 material types into drawers in the main storage network, reducing the number of scanned slots from 7,172 to 6,132.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.7\n\n## 儲存\n\n- 新增 Storage Drawers，可集中存放大量同類材料。接入網路後，可繼續透過 Tom’s Storage 的終端與無線終端存取。\n- 已將主倉共 26 種大量物品移入抽屜，終端掃描欄位從 7,172 格降為 6,132 格。\n",
+        "zh-Hans": "# Savaru IV v3.1.7\n\n## 存储\n\n- 新增 Storage Drawers，可集中存放大量同类材料。接入网络后，可继续通过 Tom’s Storage 的终端与无线终端存取。\n- 已将主仓共 26 种大宗物品移入抽屉，终端扫描栏位从 7,172 格降为 6,132 格。\n"
+      }
+    },
     {
       "title": "v3.1.6",
       "date": "2026-12-15",
@@ -4009,6 +4018,14 @@
       "size": 915514,
       "urls": [
         "https://mediafilez.forgecdn.net/files/10323/642/svr-quests-0.7.12.jar"
+      ]
+    },
+    {
+      "path": "mods/StorageDrawers-fabric-1.21.1-13.11.4.jar",
+      "sha1": "4e0956acf40a68bf0c4acac290c0cf169445dee4",
+      "size": 1148425,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/6995/424/StorageDrawers-fabric-1.21.1-13.11.4.jar"
       ]
     }
   ]
