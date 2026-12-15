@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-15T14:00:37.647Z",
+  "generated": "2026-12-15T17:32:38.231Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.7",
-    "fileId": 10326351,
+    "version": "v3.1.8",
+    "fileId": 10334226,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.7/Savaru-IV-v3.1.7.zip",
-      "sha1": "6ee9512edc2c6cc36795af46b40d14bcd2649105",
-      "size": 16268529
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.8/Savaru-IV-v3.1.8.zip",
+      "sha1": "7c9da5932fa300a8fbfdd6d617b3c50572e8c81e",
+      "size": 16171862
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.8",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.8\n\n## Affixology 3.15.4\n\n- New Strange accessories: SS or SSS potential Unrivaled or Beyond accessories can be upgraded to Strange with 12 infusion molds and 10 Supreme Enhancement Stones. The highest affix becomes 500% and the accessory gains one of five Strange effects (Demon's Blessing, Blood Battle, Spell Essence, The Ring, Amirs' Counter). The same effect does not stack.\n- Gem check: bow gems now apply to arrows; fixed several gem values and units, two helmet gems with swapped effects, and staff gem explosion and kill effects. Tooltips match the real values.\n- Performance: accessory gem and mana bonuses refresh only when equipment changes.\n\n## Growthology 0.5.13\n\n- Talent extension trees rebuilt as kaleidoscope trees with class-themed lanes (signs, elements, crit, rage and more) at 5x the old values. Points spent in the old extension trees are refunded.\n- Class talents are shown as a grid, left to right and top to bottom.\n- New Peak talent page: opens once your class ultimate is learned, with a Peak tree for every class.\n- Skill level cap rises from 70 to 150 in the divine realm (world level 301+).\n\n## Worldology 1.3.9\n\n- Overworld mobs up to level 300 are stronger: per-level health 0.75, attack 0.23, armor 0.34. World bosses and divine realm mobs are unchanged.\n\n## Dungeonology 1.12.4\n\n- Arena \"To the Death\": the player who dies drops their head. If nobody picks it up before the match ends, it goes to the winner.\n\n## Compat Fixes 1.1.8\n\n- Less server lag: leashed mobs no longer recalculate their path every tick, and containers without a loot table skip loot checks.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.8\n\n## 詞綴學 3.15.4\n\n- 新增奇異飾品：潛力 SS 或 SSS 的無雙或超越飾品，可用 12 個灌注模板與 10 顆超越的強化石升級為奇異。最高的詞綴提升為 500%，並獲得五種奇異效果之一（魔神祝福、血戰、法蘊、魔戒、阿彌爾斯的反擊），同一種效果不疊加。\n- 寶石全面檢查：弓寶石現在會作用在箭上；修正多顆寶石的數值與單位、兩顆效果裝反的頭盔寶石，以及法杖寶石的爆炸與擊殺效果。說明文字與實際數值一致。\n- 效能：飾品寶石與法力加成改為裝備變動時才重算。\n\n## 成長學 0.5.13\n\n- 天賦延伸樹改為萬花筒紋路，依職業分區（法印、元素、爆擊、憤怒之力等），加成為原本的 5 倍。舊延伸樹的點數已退還，請重新分配。\n- 職業天賦改為由左至右、由上至下的網格檢視。\n- 新增「巔峰」天賦分頁：學會本職業大招後開放，每個職業各有專屬巔峰樹。\n- 進入神域（世界等級 301 起）後，技能等級上限由 70 提升為 150。\n\n## 世界學 1.3.9\n\n- 主世界 300 等以下的怪物變強：每級生命倍率 0.75、攻擊倍率 0.23、護甲倍率 0.34。世界王與神域怪物不變。\n\n## 地城學 1.12.4\n\n- 競技場「至死方休」：死亡的一方會掉落自己的頭顱；比賽結束時若沒人撿走，直接送給勝方。\n\n## 相容修正 1.1.8\n\n- 減少伺服器卡頓：被拴住的生物不再每刻重算路徑，沒有戰利品表的容器不再做額外檢查。\n",
+        "zh-Hans": "# Savaru IV v3.1.8\n\n## 词缀学 3.15.4\n\n- 新增奇异饰品：潜力 SS 或 SSS 的无双或超越饰品，可用 12 个灌注模板与 10 颗超越的强化石升级为奇异。最高的词缀提升为 500%，并获得五种奇异效果之一（魔神祝福、血战、法蕴、魔戒、阿弥尔斯的反击），同一种效果不叠加。\n- 宝石全面检查：弓宝石现在会作用在箭上；修正多颗宝石的数值与单位、两颗效果装反的头盔宝石，以及法杖宝石的爆炸与击杀效果。说明文字与实际数值一致。\n- 效能：饰品宝石与法力加成改为装备变动时才重算。\n\n## 成长学 0.5.13\n\n- 天赋延伸树改为万花筒纹路，依职业分区（法印、元素、爆击、愤怒之力等），加成为原本的 5 倍。旧延伸树的点数已退还，请重新分配。\n- 职业天赋改为由左至右、由上至下的网格检视。\n- 新增「巅峰」天赋分页：学会本职业大招后开放，每个职业各有专属巅峰树。\n- 进入神域（世界等级 301 起）后，技能等级上限由 70 提升为 150。\n\n## 世界学 1.3.9\n\n- 主世界 300 等以下的怪物变强：每级生命倍率 0.75、攻击倍率 0.23、护甲倍率 0.34。世界王与神域怪物不变。\n\n## 地城学 1.12.4\n\n- 竞技场「至死方休」：死亡的一方会掉落自己的头颅；比赛结束时若没人捡走，直接送给胜方。\n\n## 相容修正 1.1.8\n\n- 减少服务器卡顿：被拴住的生物不再每刻重算路径，没有战利品表的容器不再做额外检查。\n"
+      }
+    },
     {
       "title": "v3.1.7",
       "date": "2026-12-15",
@@ -3981,35 +3990,35 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.15.3.jar",
-      "sha1": "58a26162a3f6dbc9f0d81d890ffd3dff054a20c8",
-      "size": 1624333,
+      "path": "mods/savaru-affixes-3.15.4.jar",
+      "sha1": "4222ace05f8996d6eb03719918ba32193a62e8fe",
+      "size": 1644953,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10320/267/savaru-affixes-3.15.3.jar"
+        "https://mediafilez.forgecdn.net/files/10333/919/savaru-affixes-3.15.4.jar"
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.12.jar",
-      "sha1": "abec6a9e5f7ca1d26e832442d96c3b39c540c0a1",
-      "size": 499446,
+      "path": "mods/savaru-growthology-0.5.13.jar",
+      "sha1": "646b8709b34d80397e056f6c8f1b8fbd8b849fe8",
+      "size": 508221,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10323/640/savaru-growthology-0.5.12.jar"
+        "https://mediafilez.forgecdn.net/files/10333/925/savaru-growthology-0.5.13.jar"
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.7.jar",
-      "sha1": "23f54ce28167a2485f3468ecbf5492d910c0bdd1",
-      "size": 380283,
+      "path": "mods/savaru-worldology-1.3.9.jar",
+      "sha1": "82b1eafdbcd99968c18a96e3dcbdcf293c68ddf8",
+      "size": 381969,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10323/639/savaru-worldology-1.3.7.jar"
+        "https://mediafilez.forgecdn.net/files/10333/921/savaru-worldology-1.3.9.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.12.3.jar",
-      "sha1": "93233ce673f09247795b774fd940b13dfb98785e",
-      "size": 544579,
+      "path": "mods/savaru-dungeonology-1.12.4.jar",
+      "sha1": "8f32a0e84c0ac93c9997aa4fa259d5f5dca52caf",
+      "size": 545173,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10321/293/savaru-dungeonology-1.12.3.jar"
+        "https://mediafilez.forgecdn.net/files/10333/924/savaru-dungeonology-1.12.4.jar"
       ]
     },
     {
