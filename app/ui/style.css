@@ -436,6 +436,9 @@ video.bg-img { width: 100%; height: 100%; object-fit: cover; }
 .toast.show { opacity: 1; transform: none; }
 .toast.error { background: var(--crimson-hi); color: #fff; }
 
+body.idle *, body.idle *::before, body.idle *::after { animation-play-state: paused !important; }
+body.idle .bg-img { transition: none !important; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: 0.01s !important; }
   .bg-img, .bg-img.on { transform: none; }

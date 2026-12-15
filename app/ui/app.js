@@ -335,10 +335,14 @@ const embers = (() => {
       g.fillStyle = p.c;
       g.save(); g.translate(p.x, p.y); g.rotate(Math.PI / 4 + p.t * 0.01); g.fillRect(-p.s / 2, -p.s / 2, p.s, p.s); g.restore();
     }
-    requestAnimationFrame(frame);
+    if (running) requestAnimationFrame(frame); else looping = false;
   };
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) requestAnimationFrame(frame);
+  // ponytail: idle = window unfocused; the canvas, videos, slide timer and CSS loops all stop (they burned ~2 cores while the game ran).
+  let running = !matchMedia('(prefers-reduced-motion: reduce)').matches, looping = false;
+  const start = () => { if (running && !looping) { looping = true; requestAnimationFrame(frame); } };
+  start();
   return {
+    run(on) { running = on && !matchMedia('(prefers-reduced-motion: reduce)').matches; start(); },
     burst(el) {
       const r = el.getBoundingClientRect(), c = cv.getBoundingClientRect();
       for (let i = 0; i < 60; i++) add(r.left + r.width * (0.2 + Math.random() * 0.6) - c.left, r.top + r.height / 2 - c.top, true);
@@ -894,6 +898,19 @@ function toast(text, error = false) {
 /* ---------- boot ---------- */
 (async () => {
   show(0);
+  const idle = on => {
+    document.body.classList.toggle('idle', on);
+    embers.run(!on);
+    if (on) { clearTimeout(timer); bgReel.pause(); $('#reel').pause(); for (const v of $$('#clips video')) v.pause(); }
+    else {
+      show(slide);
+      if ($('.nav button[aria-current="page"]')?.dataset.view === 'gallery' && !matchMedia('(prefers-reduced-motion: reduce)').matches)
+        for (const v of $$('#clips video')) v.play().catch(() => {});
+    }
+  };
+  addEventListener('blur', () => idle(true));
+  addEventListener('focus', () => idle(false));
+  if (!document.hasFocus()) idle(true);
   go('home');
   pingServer(); // main already holds the last feed, so this does not wait for the network
   try { render(await api.call('init')); } catch (e) { failed(e); }
