@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-16T08:11:28.834Z",
+  "generated": "2026-12-16T11:42:20.611Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.14",
-    "fileId": 10351052,
+    "version": "v3.1.15",
+    "fileId": 10353785,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.14/Savaru-IV-v3.1.14.zip",
-      "sha1": "6f7ae2756fb59035061a93da0fef3205c178967d",
-      "size": 16179089
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.15/Savaru-IV-v3.1.15.zip",
+      "sha1": "82623cc6d4c86ff557f0fb73655bf50911b33a9e",
+      "size": 16179057
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.15",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.15\n\n## Attribute caps\n- Physical Critical Damage and Ranged Damage no longer stop at 2048 (Critical Damage showed +1948% no matter what you equipped). Both are now uncapped, like Spell Power and Max Health.\n\n## Savaru Dungeonology 1.12.5\n- New **Retry** button on the return prompt after a dungeon: you go home and the same map and difficulty start again (normal ticket and level checks still apply).\n- Click the star on a map in the dungeon menu to pin it to the top. Favorites are saved on your own client.\n- Room waves now trigger from a smaller area, so walking between two rooms no longer wakes both. Waves are at least 3 seconds apart unless the previous one is cleared, and the backup wave (now 30 s) only spawns after every enemy is dead, so looting no longer pulls the next room.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.15\n\n## 屬性上限\n- 物理爆擊傷害、遠程傷害不再卡在 2048（之前爆擊傷害不論怎麼換裝都停在 +1948%）。兩者現在和法術強度、生命上限一樣沒有上限。\n\n## 地城學 1.12.5\n- 地城結束的返回視窗新增「重新挑戰」：回到原本世界後，立刻以同一張地圖、同一難度重新開始（仍照常檢查入場券與等級）。\n- 地城選單的每張地圖右側有星號，點一下即可收藏，收藏的地圖會排在最上面（存在自己的客戶端）。\n- 縮小房間觸發生怪的範圍，走在兩個房間中間不會兩邊同時出怪；兩波之間至少間隔 3 秒（上一波清完則不受限）；補怪改為 30 秒且必須場上怪物全清才會觸發，撿東西時不會再直接觸發下一區。\n",
+        "zh-Hans": "# Savaru IV v3.1.15\n\n## 属性上限\n- 物理爆击伤害、远程伤害不再卡在 2048（之前爆击伤害不论怎麽换装都停在 +1948%）。两者现在和法术强度、生命上限一样没有上限。\n\n## 地城学 1.12.5\n- 地城结束的返回视窗新增「重新挑战」：回到原本世界后，立刻以同一张地图、同一难度重新开始（仍照常检查入场券与等级）。\n- 地城选单的每张地图右侧有星号，点一下即可收藏，收藏的地图会排在最上面（存在自己的客户端）。\n- 缩小房间触发生怪的范围，走在两个房间中间不会两边同时出怪；两波之间至少间隔 3 秒（上一波清完则不受限）；补怪改为 30 秒且必须场上怪物全清才会触发，捡东西时不会再直接触发下一区。\n"
+      }
+    },
     {
       "title": "v3.1.14",
       "date": "2026-12-16",
@@ -4068,11 +4077,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.12.4.jar",
-      "sha1": "8f32a0e84c0ac93c9997aa4fa259d5f5dca52caf",
-      "size": 545173,
+      "path": "mods/savaru-dungeonology-1.12.5.jar",
+      "sha1": "8afc67c7d065b7073d45833791e5672dc0f4852e",
+      "size": 547738,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10333/924/savaru-dungeonology-1.12.4.jar"
+        "https://mediafilez.forgecdn.net/files/10353/780/savaru-dungeonology-1.12.5.jar"
       ]
     },
     {
