@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-16T07:49:24.880Z",
+  "generated": "2026-12-16T08:11:28.834Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.13",
-    "fileId": 10350854,
+    "version": "v3.1.14",
+    "fileId": 10351052,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.13/Savaru-IV-v3.1.13.zip",
-      "sha1": "2deb9fdc2a0900a1b560028e9aee0d28ed59bb87",
-      "size": 16175579
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.14/Savaru-IV-v3.1.14.zip",
+      "sha1": "6f7ae2756fb59035061a93da0fef3205c178967d",
+      "size": 16179089
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.14",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.14\n\n## Savaru Compat Fixes 1.1.11\n\n- Tom's Storage: a storage network now connects at most 4096 slots (about 150 single chests). The inventories nearest the connector are kept; the rest drop off the network, and their items stay safe where they are. Very large networks were the biggest single cost on the server and made terminals stutter. For big storage, use Storage Drawers (a drawer is only 1-4 slots) or split into several networks.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.14\n\n## 相容修正 1.1.11\n\n- 湯姆的儲存（終端）：一個儲存網路最多只連接 4096 格（約 150 個單箱）。會保留離連接器最近的容器，超過的部分不再連入網路，裡面的物品不會消失，仍在原本的箱子裡。超大網路是伺服器最大的單一負擔，也會讓終端卡頓。需要大量儲存請改用抽屜（一個抽屜只佔 1～4 格），或拆成多個網路。\n",
+        "zh-Hans": "# Savaru IV v3.1.14\n\n## 相容修正 1.1.11\n\n- 汤姆的储存（终端）：一个储存网路最多只连接 4096 格（约 150 个单箱）。会保留离连接器最近的容器，超过的部分不再连入网路，里面的物品不会消失，仍在原本的箱子里。超大网路是服务器最大的单一负担，也会让终端卡顿。需要大量储存请改用抽屉（一个抽屉只占 1～4 格），或拆成多个网路。\n"
+      }
+    },
     {
       "title": "v3.1.13",
       "date": "2026-12-16",
