@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-15T17:54:05.076Z",
+  "generated": "2026-12-16T05:07:34.535Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.10",
-    "fileId": 10334828,
+    "version": "v3.1.11",
+    "fileId": 10349305,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.10/Savaru-IV-v3.1.10.zip",
-      "sha1": "502caf8b1f5b45ee2c163d1c608cd353ee7fa673",
-      "size": 16171639
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.11/Savaru-IV-v3.1.11.zip",
+      "sha1": "f5cb30631a8378720e2e3887670cbdca1c7fc82c",
+      "size": 16171447
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.11",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.11\n\n## Affixology 3.15.5\n\n- Dying in an arena fight to the death no longer costs equipment durability.\n\n## Worldology 1.3.10\n\n- Fixed: Storage Drawers could still be emptied with left-click inside someone else's territory. Left-click extraction now needs the territory's take permission, like taking items from a chest.\n\n## Growthology 0.5.15\n\n- Fixed: the attribute panel showed spell crit damage at +900% as -90%. Damage was never affected, only the display.\n\n## Config\n\n- Removed the 2048 cap on spell power (all schools) and the +900% cap on spell crit damage.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.11\n\n## 詞綴學 3.15.5\n\n- 競技場「至死方休」裡死亡不再扣裝備耐久。\n\n## 世界學 1.3.10\n\n- 修正：在別人的領地裡，左鍵抽屜（Storage Drawers）仍可拿走物品。現在左鍵取物和開箱拿物品一樣，需要領地的「拿取」權限。\n\n## 成長學 0.5.15\n\n- 修正：屬性面板上，法術暴擊傷害到 +900% 時會顯示成 -90%。實際傷害沒有受影響，只是顯示錯誤。\n\n## 設定\n\n- 取消法術強度（含各系強度）2048 的上限，以及法術暴擊傷害 +900% 的上限。\n",
+        "zh-Hans": "# Savaru IV v3.1.11\n\n## 词缀学 3.15.5\n\n- 竞技场「至死方休」里死亡不再扣装备耐久。\n\n## 世界学 1.3.10\n\n- 修正：在别人的领地里，左键抽屉（Storage Drawers）仍可拿走物品。现在左键取物和开箱拿物品一样，需要领地的「拿取」权限。\n\n## 成长学 0.5.15\n\n- 修正：属性面板上，法术暴击伤害到 +900% 时会显示成 -90%。实际伤害没有受影响，只是显示错误。\n\n## 设定\n\n- 取消法术强度（含各系强度）2048 的上限，以及法术暴击伤害 +900% 的上限。\n"
+      }
+    },
     {
       "title": "v3.1.10",
       "date": "2026-12-16",
@@ -4008,27 +4017,27 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.15.4.jar",
-      "sha1": "4222ace05f8996d6eb03719918ba32193a62e8fe",
-      "size": 1644953,
+      "path": "mods/savaru-affixes-3.15.5.jar",
+      "sha1": "6b760f3b81a84d8c4b97705afba64c50463294c7",
+      "size": 1645014,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10333/919/savaru-affixes-3.15.4.jar"
+        "https://mediafilez.forgecdn.net/files/10349/297/savaru-affixes-3.15.5.jar"
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.14.jar",
-      "sha1": "6006e2ba30095f05943de4651fd7d6043b15f6d8",
-      "size": 508274,
+      "path": "mods/savaru-growthology-0.5.15.jar",
+      "sha1": "36daee1a26817a091f0984c6b2b32268d133ed45",
+      "size": 508242,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10334/665/savaru-growthology-0.5.14.jar"
+        "https://mediafilez.forgecdn.net/files/10349/299/savaru-growthology-0.5.15.jar"
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.9.jar",
-      "sha1": "82b1eafdbcd99968c18a96e3dcbdcf293c68ddf8",
-      "size": 381969,
+      "path": "mods/savaru-worldology-1.3.10.jar",
+      "sha1": "9200af41ce653b38150bde0fec86bf7085d354d6",
+      "size": 382281,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10333/921/savaru-worldology-1.3.9.jar"
+        "https://mediafilez.forgecdn.net/files/10349/298/savaru-worldology-1.3.10.jar"
       ]
     },
     {
