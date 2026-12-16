@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-16T16:59:59.748Z",
+  "generated": "2026-12-16T20:36:03.014Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.18",
-    "fileId": 10359488,
+    "version": "v3.1.19",
+    "fileId": 10363866,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.18/Savaru-IV-v3.1.18.zip",
-      "sha1": "e577e16987c95386f752a3c6c688287d6a19c0e0",
-      "size": 16257331
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.19/Savaru-IV-v3.1.19.zip",
+      "sha1": "e628b333c118072929f09827120f49423c47e5ef",
+      "size": 16505122
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.19",
+      "date": "2026-12-17",
+      "markdown": "# Savaru IV v3.1.19\n\n## Simplified Chinese (zh_CN) completion pack\n- New resource pack **Savaru_zh_CN**, enabled by default: fills in the Simplified Chinese text the mods are missing (about 21,000 entries, plus the AdventureZ guide book). It only takes effect when the game language is set to 简体中文.\n- Minecraft names follow the official Simplified Chinese terms (下界, 末影人, 下界合金 ...).\n\n## Traditional Chinese pack update\n- Savaru_zh_TW gains about 2,600 entries: the new Let's Do (Bakery, Brewery, Candlelight, Farm & Charm) settings and hints, Vanilla Backport blocks, items and sounds, and a few other mods.\n\nThe default language stays English.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.19\n\n## 新增簡體中文補完包\n- 新資源包 **Savaru_zh_CN**，預設啟用：補上各模組缺少的簡體中文（約 21,000 條，含 AdventureZ 攻略書）。只在遊戲語言選「简体中文」時生效。\n- 原版名稱使用簡體中文官方譯名（下界、末影人、下界合金等）。\n\n## 繁體中文補完包更新\n- Savaru_zh_TW 新增約 2,600 條：Let's Do 系列（烘焙坊、釀酒廠、燭光、農場）新版的設定與提示、原版移植（Vanilla Backport）的新方塊、物品與音效，以及其他幾個模組。\n\n預設語言仍是英文。\n",
+        "zh-Hans": "# Savaru IV v3.1.19\n\n## 新增简体中文补完包\n- 新资源包 **Savaru_zh_CN**，默认启用：补上各模组缺少的简体中文（约 21,000 条，含 AdventureZ 攻略书）。只在游戏语言选「简体中文」时生效。\n- 原版名称使用简体中文官方译名（下界、末影人、下界合金等）。\n\n## 繁体中文补完包更新\n- Savaru_zh_TW 新增约 2,600 条：Let's Do 系列（烘焙坊、酿酒厂、烛光、农场）新版的设定与提示、原版移植（Vanilla Backport）的新方块、物品与音效，以及其他几个模组。\n\n默认语言仍是英文。\n"
+      }
+    },
     {
       "title": "v3.1.18",
       "date": "2026-12-17",
@@ -4116,6 +4125,14 @@
       "size": 1148425,
       "urls": [
         "https://mediafilez.forgecdn.net/files/6995/424/StorageDrawers-fabric-1.21.1-13.11.4.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-storageology-1.1.0.jar",
+      "sha1": "f10cfefd4e0fe949c6bdce630d8a5fc35f5bff70",
+      "size": 83571,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10359/482/savaru-storageology-1.1.0.jar"
       ]
     }
   ]
