@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-16T12:49:39.141Z",
+  "generated": "2026-12-16T13:40:22.717Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.16",
-    "fileId": 10354717,
+    "version": "v3.1.17",
+    "fileId": 10355590,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.16/Savaru-IV-v3.1.16.zip",
-      "sha1": "751d25ba5a25eb32731d7ddd1dda2095a57127aa",
-      "size": 16179058
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.17/Savaru-IV-v3.1.17.zip",
+      "sha1": "820e9b45cbb87fb4959febbac121db314cb35793",
+      "size": 16232419
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.17",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.17\n\n## New: Savaru's Storageology\n- Vanilla chests become **endless vaults**: 19 columns, unlimited rows, mouse-wheel scrolling (Shift scrolls a page) and a Sort button.\n- Every vault is **signed** by its owner. The owner's **Access** button sets Only me / Me + listed players / Everyone, names the vault and adds or removes players.\n- Press **F4** (rebindable) anywhere to list your vaults and the ones shared with you, and open one remotely, like an ender chest.\n- Existing chests keep their items: the first player to open one becomes its owner and it stays open to everyone; new chests start private.\n- Breaking a vault chest never loses items; only the owner can break a private one.\n- Hoppers work with the whole vault. Trapped chests, unopened loot chests and chests in dungeon dimensions stay vanilla.\n\n## Removed: Tom's Simple Storage\n- Its terminals and connectors are gone. The chests they were connected to, and their items, are untouched.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.17\n\n## 新模組：儲存學（Savaru's Storageology）\n- 原版儲物箱變成**無限空間**：每排 19 格、列數無限，用滑鼠滾輪捲動（按住 Shift 一次捲一頁），「整理」按鈕會合併並排序物品。\n- 每個箱子都有**署名**（擁有者）。擁有者按箱子介面的「權限」可設定：只有我／我和指定玩家／所有人，也能替箱子取名、加入或移除玩家。\n- 按 **F4**（可在按鍵設定修改）在任何地方開啟清單，遠端打開自己的箱子或別人共用給你的箱子，就像終界箱。\n- 舊箱子裡的東西都會保留：第一個打開的人成為擁有者，預設維持所有人可用；新放的箱子預設為私人。\n- 箱子被拆掉時物品不會遺失，仍可遠端開啟；私人箱子只有擁有者能拆。\n- 漏斗可以正常存取整個箱子。陷阱箱、還沒開過的戰利品箱、地城類維度的箱子維持原版。\n\n## 移除 Tom's Simple Storage\n- 終端機、連接器等方塊已移除。原本接在終端機上的儲物箱與裡面的物品都不受影響。\n",
+        "zh-Hans": "# Savaru IV v3.1.17\n\n## 新模组：储存学（Savaru's Storageology）\n- 原版储物箱变成**无限空间**：每排 19 格、列数无限，用鼠标滚轮卷动（按住 Shift 一次卷一页），「整理」按钮会合并并排序物品。\n- 每个箱子都有**署名**（拥有者）。拥有者按箱子界面的「权限」可设定：只有我／我和指定玩家／所有人，也能替箱子取名、加入或移除玩家。\n- 按 **F4**（可在按键设定修改）在任何地方开启清单，远端打开自己的箱子或别人共用给你的箱子，就像终界箱。\n- 旧箱子里的东西都会保留：第一个打开的人成为拥有者，默认维持所有人可用；新放的箱子默认为私人。\n- 箱子被拆掉时物品不会遗失，仍可远端开启；私人箱子只有拥有者能拆。\n- 漏斗可以正常存取整个箱子。陷阱箱、还没开过的战利品箱、地城类维度的箱子维持原版。\n\n## 移除 Tom's Simple Storage\n- 终端机、连接器等方块已移除。原本接在终端机上的储物箱与里面的物品都不受影响。\n"
+      }
+    },
     {
       "title": "v3.1.16",
       "date": "2026-12-16",
@@ -3460,15 +3469,6 @@
       "urls": [
         "https://cdn.modrinth.com/data/PvssKrgi/versions/boWXhbx9/thaumon-fabric-2.3.0%2B1.21.jar",
         "https://mediafilez.forgecdn.net/files/5492/712/thaumon-fabric-2.3.0%2B1.21.jar"
-      ]
-    },
-    {
-      "path": "mods/toms_storage_fabric-1.21-2.4.2.jar",
-      "sha1": "a0859e6f04aebb4afdc1923eac689f7d3309261c",
-      "size": 1971384,
-      "urls": [
-        "https://cdn.modrinth.com/data/XZNI4Cpy/versions/nhRuPk5W/toms_storage_fabric-1.21-2.4.2.jar",
-        "https://mediafilez.forgecdn.net/files/8769/957/toms_storage_fabric-1.21-2.4.2.jar"
       ]
     },
     {
