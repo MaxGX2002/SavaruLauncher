@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-16T13:40:22.717Z",
+  "generated": "2026-12-16T16:59:59.748Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.17",
-    "fileId": 10355590,
+    "version": "v3.1.18",
+    "fileId": 10359488,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.17/Savaru-IV-v3.1.17.zip",
-      "sha1": "820e9b45cbb87fb4959febbac121db314cb35793",
-      "size": 16232419
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.18/Savaru-IV-v3.1.18.zip",
+      "sha1": "e577e16987c95386f752a3c6c688287d6a19c0e0",
+      "size": 16257331
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.18",
+      "date": "2026-12-17",
+      "markdown": "# Savaru IV v3.1.18\n\n## Storageology 1.1.0: vaults become terminals\n- **Unlimited stacks**: one cell per item kind with no count limit (large numbers show as 19.2k). 19 kinds per row, unlimited rows.\n- **Search** names and tooltip text (affixes, class, grade, e.g. \"Warrior SSS\"), `@mod` for a mod, `#id` for an item id; every word must match. Right-click the box to clear it.\n- **Sort** by count, name, mod or id.\n- **Crafting grid**: a 3x3 grid in the vault screen. JEI's **+** fills it straight from the vault (Shift for a full stack each); crafting tops the grid back up from the vault.\n- **JEI**: R / U on vault items.\n- Left click takes a stack, right click half, Shift+click sends it to your inventory; click with an item held to store it.\n- Pipe mods can move any amount at once; hoppers still work.\n- 1.0.0 vaults convert automatically, nothing is lost.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.18\n\n## 儲存學 1.1.0：儲物箱改成終端介面\n- **同種物品無限堆疊**：每一格是一種物品，數量沒有上限，大數字會縮寫成 19.2k 這樣。每排 19 種、列數無限。\n- **搜尋**：可以搜名稱和說明文字（詞綴、職業、品級都行，例如「戰士 SSS 無與倫比」），`@模組` 搜模組、`#ID` 搜物品 ID，輸入多個詞時必須全部符合。對搜尋框按右鍵可以清空。\n- **排序**：數量、名稱、模組、ID 四種，按「排序」按鈕切換。\n- **合成格**：箱子介面左下角有 3×3 合成格。在 JEI 配方頁按「+」會直接從儲物箱拿材料放進去（按住 Shift 放滿一組）；合成後會自動從儲物箱補料。\n- **JEI**：滑鼠指著儲物箱裡的物品按 R／U 可查配方和用途。\n- 左鍵拿一組、右鍵拿半組、Shift＋左鍵直接放進背包；拿著物品點儲物箱格子就會存進去。\n- 管線類模組可以一次搬運任意數量；漏斗照常可用。\n- 舊箱子的物品會自動轉成新格式，不會遺失。\n",
+        "zh-Hans": "# Savaru IV v3.1.18\n\n## 储存学 1.1.0：储物箱改成终端界面\n- **同种物品无限堆叠**：每一格是一种物品，数量没有上限，大数字会缩写成 19.2k 这样。每排 19 种、列数无限。\n- **搜寻**：可以搜名称和说明文字（词缀、职业、品级都行，例如「战士 SSS 无与伦比」），`@模组` 搜模组、`#ID` 搜物品 ID，输入多个词时必须全部符合。对搜寻框按右键可以清空。\n- **排序**：数量、名称、模组、ID 四种，按「排序」按钮切换。\n- **合成格**：箱子界面左下角有 3×3 合成格。在 JEI 配方页按「+」会直接从储物箱拿材料放进去（按住 Shift 放满一组）；合成后会自动从储物箱补料。\n- **JEI**：鼠标指着储物箱里的物品按 R／U 可查配方和用途。\n- 左键拿一组、右键拿半组、Shift＋左键直接放进背包；拿着物品点储物箱格子就会存进去。\n- 管线类模组可以一次搬运任意数量；漏斗照常可用。\n- 旧箱子的物品会自动转成新格式，不会遗失。\n"
+      }
+    },
     {
       "title": "v3.1.17",
       "date": "2026-12-16",
