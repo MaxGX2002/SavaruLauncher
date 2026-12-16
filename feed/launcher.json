@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-16T11:42:20.611Z",
+  "generated": "2026-12-16T12:49:39.141Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.15",
-    "fileId": 10353785,
+    "version": "v3.1.16",
+    "fileId": 10354717,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.15/Savaru-IV-v3.1.15.zip",
-      "sha1": "82623cc6d4c86ff557f0fb73655bf50911b33a9e",
-      "size": 16179057
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.16/Savaru-IV-v3.1.16.zip",
+      "sha1": "751d25ba5a25eb32731d7ddd1dda2095a57127aa",
+      "size": 16179058
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.16",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.16\n\n## Savaru Affixology 3.15.7\n- Mana Essence (strange accessory) now adds **1% of max mana x 1% of all spell power** as spell crit damage. It used to be 100% of max mana x all spell power, which together with the Magic Ring reached more than a million percent.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.16\n\n## 詞綴學 3.15.7\n- 奇異飾品「法蘊」改為：法術爆擊傷害增加 **1% 最大魔力值 × 1% 全法術強度**。原本是 100% 最大魔力值 × 全法術強度，和「魔戒」一起穿時會超過百萬%，數值過高。\n",
+        "zh-Hans": "# Savaru IV v3.1.16\n\n## 词缀学 3.15.7\n- 奇异饰品「法蕴」改为：法术爆击伤害增加 **1% 最大魔力值 × 1% 全法术强度**。原本是 100% 最大魔力值 × 全法术强度，和「魔戒」一起穿时会超过百万%，数值过高。\n"
+      }
+    },
     {
       "title": "v3.1.15",
       "date": "2026-12-16",
@@ -4053,11 +4062,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.15.6.jar",
-      "sha1": "a4c1b4f3a0cf791401f48d64bead7c5e074f9647",
-      "size": 1649049,
+      "path": "mods/savaru-affixes-3.15.7.jar",
+      "sha1": "db82340369cb9726b5375daf2ff401e25efacec8",
+      "size": 1649054,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10350/167/savaru-affixes-3.15.6.jar"
+        "https://mediafilez.forgecdn.net/files/10354/713/savaru-affixes-3.15.7.jar"
       ]
     },
     {
