@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-16T05:07:34.535Z",
+  "generated": "2026-12-16T06:34:42.742Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.11",
-    "fileId": 10349305,
+    "version": "v3.1.12",
+    "fileId": 10350219,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.11/Savaru-IV-v3.1.11.zip",
-      "sha1": "f5cb30631a8378720e2e3887670cbdca1c7fc82c",
-      "size": 16171447
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.12/Savaru-IV-v3.1.12.zip",
+      "sha1": "5d9d9c10ec7fec6851f29b307efd008b86fc265d",
+      "size": 16173407
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.12",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.12\n\n## Affixology 3.15.6\n\n- New accessory affixes (Overflow). Crit chance above 100%: each extra 1% becomes +0.5 attack damage, +0.1 ranged damage, +1% crit damage or +0.5% max health. Spell crit chance above 100%: each extra 1% becomes +2% spell power, +5% spell power of one school, +1% spell crit damage or +1% max health.\n- Each affix has one conversion. The same affix on two accessories counts once. Off in the arena.\n\n## Worldology 1.3.11\n\n- The first breakthrough (Lord ascension quest) now starts at level 100 instead of 150. Finishing it opens Lord regions and levelling continues from 101.\n- Players already past level 100 without the breakthrough keep their level, but must finish the quest before they gain more.\n\n## Growthology 0.5.16\n\n- Before the first breakthrough, Reset Talents is free and also resets your class, with every point refunded. After the breakthrough it costs a Respec Point as before.\n\n## Savaru Compat Fixes 1.1.9\n\n- Spell particles are capped per game tick, so skills hitting a large pack of mobs no longer freeze the screen.\n- Your own summons (such as the Earth mage's golem) no longer take damage from your attacks and spells.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.12\n\n## 詞綴學 3.15.6\n\n- 新增飾品詞綴「溢流」。爆擊率超過 100% 時，每多 1% 轉換為 0.5 攻擊傷害、0.1 遠程傷害、1% 爆擊傷害或 0.5% 最大生命值；法術爆擊率超過 100% 時，每多 1% 轉換為 2% 法術強度、5% 某一系的法術強度、1% 法術爆擊傷害或 1% 最大生命值。\n- 每個詞綴只有一種轉換；同一種詞綴戴兩件只算一次；競技場內不生效。\n\n## 世界學 1.3.11\n\n- 第一次階級突破（領主升階任務）從 150 等改為 100 等。完成後可進入領主區域，並從 101 等繼續升級。\n- 已經超過 100 等但還沒突破的玩家，等級保留，但要先完成突破任務才會繼續獲得經驗。\n\n## 成長學 0.5.16\n\n- 第一次階級突破前，「重製天賦」免費，並會一起重製職業，點數全數退還。突破之後和以前一樣消耗 1 個重製點數。\n\n## 相容修正 1.1.9\n\n- 技能粒子每個遊戲刻有數量上限，打大群怪時畫面不會再被粒子卡住。\n- 自己的召喚物（例如大地法師的石巨人）不會再被自己的攻擊和法術打到。\n",
+        "zh-Hans": "# Savaru IV v3.1.12\n\n## 词缀学 3.15.6\n\n- 新增饰品词缀「溢流」。爆击率超过 100% 时，每多 1% 转换为 0.5 攻击伤害、0.1 远程伤害、1% 爆击伤害或 0.5% 最大生命值；法术爆击率超过 100% 时，每多 1% 转换为 2% 法术强度、5% 某一系的法术强度、1% 法术爆击伤害或 1% 最大生命值。\n- 每个词缀只有一种转换；同一种词缀戴两件只算一次；竞技场内不生效。\n\n## 世界学 1.3.11\n\n- 第一次阶级突破（领主升阶任务）从 150 等改为 100 等。完成后可进入领主区域，并从 101 等继续升级。\n- 已经超过 100 等但还没突破的玩家，等级保留，但要先完成突破任务才会继续获得经验。\n\n## 成长学 0.5.16\n\n- 第一次阶级突破前，「重制天赋」免费，并会一起重制职业，点数全数退还。突破之后和以前一样消耗 1 个重制点数。\n\n## 相容修正 1.1.9\n\n- 技能粒子每个游戏刻有数量上限，打大群怪时画面不会再被粒子卡住。\n- 自己的召唤物（例如大地法师的石巨人）不会再被自己的攻击和法术打到。\n"
+      }
+    },
     {
       "title": "v3.1.11",
       "date": "2026-12-16",
@@ -4017,27 +4026,27 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.15.5.jar",
-      "sha1": "6b760f3b81a84d8c4b97705afba64c50463294c7",
-      "size": 1645014,
+      "path": "mods/savaru-affixes-3.15.6.jar",
+      "sha1": "a4c1b4f3a0cf791401f48d64bead7c5e074f9647",
+      "size": 1649049,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10349/297/savaru-affixes-3.15.5.jar"
+        "https://mediafilez.forgecdn.net/files/10350/167/savaru-affixes-3.15.6.jar"
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.15.jar",
-      "sha1": "36daee1a26817a091f0984c6b2b32268d133ed45",
-      "size": 508242,
+      "path": "mods/savaru-growthology-0.5.16.jar",
+      "sha1": "32b3189ce9858ec94278a7a4b769e4b873e53524",
+      "size": 508582,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10349/299/savaru-growthology-0.5.15.jar"
+        "https://mediafilez.forgecdn.net/files/10350/172/savaru-growthology-0.5.16.jar"
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.10.jar",
-      "sha1": "9200af41ce653b38150bde0fec86bf7085d354d6",
-      "size": 382281,
+      "path": "mods/savaru-worldology-1.3.11.jar",
+      "sha1": "5555893036f23b32c68a54fe143ef707503e884f",
+      "size": 382346,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10349/298/savaru-worldology-1.3.10.jar"
+        "https://mediafilez.forgecdn.net/files/10350/170/savaru-worldology-1.3.11.jar"
       ]
     },
     {
