@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-16T06:34:42.742Z",
+  "generated": "2026-12-16T07:49:24.880Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.12",
-    "fileId": 10350219,
+    "version": "v3.1.13",
+    "fileId": 10350854,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.12/Savaru-IV-v3.1.12.zip",
-      "sha1": "5d9d9c10ec7fec6851f29b307efd008b86fc265d",
-      "size": 16173407
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.13/Savaru-IV-v3.1.13.zip",
+      "sha1": "2deb9fdc2a0900a1b560028e9aee0d28ed59bb87",
+      "size": 16175579
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.13",
+      "date": "2026-12-16",
+      "markdown": "# Savaru IV v3.1.13\n\n## Savaru Compat Fixes 1.1.10\n\n- Fixed the screen freezing while fighting, especially for high-level melee and battle mage players hitting groups of mobs. Two things were creating tens of thousands of particles per hit: the vanilla damage-indicator hearts (their count grows with the damage dealt), and Spell Engine critical impacts (their count was multiplied by your spell critical damage). Both are now capped, so hits look the same but no longer stall the game - for you and for everyone near you.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.13\n\n## 相容修正 1.1.10\n\n- 修正戰鬥時畫面卡住的問題（高等近戰與戰鬥法師打一群怪時最明顯）。原因有兩個，每一下攻擊都會產生數萬個粒子：原版的傷害愛心粒子（數量隨造成的傷害變多），以及技能爆擊時的命中粒子（數量乘上了法術爆擊傷害）。兩者現在都有上限，打擊看起來一樣，但不會再讓你和附近的玩家卡住。\n",
+        "zh-Hans": "# Savaru IV v3.1.13\n\n## 相容修正 1.1.10\n\n- 修正战斗时画面卡住的问题（高等近战与战斗法师打一群怪时最明显）。原因有两个，每一下攻击都会产生数万个粒子：原版的伤害爱心粒子（数量随造成的伤害变多），以及技能爆击时的命中粒子（数量乘上了法术爆击伤害）。两者现在都有上限，打击看起来一样，但不会再让你和附近的玩家卡住。\n"
+      }
+    },
     {
       "title": "v3.1.12",
       "date": "2026-12-16",
