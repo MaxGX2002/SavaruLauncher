@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-17T15:30:08.820Z",
+  "generated": "2026-12-17T18:03:41.350Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.24",
-    "fileId": 10384873,
+    "version": "v3.1.25",
+    "fileId": 10388323,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.24/Savaru-IV-v3.1.24.zip",
-      "sha1": "13ac72e0e2be4be823e4c73b5ab4fa81ee54803b",
-      "size": 16505125
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.25/Savaru-IV-v3.1.25.zip",
+      "sha1": "d036066f39ca77d90f6dea36a7a5a6dadfddacf2",
+      "size": 16505124
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.25",
+      "date": "2026-12-18",
+      "markdown": "# Savaru IV v3.1.25\n\n## Changed\n- **Dungeonology 1.13.4**: Holy War now needs at least 2 players (was 5); the maximum stays at 20.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.25\n\n## 調整\n- **地城學 1.13.4**：聖戰開打門檻從 5 人降為 2 人，上限仍是 20 人。\n",
+        "zh-Hans": "# Savaru IV v3.1.25\n\n## 调整\n- **地城学 1.13.4**：圣战开打门槛从 5 人降为 2 人，上限仍是 20 人。\n"
+      }
+    },
     {
       "title": "v3.1.24",
       "date": "2026-12-17",
@@ -4149,11 +4158,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.3.jar",
-      "sha1": "3c86923119e0d9875472974a5a5b2f3bf3aa8780",
-      "size": 571191,
+      "path": "mods/savaru-dungeonology-1.13.4.jar",
+      "sha1": "ac337005debca87af3837df59f6eace4633fb0cf",
+      "size": 571190,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10384/869/savaru-dungeonology-1.13.3.jar"
+        "https://mediafilez.forgecdn.net/files/10388/320/savaru-dungeonology-1.13.4.jar"
       ]
     },
     {
