@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-17T05:10:40.285Z",
+  "generated": "2026-12-17T11:05:35.247Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.20",
-    "fileId": 10372737,
+    "version": "v3.1.21",
+    "fileId": 10379312,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.20/Savaru-IV-v3.1.20.zip",
-      "sha1": "9e2db2fed4222935b8fb670687ababa1c98bf7ad",
-      "size": 16505123
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.21/Savaru-IV-v3.1.21.zip",
+      "sha1": "0403b1eb69819800eb98568d52a502a19b5d99a3",
+      "size": 16505121
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.21",
+      "date": "2026-12-17",
+      "markdown": "# Savaru IV v3.1.21\n\n## New\n- **Dungeonology 1.13.0 - Holy War**: a once-a-day server raid. Pick **Holy War** in the dungeon menu: the whole server gets a call to arms with a clickable **[Join]**, and after 60 seconds everyone who joined (5-20 players, no ticket) enters as one party.\n  - A huge platform in the void, the Holy War Lord in the centre: a world boss with x300 health and defence, x30 attack and x5 size.\n  - Its swings leave a visible arc; red circles mark where it is about to slam, step out of them.\n  - No leaving until the Lord falls or the 60-minute limit runs out; you revive inside.\n  - Rewards for everyone: 5-23 infusion moulds, 5-23 supreme enhancement stones, 3000-4560 gold coins, 1-2 SSS Unrivaled items, and a 5% chance at a Wish Ticket.\n- **Storageology 1.1.2**: the F4 vault list gets favourites (star, kept on top), sorting (default / name / kinds / location) and a delete button for your own vaults whose chest is gone (click twice). Empty vaults with no chest now disappear on their own.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.21\n\n## 新增\n- **地城學 1.13.0：聖戰**，全伺服器每天一場的團體副本。在地城選單點「聖戰」，全服會收到公告，聊天裡點 **[參加]** 就能加入；60 秒後所有參加的人（5~20 人，不用挑戰券）一起進場，全員都是隊友。\n  - 虛空中的超大平台，正中間是聖戰之王：世界王的 300 倍生命與防禦、30 倍攻擊、5 倍體型。\n  - 它揮擊時會看到攻擊軌跡；地上出現紅圈代表即將重擊，快閃開。\n  - 進場後不能隨便離開，打倒聖戰之王或 60 分鐘到才會回去；死亡會在場內復活。\n  - 每人獎勵：灌注模具 5~23 個、超越的強化石 5~23 個、3000~4560 金幣、SSS 無與倫比裝備 1~2 件，另有 5% 機率獲得許願券。\n- **儲存學 1.1.2**：F4 儲存庫清單新增最愛（星號，固定在最上面）、排序（預設／名稱／種類數／位置），以及刪除按鈕（自己的、箱子已拆除的儲存庫，按兩次確認）。空的、箱子已拆除的儲存庫會自動消失。\n",
+        "zh-Hans": "# Savaru IV v3.1.21\n\n## 新增\n- **地城学 1.13.0：圣战**，全服务器每天一场的团体副本。在地城选单点「圣战」，全服会收到公告，聊天里点 **[参加]** 就能加入；60 秒后所有参加的人（5~20 人，不用挑战券）一起进场，全员都是队友。\n  - 虚空中的超大平台，正中间是圣战之王：世界王的 300 倍生命与防御、30 倍攻击、5 倍体型。\n  - 它挥击时会看到攻击轨迹；地上出现红圈代表即将重击，快闪开。\n  - 进场后不能随便离开，打倒圣战之王或 60 分钟到才会回去；死亡会在场内复活。\n  - 每人奖励：灌注模具 5~23 个、超越的强化石 5~23 个、3000~4560 金币、SSS 无与伦比装备 1~2 件，另有 5% 机率获得许愿券。\n- **储存学 1.1.2**：F4 储存库清单新增最爱（星号，固定在最上面）、排序（默认／名称／种类数／位置），以及删除按钮（自己的、箱子已拆除的储存库，按两次确认）。空的、箱子已拆除的储存库会自动消失。\n"
+      }
+    },
     {
       "title": "v3.1.20",
       "date": "2026-12-17",
@@ -4113,11 +4122,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.12.5.jar",
-      "sha1": "8afc67c7d065b7073d45833791e5672dc0f4852e",
-      "size": 547738,
+      "path": "mods/savaru-dungeonology-1.13.0.jar",
+      "sha1": "0b70e78389d643a091d18eb957847cc244a7229b",
+      "size": 562632,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10353/780/savaru-dungeonology-1.12.5.jar"
+        "https://mediafilez.forgecdn.net/files/10379/306/savaru-dungeonology-1.13.0.jar"
       ]
     },
     {
@@ -4137,11 +4146,11 @@
       ]
     },
     {
-      "path": "mods/savaru-storageology-1.1.1.jar",
-      "sha1": "0b54b9d70db39cc66ba99bbc422229f226e102a6",
-      "size": 84203,
+      "path": "mods/savaru-storageology-1.1.2.jar",
+      "sha1": "67c9ddf00ec1cfe7ae54a7a9fe4a812585504297",
+      "size": 90405,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10372/631/savaru-storageology-1.1.1.jar"
+        "https://mediafilez.forgecdn.net/files/10379/307/savaru-storageology-1.1.2.jar"
       ]
     }
   ]
