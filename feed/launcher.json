@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-17T11:05:35.247Z",
+  "generated": "2026-12-17T12:06:02.207Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.21",
-    "fileId": 10379312,
+    "version": "v3.1.22",
+    "fileId": 10380272,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.21/Savaru-IV-v3.1.21.zip",
-      "sha1": "0403b1eb69819800eb98568d52a502a19b5d99a3",
-      "size": 16505121
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.22/Savaru-IV-v3.1.22.zip",
+      "sha1": "e2e1b84288b04fd184ff05d7ab0eafca9a9bfed5",
+      "size": 16505124
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.22",
+      "date": "2026-12-17",
+      "markdown": "# Savaru IV v3.1.22\n\n## Changed\n- **Dungeonology 1.13.1**: the Holy War slam warning is now drawn on the ground (a translucent red zone that fills from the centre; the slam lands when it reaches the edge) instead of red particles.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.22\n\n## 調整\n- **地城學 1.13.1**：聖戰之王的重擊警示改成直接畫在地上——半透明紅色範圍會從中心往外填滿，填到邊緣就是砸下來的那一刻，取代原本的紅色粒子圈。有沒有開光影都能正常顯示。\n",
+        "zh-Hans": "# Savaru IV v3.1.22\n\n## 调整\n- **地城学 1.13.1**：圣战之王的重击警示改成直接画在地上——半透明红色范围会从中心往外填满，填到边缘就是砸下来的那一刻，取代原本的红色粒子圈。有没有开光影都能正常显示。\n"
+      }
+    },
     {
       "title": "v3.1.21",
       "date": "2026-12-17",
@@ -4122,11 +4131,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.0.jar",
-      "sha1": "0b70e78389d643a091d18eb957847cc244a7229b",
-      "size": 562632,
+      "path": "mods/savaru-dungeonology-1.13.1.jar",
+      "sha1": "ef31f23014903dca1f1291f3440d17780fa7b61d",
+      "size": 570352,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10379/306/savaru-dungeonology-1.13.0.jar"
+        "https://mediafilez.forgecdn.net/files/10380/267/savaru-dungeonology-1.13.1.jar"
       ]
     },
     {
