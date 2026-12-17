@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-17T12:06:02.207Z",
+  "generated": "2026-12-17T13:42:01.372Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.22",
-    "fileId": 10380272,
+    "version": "v3.1.23",
+    "fileId": 10382806,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.22/Savaru-IV-v3.1.22.zip",
-      "sha1": "e2e1b84288b04fd184ff05d7ab0eafca9a9bfed5",
-      "size": 16505124
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.23/Savaru-IV-v3.1.23.zip",
+      "sha1": "f4f4c5cdc6fd529a5a8f2056d8a23960a809d396",
+      "size": 16505125
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.23",
+      "date": "2026-12-17",
+      "markdown": "# Savaru IV v3.1.23\n\n## Changed\n- **Dungeonology 1.13.2**: EEEAB bosses are no longer picked as the Holy War boss.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.23\n\n## 調整\n- **地城學 1.13.2**：聖戰不再抽到 EEEAB 的 BOSS（這類 BOSS 在聖戰強度下幾乎打不動）。其他地城不受影響。\n",
+        "zh-Hans": "# Savaru IV v3.1.23\n\n## 调整\n- **地城学 1.13.2**：圣战不再抽到 EEEAB 的 BOSS（这类 BOSS 在圣战强度下几乎打不动）。其他地城不受影响。\n"
+      }
+    },
     {
       "title": "v3.1.22",
       "date": "2026-12-17",
@@ -4131,11 +4140,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.1.jar",
-      "sha1": "ef31f23014903dca1f1291f3440d17780fa7b61d",
-      "size": 570352,
+      "path": "mods/savaru-dungeonology-1.13.2.jar",
+      "sha1": "dcb36e4c81fb691fa7ce763b83f30ef61a7004ac",
+      "size": 570731,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10380/267/savaru-dungeonology-1.13.1.jar"
+        "https://mediafilez.forgecdn.net/files/10382/799/savaru-dungeonology-1.13.2.jar"
       ]
     },
     {
