@@ -130,7 +130,7 @@ async function probe(url) {
     pack: { version, fileId, zip },
     recommendedMemoryMb: 8192,
     server: { name: 'SAVARU', address: 'china-sensors.gl.joinmc.link' },
-    news: [...require('./news').news(version, CHANGELOG), ...(previous.news ?? []).filter(entry => entry.title !== version)],
+    news: [...require('./news').news(version, CHANGELOG), ...(previous.news ?? []).filter(entry => entry.title !== version)].map(require('./news').trim),
     launcher: JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'feed', 'launcher-release.json'), 'utf8')),
     files: out,
   };

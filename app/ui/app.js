@@ -190,11 +190,28 @@ function md(src) {
   flushPara(); closeLists();
   return out.join('');
 }
+// Folders: series (3.1 / 3.0 / 3.0 beta) > version > changelog. A version's text is only rendered when its folder
+// opens, and the list only rebuilds when the news or the language changes (render() runs on every view update).
+let newsKey = '', NEWS = [];
+const series = title => { const m = /^v?(\d+\.\d+)/.exec(title || ''); return m ? m[1] + (/_b/.test(title) ? ' ' + t('測試版') : '') : t('其他'); };
 function renderNews(news) {
-  $('#news').innerHTML = news.length
-    ? news.map(n => `<div class="entry"><p class="date">${esc(n.date || '')}</p>${md(n.i18n?.[LANG] || n.markdown || '')}</div>`).join('')
-    : `<p>${t('目前沒有更新日誌。')}</p>`;
+  const key = LANG + '|' + news.map(n => n.title + n.date).join();
+  if (key === newsKey) return;
+  newsKey = key; NEWS = news;
+  if (!news.length) { $('#news').innerHTML = `<p>${t('目前沒有更新日誌。')}</p>`; return; }
+  const groups = [];
+  news.forEach((n, i) => { const g = series(n.title); (groups.at(-1)?.name === g ? groups.at(-1) : groups[groups.push({ name: g, items: [] }) - 1]).items.push(i); });
+  $('#news').innerHTML = groups.map((g, gi) => `<details class="series"${gi ? '' : ' open'}><summary><b>${esc(g.name)}</b><em>${t('{n} 個版本', { n: g.items.length })}</em></summary>${
+    g.items.map(i => `<details class="entry" data-i="${i}"><summary><b>${esc(news[i].title)}</b><span class="date">${esc(news[i].date || '')}</span></summary><div class="body"></div></details>`).join('')}</details>`).join('');
+  const first = $('#news details.entry');
+  if (first) first.open = true;
 }
+$('#news').addEventListener('toggle', e => {
+  const d = e.target;
+  if (!d.open || !d.matches('details.entry')) return;
+  const body = d.querySelector('.body'), n = NEWS[d.dataset.i];
+  if (n && !body.childElementCount) body.innerHTML = md(n.i18n?.[LANG] || n.markdown || '');
+}, true);
 
 /* ---------- our own mods (mods.js), each with the version the pack carries ---------- */
 let modsKey = '';
@@ -219,9 +236,9 @@ function go(view) {
   const cur = $(`.nav button[data-view="${view}"]`), mark = $('.nav-mark');
   mark.hidden = !cur; // the account page has no nav entry
   if (cur) { mark.style.height = cur.offsetHeight + 'px'; mark.style.transform = `translateY(${cur.offsetTop}px)`; }
-  for (const id of ['home', 'gallery', 'mods', 'community', 'notes', 'game', 'manage', 'settings', 'account']) $('#view-' + id).hidden = id !== view;
+  for (const id of ['home', 'gallery', 'community', 'notes', 'manage', 'settings', 'account']) $('#view-' + id).hidden = id !== view;
   if (view === 'manage') { renderInstances(); loadMods(); loadLogs(); }
-  if (view === 'game') loadGameOptions();
+  if (view === 'settings') loadGameOptions();
   if (view === 'account') loadSkin();
   if (view !== 'gallery') $('#reel').pause();
   // HUD-less combat clips loop silently while the gallery is open (posters only under reduced motion).
@@ -599,7 +616,7 @@ function renderInstances() {
 $('#inst').addEventListener('change', async e => {
   try { render(await api.call('settings', { instance: e.target.value })); toast(t('已切換到「{name}」', { name: e.target.selectedOptions[0].textContent })); } catch (err) { toast(errText(err), true); }
   if (!$('#view-manage').hidden) { loadMods(); loadLogs(); }
-  if (!$('#view-game').hidden) loadGameOptions();
+  if (!$('#view-settings').hidden) loadGameOptions();
 });
 $('#inst-add').addEventListener('click', () => { $('#inst-form').hidden = false; $('#inst-name').focus(); });
 $('#inst-cancel').addEventListener('click', () => { $('#inst-form').hidden = true; });
@@ -769,17 +786,17 @@ async function setOpt(c) {
   catch (e) { toast(errText(e), true); if (e.message === 'game_running') loadGameOptions(); return false; }
   return true;
 }
-$('#view-game').addEventListener('input', e => {
+$('#game-opts').addEventListener('input', e => {
   const k = e.target.dataset.opt, row = [...SOUND, ...VIDEO, ...CONTROL].find(r => r[0] === k);
   if (row) e.target.nextElementSibling.textContent = row[7](Number(e.target.value));
 });
-$('#view-game').addEventListener('change', async e => {
+$('#game-opts').addEventListener('change', async e => {
   const k = e.target.dataset.opt;
   if (!k) return;
   const row = [...SOUND, ...VIDEO, ...CONTROL].find(r => r[0] === k);
   if (await setOpt({ option: k, value: row ? row[6](Number(e.target.value)) : String(e.target.checked) })) renderGameOptions();
 });
-$('#view-game').addEventListener('click', async e => {
+$('#game-opts').addEventListener('click', async e => {
   const tab = e.target.closest('[data-tab]'), reset = e.target.closest('[data-reset]'), kr = e.target.closest('[data-key-reset]'), bind = e.target.closest('[data-bind]');
   if (tab) { keyTab = tab.dataset.tab; renderGameOptions(); }
   else if (reset && (await setOpt({ option: reset.dataset.reset, value: GO.defaults[reset.dataset.reset] }))) renderGameOptions();
@@ -818,30 +835,68 @@ $('#key-list').addEventListener('contextmenu', e => { if (capturing) e.preventDe
 /* ---------- account & skin (the launcher's own Microsoft sign-in) ---------- */
 let skinNew = null;
 const pngImage = b64 => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = 'data:image/png;base64,' + b64; });
-// Front and back of the player, flat, 5 px per skin pixel. Old 64x32 skins reuse the right arm/leg and have no body overlays.
-function drawSkin(cv, img, slim) {
-  const g = cv.getContext('2d'), S = 5;
-  g.imageSmoothingEnabled = false;
-  g.clearRect(0, 0, cv.width, cv.height);
+// A 3D player built from CSS boxes (no WebGL library); drag to turn it. Outer layer = each box again, slightly bigger.
+// Old 64x32 skins reuse the right arm/leg and only have the hat layer.
+const SKIN_S = 5; // screen px per skin pixel
+function drawSkin(el, img, slim) {
+  el.textContent = '';
   if (!img) return;
-  const old = img.height === 32, a = slim ? 3 : 4;
-  // [front x, y, overlay x, y, w, h, depth, front-view x, back-view x, y]
+  const old = img.height === 32, a = slim ? 3 : 4, url = 'url("' + img.src + '")';
+  const root = document.createElement('div');
+  root.className = 'skin-model3d';
+  // [base u, v, overlay u, v (-1 = none), w, h, d, centre x, y, outer-layer growth in skin px]
   const P = [
-    [8, 8, 40, 8, 8, 8, 8, 4, 4, 0],
-    [20, 20, 20, 36, 8, 12, 4, 4, 4, 8],
-    [44, 20, 44, 36, a, 12, 4, 4 - a, 12, 8],
-    old ? [44, 20, -1, 0, a, 12, 4, 12, 4 - a, 8] : [36, 52, 52, 52, a, 12, 4, 12, 4 - a, 8],
-    [4, 20, 4, 36, 4, 12, 4, 4, 8, 20],
-    old ? [4, 20, -1, 0, 4, 12, 4, 8, 4, 20] : [20, 52, 4, 52, 4, 12, 4, 8, 4, 20],
+    [0, 0, 32, 0, 8, 8, 8, 8, 4, 0.5],
+    [16, 16, 16, 32, 8, 12, 4, 8, 14, 0.25],
+    [40, 16, 40, 32, a, 12, 4, 4 - a / 2, 14, 0.25],
+    old ? [40, 16, -1, 0, a, 12, 4, 12 + a / 2, 14, 0] : [32, 48, 48, 48, a, 12, 4, 12 + a / 2, 14, 0.25],
+    [0, 16, 0, 32, 4, 12, 4, 6, 26, 0.25],
+    old ? [0, 16, -1, 0, 4, 12, 4, 10, 26, 0] : [16, 48, 0, 48, 4, 12, 4, 10, 26, 0.25],
   ];
-  for (const layer of [0, 1]) {
-    for (const [fx, fy, ox, oy, w, h, d, xf, xb, y] of P) {
-      const sx = layer ? ox : fx, sy = layer ? oy : fy;
-      if (sx < 0 || (layer && old && fy !== 8)) continue;
-      g.drawImage(img, sx, sy, w, h, xf * S, y * S, w * S, h * S);
-      g.drawImage(img, sx + w + d, sy, w, h, 100 + xb * S, y * S, w * S, h * S);
-    }
+  for (const [bu, bv, ou, ov, w, h, d, cx, cy, grow] of P) {
+    root.append(box(bu, bv, w, h, d, cx, cy, 0));
+    if (ou >= 0 && (!old || bv === 0)) root.append(box(ou, ov, w, h, d, cx, cy, grow));
   }
+  el.append(root);
+  turn(el);
+  function box(u, v, w, h, d, cx, cy, grow) {
+    const g = document.createElement('div'), S = SKIN_S;
+    g.className = 'skin-box';
+    g.style.transform = 'translate3d(' + (cx - 8) * S + 'px,' + (cy - 16) * S + 'px,0)'
+      + (grow ? ' scale3d(' + (w + 2 * grow) / w + ',' + (h + 2 * grow) / h + ',' + (d + 2 * grow) / d + ')' : '');
+    // [texture x, y, face w, h, transform]
+    for (const [tx, ty, fw, fh, tf] of [
+      [u + d, v + d, w, h, 'translateZ(' + d * S / 2 + 'px)'],
+      [u + 2 * d + w, v + d, w, h, 'rotateY(180deg) translateZ(' + d * S / 2 + 'px)'],
+      [u, v + d, d, h, 'rotateY(-90deg) translateZ(' + w * S / 2 + 'px)'],
+      [u + d + w, v + d, d, h, 'rotateY(90deg) translateZ(' + w * S / 2 + 'px)'],
+      [u + d, v, w, d, 'rotateX(90deg) translateZ(' + h * S / 2 + 'px)'],
+      [u + d + w, v, w, d, 'rotateX(-90deg) translateZ(' + h * S / 2 + 'px)'],
+    ]) {
+      const f = document.createElement('div');
+      Object.assign(f.style, {
+        width: fw * S + 'px', height: fh * S + 'px', marginLeft: -fw * S / 2 + 'px', marginTop: -fh * S / 2 + 'px',
+        backgroundImage: url, backgroundSize: 64 * S + 'px ' + (old ? 32 : 64) * S + 'px', backgroundPosition: -tx * S + 'px ' + -ty * S + 'px', backgroundRepeat: "no-repeat", transform: tf,
+      });
+      g.append(f);
+    }
+    return g;
+  }
+}
+function turn(el) {
+  if (el.yaw === undefined) { el.yaw = -30; el.pitch = -10; }
+  if (el.firstChild) el.firstChild.style.transform = 'rotateX(' + el.pitch + 'deg) rotateY(' + el.yaw + 'deg)';
+}
+for (const el of $$('.skin3d')) {
+  el.addEventListener('pointerdown', e => { el.drag = [e.clientX, e.clientY, el.yaw, el.pitch]; el.setPointerCapture(e.pointerId); });
+  el.addEventListener('pointermove', e => {
+    if (!el.drag) return;
+    const [x, y, yaw, pitch] = el.drag;
+    el.yaw = yaw + (e.clientX - x) * 0.8; el.pitch = Math.max(-60, Math.min(60, pitch - (e.clientY - y) * 0.5));
+    turn(el);
+  });
+  el.addEventListener('pointerup', () => { el.drag = null; });
+  el.addEventListener('pointercancel', () => { el.drag = null; });
 }
 async function loadSkin() {
   $('#acct-out').hidden = !!V?.account;

@@ -13,6 +13,7 @@ const ROWS = [
   ['社群', '社区', 'Community'],
   ['更新日誌', '更新日志', 'Changelog'],
   ['設定', '设置', 'Settings'],
+  ['啟動器設定', '启动器设置', 'Launcher Settings'],
   ['官方論壇 Discord', '官方论坛 Discord', 'Official Discord'],
   ['CurseForge 模組包頁面', 'CurseForge 整合包页面', 'Modpack on CurseForge'],
   ['SAVARU 伺服器', 'SAVARU 服务器', 'SAVARU server'],
@@ -57,6 +58,8 @@ const ROWS = [
   ['每分鐘只能留言一次。', '每分钟只能留言一次。', 'One comment per minute.'],
   ['留言已送出', '留言已发送', 'Comment sent'],
   ['目前沒有更新日誌。', '目前没有更新日志。', 'No changelog yet.'],
+  ['測試版', '测试版', 'beta'],
+  ['{n} 個版本', '{n} 个版本', '{n} versions'],
   // settings
   ['語言', '语言', 'Language'],
   ['記憶體', '内存', 'Memory'],
