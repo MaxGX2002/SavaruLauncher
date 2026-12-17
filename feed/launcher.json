@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-16T20:36:03.014Z",
+  "generated": "2026-12-17T05:10:40.285Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.19",
-    "fileId": 10363866,
+    "version": "v3.1.20",
+    "fileId": 10372737,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.19/Savaru-IV-v3.1.19.zip",
-      "sha1": "e628b333c118072929f09827120f49423c47e5ef",
-      "size": 16505122
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.20/Savaru-IV-v3.1.20.zip",
+      "sha1": "9e2db2fed4222935b8fb670687ababa1c98bf7ad",
+      "size": 16505123
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.20",
+      "date": "2026-12-17",
+      "markdown": "# Savaru IV v3.1.20\n\n## Fixes\n- **Storageology 1.1.1**: breaking a chest in any way (by hand, RTS Building area destroy, explosions, other mods) no longer spills its items. They stay in the vault; press **F4** to open it remotely.\n- Old chests that were never opened convert to a vault when broken and go to the player who breaks them.\n- Several broken chests of one player merge into one chest-less vault instead of filling the F4 list.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.20\n\n## 修正\n- **儲存學 1.1.1**：箱子不管怎麼拆（手拆、RTS 建造的一鍵拆除、爆炸、其他模組）都不會再把東西噴出來。物品會留在儲存庫裡，按 **F4** 就能遠端打開。\n- 還沒打開過的舊箱子，拆的時候會先轉成儲存庫，歸拆的人所有。\n- 同一個人拆掉的多個箱子，物品會合併到同一個「箱子已拆除」的儲存庫，不會在 F4 清單裡多出一大堆。\n",
+        "zh-Hans": "# Savaru IV v3.1.20\n\n## 修正\n- **储存学 1.1.1**：箱子不管怎麽拆（手拆、RTS 建造的一键拆除、爆炸、其他模组）都不会再把东西喷出来。物品会留在储存库里，按 **F4** 就能远端打开。\n- 还没打开过的旧箱子，拆的时候会先转成储存库，归拆的人所有。\n- 同一个人拆掉的多个箱子，物品会合并到同一个「箱子已拆除」的储存库，不会在 F4 清单里多出一大堆。\n"
+      }
+    },
     {
       "title": "v3.1.19",
       "date": "2026-12-17",
@@ -4128,11 +4137,11 @@
       ]
     },
     {
-      "path": "mods/savaru-storageology-1.1.0.jar",
-      "sha1": "f10cfefd4e0fe949c6bdce630d8a5fc35f5bff70",
-      "size": 83571,
+      "path": "mods/savaru-storageology-1.1.1.jar",
+      "sha1": "0b54b9d70db39cc66ba99bbc422229f226e102a6",
+      "size": 84203,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10359/482/savaru-storageology-1.1.0.jar"
+        "https://mediafilez.forgecdn.net/files/10372/631/savaru-storageology-1.1.1.jar"
       ]
     }
   ]
