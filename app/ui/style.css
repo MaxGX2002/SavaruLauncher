@@ -176,6 +176,16 @@ video.bg-img { width: 100%; height: 100%; object-fit: cover; }
 
 /* slide bars: the open one fills over the time it stays up (--dur: 9 s, 30 s for the video) */
 .slides { display: flex; gap: 6px; animation: fade 1s ease 1.2s both; }
+.home-row { align-self: stretch; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.quick { position: relative; animation: fade 1s ease 1.2s both; }
+.quick > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 4px; background: rgba(20, 16, 14, 0.72); color: var(--on-dark); font-size: 13px; transition: background 0.2s ease; }
+.quick > summary::-webkit-details-marker { display: none; }
+.quick > summary::before { content: '▸'; color: var(--ember); transition: transform 0.15s var(--ease); }
+.quick[open] > summary::before { transform: rotate(-90deg); }
+.quick > summary:hover { background: var(--crimson); }
+.quick > summary:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+.quick-menu { position: absolute; left: 0; bottom: calc(100% + 8px); display: flex; flex-direction: column; gap: 6px; padding: 8px; border-radius: 6px; background: var(--panel); min-width: 160px; animation: rise 0.25s var(--ease) both; }
+.quick-menu .small { text-align: left; white-space: nowrap; }
 .slides button { position: relative; width: 26px; height: 3px; padding: 0; border: 0; border-radius: 0; background: rgba(241, 235, 224, 0.28); overflow: hidden; transition: width 0.4s var(--ease); }
 .slides button:hover { background: rgba(241, 235, 224, 0.55); }
 .slides button[aria-current="true"] { width: 44px; }
@@ -474,7 +484,8 @@ input[type="range"]:focus-visible { outline: 2px solid var(--ember); outline-off
 .toast.show { opacity: 1; transform: none; }
 .toast.error { background: var(--crimson-hi); color: #fff; }
 
-body.idle *, body.idle *::before, body.idle *::after { animation-play-state: paused !important; }
+/* unfocused: pause only the endless loops; pausing everything froze one-shot entrances (rise/slideIn) at opacity 0 */
+body.idle .nav-mark::before, body.idle .server.online .dot, body.idle .bar.indeterminate i, body.idle .btn.crimson::after, body.idle .spin { animation-play-state: paused !important; }
 body.idle .bg-img { transition: none !important; }
 
 @media (prefers-reduced-motion: reduce) {

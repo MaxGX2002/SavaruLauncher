@@ -14,6 +14,7 @@ const ROWS = [
   ['更新日誌', '更新日志', 'Changelog'],
   ['設定', '设置', 'Settings'],
   ['啟動器設定', '启动器设置', 'Launcher Settings'],
+  ['工具', '工具', 'Tools'],
   ['官方論壇 Discord', '官方论坛 Discord', 'Official Discord'],
   ['CurseForge 模組包頁面', 'CurseForge 整合包页面', 'Modpack on CurseForge'],
   ['SAVARU 伺服器', 'SAVARU 服务器', 'SAVARU server'],

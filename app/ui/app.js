@@ -229,6 +229,10 @@ function renderMods() {
 $('#mod-grid').addEventListener('click', e => { const b = e.target.closest('[data-link]'); if (b) api.call('link', b.dataset.link); });
 
 /* ---------- navigation ---------- */
+// the crimson mark follows the current nav item when the sidebar reflows (window resize, late font load)
+const placeMark = () => { const cur = document.querySelector('.nav button[aria-current="page"]'), mark = document.querySelector('.nav-mark'); if (cur && mark) { mark.style.height = cur.offsetHeight + 'px'; mark.style.transform = `translateY(${cur.offsetTop}px)`; } };
+addEventListener('resize', placeMark);
+document.fonts.ready.then(placeMark);
 function go(view) {
   for (const b of $$('.nav button')) {
     if (b.dataset.view === view) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
@@ -576,6 +580,14 @@ $('#ui-sound').addEventListener('change', async e => render(await api.call('sett
 $('#auto-update').addEventListener('change', async e => render(await api.call('settings', { autoUpdate: e.target.checked })));
 $$('[data-open]').forEach(b => b.addEventListener('click', () => api.call('open', b.dataset.open)));
 $$('[data-win]').forEach(b => b.addEventListener('click', () => api.call('win', b.dataset.win)));
+// 工具 on the home page: closes after a pick or a click elsewhere; 紀錄檔與回報 opens that folder in 實例與模組.
+$('#quick').addEventListener('click', e => { if (e.target.closest('.quick-menu button')) $('#quick').open = false; });
+document.addEventListener('click', e => { if (!e.target.closest('#quick')) $('#quick').open = false; });
+$('#quick-logs').addEventListener('click', () => {
+  go('manage');
+  const f = [...$$('#view-manage details.fold')].find(d => d.querySelector('#log-file'));
+  if (f) f.open = true; // ponytail: no scrollIntoView, it also scrolls the overflow-hidden layout and blanks the window
+});
 $('#check-update').addEventListener('click', async e => {
   const b = e.currentTarget;
   b.disabled = true;

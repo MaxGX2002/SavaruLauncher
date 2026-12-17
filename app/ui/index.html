@@ -60,7 +60,18 @@
   </div>
 
   <section class="view home" id="view-home">
-    <div class="slides" id="slides" role="group" aria-label="切換背景圖"></div>
+    <div class="home-row">
+      <details class="quick" id="quick">
+        <summary>工具</summary>
+        <div class="quick-menu">
+          <button type="button" class="small" id="check-update">檢查更新</button>
+          <button type="button" class="small" data-open="game">開啟遊戲資料夾</button>
+          <button type="button" class="small" id="quick-logs">紀錄檔與回報</button>
+          <button type="button" class="small" id="repair">檢查並修復</button>
+        </div>
+      </details>
+      <div class="slides" id="slides" role="group" aria-label="切換背景圖"></div>
+    </div>
   </section>
 
   <section class="view sheet" id="view-gallery" hidden>
@@ -202,7 +213,6 @@
       <details class="fold"><summary>更新</summary>
         <label class="check"><input type="checkbox" id="auto-update"><span>自動更新遊戲</span></label>
         <p class="hint">偵測到模組包新版本時，在背景自動下載安裝；遊戲執行中會等關閉後再更新。</p>
-        <div class="btn-row gap"><button type="button" class="small" id="check-update">檢查更新</button></div>
       </details>
       <details class="fold"><summary>遊戲視窗</summary>
         <div class="inst-row"><label class="num">寬<input type="number" id="win-w" min="640" max="7680" step="1" placeholder="自動"></label><label class="num">高<input type="number" id="win-h" min="480" max="4320" step="1" placeholder="自動"></label><button type="button" class="small" id="win-auto">自動</button></div>
@@ -223,14 +233,6 @@
       <details class="fold"><summary>啟動</summary>
         <label class="check"><input type="checkbox" id="hide-on-launch"><span>遊戲開始後隱藏啟動器</span></label>
         <label class="check"><input type="checkbox" id="ui-sound"><span>介面音效</span></label>
-      </details>
-      <details class="fold"><summary>遊戲檔案</summary>
-        <div class="btn-row">
-          <button type="button" class="small" data-open="game">開啟遊戲資料夾</button>
-          <button type="button" class="small" data-view="manage">紀錄檔與回報</button>
-          <button type="button" class="small" id="repair">檢查並修復</button>
-        </div>
-        <p class="hint">遊戲出錯或模組遺失時使用「檢查並修復」：逐一比對每個檔案，損壞或遺失的會重新下載。</p>
       </details>
       <details class="fold"><summary>帳號</summary>
         <div class="acct-row"><span id="acct-name">尚未登入</span><span class="btn-row"><button type="button" class="small" data-view="account">帳號與外觀</button><button type="button" class="small" id="logout">登出</button></span></div>
