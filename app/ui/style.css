@@ -298,7 +298,7 @@ video.bg-img { width: 100%; height: 100%; object-fit: cover; }
 .comments .c-text { margin: 3px 0 0; font-size: 13.5px; color: #ddd4e0; white-space: pre-wrap; overflow-wrap: anywhere; }
 .comments .empty { color: var(--on-dark-3); font-size: 13px; }
 
-.settings { max-width: 620px; }
+.settings > * { max-width: 1180px; }
 .settings section { padding: 14px 0; border-bottom: 1px solid var(--line-dark); animation: rise 0.55s var(--ease) both; }
 .settings section:nth-child(2) { animation-delay: 0.05s; }
 .settings section:nth-child(3) { animation-delay: 0.1s; }
@@ -318,7 +318,15 @@ video.bg-img { width: 100%; height: 100%; object-fit: cover; }
 .settings .group > :not(summary) { margin-left: 12px; }
 .settings .fold { border-bottom: 1px solid var(--line-dark); }
 .settings .fold > summary { padding: 11px 8px; font-size: 13.5px; font-weight: 700; color: var(--on-dark-2); }
-.settings .fold[open] { padding-bottom: 14px; }
+.settings .fold[open] { padding-bottom: 16px; }
+.settings .fold[open] > summary { margin-bottom: 10px; }
+.settings .group[open] > summary { margin-bottom: 6px; }
+/* sliders: a 6 px track and an 18 px knob instead of Chromium's tiny default */
+input[type="range"] { -webkit-appearance: none; appearance: none; height: 24px; background: transparent; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.16); }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -6px; border-radius: 50%; background: var(--crimson-hi); border: 2px solid #f1ebe0; transition: transform 0.15s var(--ease); }
+input[type="range"]:hover::-webkit-slider-thumb { transform: scale(1.15); }
+input[type="range"]:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
 .settings .fold > :not(summary) { margin-left: 22px; }
 .settings .fold .mod-grid { margin-left: 0; }
 .mem-row { display: flex; align-items: center; gap: 14px; }
@@ -343,8 +351,8 @@ video.bg-img { width: 100%; height: 100%; object-fit: cover; }
 /* ---------- game settings ---------- */
 .game-opts { max-width: 760px; }
 .note { margin: 0 0 10px; padding: 9px 12px; border-radius: 4px; background: rgba(255, 255, 255, 0.06); color: var(--on-dark-2); font-size: 13px; }
-.opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 28px; }
-.opt { display: grid; grid-template-columns: minmax(0, 9em) 1fr 3.6em 20px; align-items: center; gap: 10px; font-size: 13px; }
+.opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 40px; }
+.opt { display: grid; grid-template-columns: minmax(0, 10em) 1fr 4em 20px; align-items: center; gap: 12px; font-size: 14px; }
 .opt > span { color: var(--on-dark-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .opt input { accent-color: var(--crimson-hi); min-width: 0; }
 .opt output { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
@@ -497,4 +505,3 @@ body.idle .bg-img { transition: none !important; }
 .mod-row.off b { color: var(--on-dark-3); text-decoration: line-through; }
 .log-view { max-height: 280px; overflow: auto; margin: 10px 0 0; padding: 10px; border-radius: 4px; background: rgba(0, 0, 0, 0.35); color: var(--on-dark-2); font: 11.5px/1.45 Consolas, "Cascadia Mono", monospace; white-space: pre-wrap; word-break: break-all; user-select: text; }
 .log-view:empty { display: none; }
-#view-manage .settings { max-width: 980px; }
