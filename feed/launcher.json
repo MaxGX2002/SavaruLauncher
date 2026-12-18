@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-18T18:40:03.049Z",
+  "generated": "2026-12-18T19:10:09.204Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2",
-    "fileId": 10418043,
+    "version": "v3.2.1",
+    "fileId": 10418741,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2/Savaru-IV-v3.2.zip",
-      "sha1": "6e21e486465252ca62a16333546bf609ca5dab85",
-      "size": 16505120
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.1/Savaru-IV-v3.2.1.zip",
+      "sha1": "d74becd7436dfbc3d4c88bd25db165d2593cf82c",
+      "size": 16505123
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.1",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.1\n\n## Changed\n- **Affixology 3.16.1**: Strange weapons and armour get 2x the Unrivaled quality bonus (+10 attack, +20 armor; was +25 / +50), matching the staff, shield and accessory change in v3.2.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.1\n\n## 調整\n- **詞綴學 3.16.1**：奇異武器與護甲的品質加成也改為無與倫比的 2 倍（攻擊力 +10、護甲 +20；原本 +25／+50），與 v3.2 的法杖、盾牌、飾品一致。\n",
+        "zh-Hans": "# Savaru IV v3.2.1\n\n## 调整\n- **词缀学 3.16.1**：奇异武器与护甲的品质加成也改为无与伦比的 2 倍（攻击力 +10、护甲 +20；原本 +25／+50），与 v3.2 的法杖、盾牌、饰品一致。\n"
+      }
+    },
     {
       "title": "v3.2",
       "date": "2026-12-19",
@@ -4197,11 +4206,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.0.jar",
-      "sha1": "aa2e5f79b562527f944650dba3965c849b75929b",
-      "size": 1652819,
+      "path": "mods/savaru-affixes-3.16.1.jar",
+      "sha1": "4f349290e94cda5de85e13a1a5362433b204d5a9",
+      "size": 1652814,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10418/38/savaru-affixes-3.16.0.jar"
+        "https://mediafilez.forgecdn.net/files/10418/737/savaru-affixes-3.16.1.jar"
       ]
     },
     {
