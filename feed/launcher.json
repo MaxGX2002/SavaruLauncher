@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-18T20:38:28.135Z",
+  "generated": "2026-12-18T20:52:29.564Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.3",
-    "fileId": 10420772,
+    "version": "v3.2.4",
+    "fileId": 10421011,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.3/Savaru-IV-v3.2.3.zip",
-      "sha1": "4557d7462142b2de3a3139a966becca78e0ad3b1",
-      "size": 16505125
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.4/Savaru-IV-v3.2.4.zip",
+      "sha1": "f77266ce326b7c005d95d2c8be0fa08a0a14fbe4",
+      "size": 16505122
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.4",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.4\n\n## Fixed\n- **Affixology 3.16.2**: world bosses and the Holy War boss took no damage at all (arrows bounced off); fixed.\n- **Dungeonology 1.13.13**: Holy War boss health cap raised to 64M.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.4\n\n## 修正\n- **詞綴學 3.16.2**：修正世界王與聖戰之王完全不吃傷害（箭會彈開）的問題。\n- **地城學 1.13.13**：聖戰之王血量上限調整為 6400 萬。\n",
+        "zh-Hans": "# Savaru IV v3.2.4\n\n## 修正\n- **词缀学 3.16.2**：修正世界王与圣战之王完全不吃伤害（箭会弹开）的问题。\n- **地城学 1.13.13**：圣战之王血量上限调整为 6400 万。\n"
+      }
+    },
     {
       "title": "v3.2.3",
       "date": "2026-12-19",
@@ -4224,11 +4233,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.1.jar",
-      "sha1": "4f349290e94cda5de85e13a1a5362433b204d5a9",
-      "size": 1652814,
+      "path": "mods/savaru-affixes-3.16.2.jar",
+      "sha1": "48d999fd02a9e0d9cf96f9fe52496bedd5a3beab",
+      "size": 1652835,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10418/737/savaru-affixes-3.16.1.jar"
+        "https://mediafilez.forgecdn.net/files/10421/7/savaru-affixes-3.16.2.jar"
       ]
     },
     {
@@ -4248,11 +4257,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.12.jar",
-      "sha1": "74ca5d783eae43df20fba4c5019462c33121e3f7",
-      "size": 573603,
+      "path": "mods/savaru-dungeonology-1.13.13.jar",
+      "sha1": "bac819e8e2489c2a9164feee417556de2952999b",
+      "size": 573606,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10420/767/savaru-dungeonology-1.13.12.jar"
+        "https://mediafilez.forgecdn.net/files/10421/8/savaru-dungeonology-1.13.13.jar"
       ]
     },
     {
