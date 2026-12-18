@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "generated": "2026-12-18T07:56:02.217Z",
+  "generated": "2026-12-18T08:13:18.905Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.28",
-    "fileId": 10404307,
+    "version": "v3.1.29",
+    "fileId": 10404559,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.28/Savaru-IV-v3.1.28.zip",
-      "sha1": "f3647a5f4d0ce6cef26e0d847d0e7842619c0cea",
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.29/Savaru-IV-v3.1.29.zip",
+      "sha1": "51fb620cee1802af77d368e8073cb1e103145b03",
       "size": 16505124
     }
   },
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.29",
+      "date": "2026-12-18",
+      "markdown": "# Savaru IV v3.1.29\n\n## Changed\n- **Dungeonology 1.13.8**: Holy War damage limit: damage dealt to the Holy War boss is reduced by 99.5%, and the boss deals 50x damage to players.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.29\n\n## 調整\n- **地城學 1.13.8**：聖戰限傷——對聖戰之王造成的傷害降低 99.5%；聖戰之王對玩家的傷害提高為 50 倍（近戰、投射物、重擊都算）。\n",
+        "zh-Hans": "# Savaru IV v3.1.29\n\n## 调整\n- **地城学 1.13.8**：圣战限伤——对圣战之王造成的伤害降低 99.5%；圣战之王对玩家的伤害提高为 50 倍（近战、投射物、重击都算）。\n"
+      }
+    },
     {
       "title": "v3.1.28",
       "date": "2026-12-18",
@@ -4185,11 +4194,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.7.jar",
-      "sha1": "d823be08c5a6a277ffe8b24d96d33bf5c5b5b5aa",
-      "size": 571946,
+      "path": "mods/savaru-dungeonology-1.13.8.jar",
+      "sha1": "0b622f2f76eed7e7bc7b400da36e3012c26b5636",
+      "size": 572157,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10404/305/savaru-dungeonology-1.13.7.jar"
+        "https://mediafilez.forgecdn.net/files/10404/558/savaru-dungeonology-1.13.8.jar"
       ]
     },
     {
