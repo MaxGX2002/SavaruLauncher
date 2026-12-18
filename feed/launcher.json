@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-18T13:22:34.921Z",
+  "generated": "2026-12-18T15:11:12.170Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.30",
-    "fileId": 10409579,
+    "version": "v3.1.31",
+    "fileId": 10413188,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.30/Savaru-IV-v3.1.30.zip",
-      "sha1": "38e07507aa6cd4ace1c7afeda6a11efcebf755a5",
-      "size": 16505123
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.31/Savaru-IV-v3.1.31.zip",
+      "sha1": "065cd61b053b04e1e1ce3d4d63df6d1ae63ef368",
+      "size": 16505124
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.31",
+      "date": "2026-12-18",
+      "markdown": "# Savaru IV v3.1.31\n\n## Changed\n- **Dungeonology 1.13.10**: the Holy War boss now keeps only 0.005% of any health loss, from every damage source (true damage, max-HP damage, instant kills included).\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.31\n\n## 調整\n- **地城學 1.13.10**：聖戰之王只會承受 0.005% 的傷害，所有傷害來源都算在內（真實傷害、最大生命傷害、即死效果）。\n",
+        "zh-Hans": "# Savaru IV v3.1.31\n\n## 调整\n- **地城学 1.13.10**：圣战之王只会承受 0.005% 的伤害，所有伤害来源都算在内（真实伤害、最大生命伤害、即死效果）。\n"
+      }
+    },
     {
       "title": "v3.1.30",
       "date": "2026-12-18",
@@ -4203,11 +4212,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.9.jar",
-      "sha1": "35484758197bad1942fe6650d15b498349b1b98f",
-      "size": 572485,
+      "path": "mods/savaru-dungeonology-1.13.10.jar",
+      "sha1": "9381ecddd05234dc8b57794095ea2f16b924de59",
+      "size": 572830,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10409/566/savaru-dungeonology-1.13.9.jar"
+        "https://mediafilez.forgecdn.net/files/10413/184/savaru-dungeonology-1.13.10.jar"
       ]
     },
     {
