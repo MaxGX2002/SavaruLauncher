@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "generated": "2026-12-18T19:10:09.204Z",
+  "generated": "2026-12-18T19:59:16.028Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.1",
-    "fileId": 10418741,
+    "version": "v3.2.2",
+    "fileId": 10419568,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.1/Savaru-IV-v3.2.1.zip",
-      "sha1": "d74becd7436dfbc3d4c88bd25db165d2593cf82c",
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.2/Savaru-IV-v3.2.2.zip",
+      "sha1": "aa35ec1121243e502dfdbd6f91a0ebacda60294a",
       "size": 16505123
     }
   },
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.2",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.2\n\n## Changed\n- **Storageology 1.2.0**: Pull button on the vault screen (click twice) moves items from containers within 16 blocks into the vault; F4 list can bind a chestless vault to the next chest you place; the vault grid has - / + buttons to change its rows.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.2\n\n## 調整\n- **儲存學 1.2.0**：儲物箱畫面新增「吸入」按鈕（按兩下），把周圍 16 格內容器的物品搬進儲物箱；F4 清單可把沒有箱子的儲物箱「綁定」到下一個放下的箱子；格子排數可用 - / + 調整。\n",
+        "zh-Hans": "# Savaru IV v3.2.2\n\n## 调整\n- **储存学 1.2.0**：储物箱画面新增「吸入」按钮（按两下），把周围 16 格内容器的物品搬进储物箱；F4 清单可把没有箱子的储物箱「绑定」到下一个放下的箱子；格子排数可用 - / + 调整。\n"
+      }
+    },
     {
       "title": "v3.2.1",
       "date": "2026-12-19",
@@ -4254,11 +4263,11 @@
       ]
     },
     {
-      "path": "mods/savaru-storageology-1.1.2.jar",
-      "sha1": "67c9ddf00ec1cfe7ae54a7a9fe4a812585504297",
-      "size": 90405,
+      "path": "mods/savaru-storageology-1.2.0.jar",
+      "sha1": "79bc9c296c5e1089522fe0512b3822970f176dc3",
+      "size": 96417,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10379/307/savaru-storageology-1.1.2.jar"
+        "https://mediafilez.forgecdn.net/files/10419/563/savaru-storageology-1.2.0.jar"
       ]
     }
   ]
