@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-18T06:58:03.910Z",
+  "generated": "2026-12-18T07:33:22.107Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.26",
-    "fileId": 10403762,
+    "version": "v3.1.27",
+    "fileId": 10404099,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.26/Savaru-IV-v3.1.26.zip",
-      "sha1": "9271729e7d6cdef15e4a54c516d8c7496cf29b9e",
-      "size": 16505123
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.27/Savaru-IV-v3.1.27.zip",
+      "sha1": "f727211898eb6836ea8cfc807345ec909eb76716",
+      "size": 16505124
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.27",
+      "date": "2026-12-18",
+      "markdown": "# Savaru IV v3.1.27\n\n## Added\n- **Dungeonology 1.13.6**: operator command `/dg holywar reset` resets today's Holy War limit.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.27\n\n## 新增\n- **地城學 1.13.6**：管理員指令 `/dg holywar reset`，可重置今日的聖戰次數，讓伺服器再開一場。\n",
+        "zh-Hans": "# Savaru IV v3.1.27\n\n## 新增\n- **地城学 1.13.6**：管理员指令 `/dg holywar reset`，可重置今日的圣战次数，让服务器再开一场。\n"
+      }
+    },
     {
       "title": "v3.1.26",
       "date": "2026-12-18",
@@ -4167,11 +4176,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.5.jar",
-      "sha1": "ee6be2a63bb7e37824a78515c6e8cdb4f947b86f",
-      "size": 571357,
+      "path": "mods/savaru-dungeonology-1.13.6.jar",
+      "sha1": "e7d27e551881ea23f603885c3c66165a2586a4ba",
+      "size": 571856,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10403/760/savaru-dungeonology-1.13.5.jar"
+        "https://mediafilez.forgecdn.net/files/10404/98/savaru-dungeonology-1.13.6.jar"
       ]
     },
     {
