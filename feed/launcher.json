@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-18T19:59:16.028Z",
+  "generated": "2026-12-18T20:38:28.135Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.2",
-    "fileId": 10419568,
+    "version": "v3.2.3",
+    "fileId": 10420772,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.2/Savaru-IV-v3.2.2.zip",
-      "sha1": "aa35ec1121243e502dfdbd6f91a0ebacda60294a",
-      "size": 16505123
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.3/Savaru-IV-v3.2.3.zip",
+      "sha1": "4557d7462142b2de3a3139a966becca78e0ad3b1",
+      "size": 16505125
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.3",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.3\n\n## Fixed\n- **Dungeonology 1.13.12**: Holy War boss health is capped at 16M (its huge health swallowed small hits such as arrows); the boss is pulled back to the middle when it walks off the platform or falls into the void; ops can end a Holy War with /dg holywar end.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.3\n\n## 修正\n- **地城學 1.13.12**：聖戰之王血量上限改為 1600 萬（原本血量過高，弓箭等小傷害會被吃掉）；王走出平台或掉進虛空會被拉回中心；管理員可用 /dg holywar end 結束聖戰。\n",
+        "zh-Hans": "# Savaru IV v3.2.3\n\n## 修正\n- **地城学 1.13.12**：圣战之王血量上限改为 1600 万（原本血量过高，弓箭等小伤害会被吃掉）；王走出平台或掉进虚空会被拉回中心；管理员可用 /dg holywar end 结束圣战。\n"
+      }
+    },
     {
       "title": "v3.2.2",
       "date": "2026-12-19",
@@ -4239,11 +4248,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.11.jar",
-      "sha1": "bf33df66e018099add6007e36628f00bf852da4d",
-      "size": 572849,
+      "path": "mods/savaru-dungeonology-1.13.12.jar",
+      "sha1": "74ca5d783eae43df20fba4c5019462c33121e3f7",
+      "size": 573603,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10418/40/savaru-dungeonology-1.13.11.jar"
+        "https://mediafilez.forgecdn.net/files/10420/767/savaru-dungeonology-1.13.12.jar"
       ]
     },
     {
