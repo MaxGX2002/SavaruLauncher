@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-18T08:13:18.905Z",
+  "generated": "2026-12-18T13:22:34.921Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.29",
-    "fileId": 10404559,
+    "version": "v3.1.30",
+    "fileId": 10409579,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.29/Savaru-IV-v3.1.29.zip",
-      "sha1": "51fb620cee1802af77d368e8073cb1e103145b03",
-      "size": 16505124
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.30/Savaru-IV-v3.1.30.zip",
+      "sha1": "38e07507aa6cd4ace1c7afeda6a11efcebf755a5",
+      "size": 16505123
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.30",
+      "date": "2026-12-18",
+      "markdown": "# Savaru IV v3.1.30\n\n## Fixed\n- **Dungeonology 1.13.9**: the Holy War damage limit (-99.5%) now also applies to true damage and effects that lower health directly; instant-kill effects no longer kill the Holy War boss.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.30\n\n## 修正\n- **地城學 1.13.9**：聖戰限傷（-99.5%）現在也套用在真實傷害與直接扣血的效果上，聖戰之王不會再被幾秒秒殺；即死效果對聖戰之王無效。\n",
+        "zh-Hans": "# Savaru IV v3.1.30\n\n## 修正\n- **地城学 1.13.9**：圣战限伤（-99.5%）现在也套用在真实伤害与直接扣血的效果上，圣战之王不会再被几秒秒杀；即死效果对圣战之王无效。\n"
+      }
+    },
     {
       "title": "v3.1.29",
       "date": "2026-12-18",
@@ -4194,11 +4203,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.8.jar",
-      "sha1": "0b622f2f76eed7e7bc7b400da36e3012c26b5636",
-      "size": 572157,
+      "path": "mods/savaru-dungeonology-1.13.9.jar",
+      "sha1": "35484758197bad1942fe6650d15b498349b1b98f",
+      "size": 572485,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10404/558/savaru-dungeonology-1.13.8.jar"
+        "https://mediafilez.forgecdn.net/files/10409/566/savaru-dungeonology-1.13.9.jar"
       ]
     },
     {
