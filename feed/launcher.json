@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "generated": "2026-12-18T07:33:22.107Z",
+  "generated": "2026-12-18T07:56:02.217Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.27",
-    "fileId": 10404099,
+    "version": "v3.1.28",
+    "fileId": 10404307,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.27/Savaru-IV-v3.1.27.zip",
-      "sha1": "f727211898eb6836ea8cfc807345ec909eb76716",
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.28/Savaru-IV-v3.1.28.zip",
+      "sha1": "f3647a5f4d0ce6cef26e0d847d0e7842619c0cea",
       "size": 16505124
     }
   },
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.28",
+      "date": "2026-12-18",
+      "markdown": "# Savaru IV v3.1.28\n\n## Fixed\n- **Dungeonology 1.13.7**: the server no longer crashes when Holy War draws a boss without an attack attribute (for example the Wither).\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.28\n\n## 修正\n- **地城學 1.13.7**：修正聖戰抽到沒有攻擊力屬性的 BOSS（例如凋零怪）時讓伺服器當機的問題。\n",
+        "zh-Hans": "# Savaru IV v3.1.28\n\n## 修正\n- **地城学 1.13.7**：修正圣战抽到没有攻击力属性的 BOSS（例如凋零怪）时让服务器当机的问题。\n"
+      }
+    },
     {
       "title": "v3.1.27",
       "date": "2026-12-18",
@@ -4176,11 +4185,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.6.jar",
-      "sha1": "e7d27e551881ea23f603885c3c66165a2586a4ba",
-      "size": 571856,
+      "path": "mods/savaru-dungeonology-1.13.7.jar",
+      "sha1": "d823be08c5a6a277ffe8b24d96d33bf5c5b5b5aa",
+      "size": 571946,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10404/98/savaru-dungeonology-1.13.6.jar"
+        "https://mediafilez.forgecdn.net/files/10404/305/savaru-dungeonology-1.13.7.jar"
       ]
     },
     {
