@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-18T20:52:29.564Z",
+  "generated": "2026-12-18T21:27:51.637Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.4",
-    "fileId": 10421011,
+    "version": "v3.2.5",
+    "fileId": 10422238,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.4/Savaru-IV-v3.2.4.zip",
-      "sha1": "f77266ce326b7c005d95d2c8be0fa08a0a14fbe4",
-      "size": 16505122
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.5/Savaru-IV-v3.2.5.zip",
+      "sha1": "aef9872a526d52621eb3eb30b532edc2ee64252d",
+      "size": 16505125
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.5",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.5\n\n## Changed\n- **Affixology 3.16.3**: Sky Sword leap shockwave is 50% armor + 5% max HP; Mana Blade 120%, Mana Burst 75%, Spell Damage 80% (swords already owned update too). Gems scaled down so their Corrupted maximum is: Hex Radiance base damage 1 / CS crit damage 2%; Welt Wrath weak-point damage 10% / spell crit 35% / weak-point hit 2%; Bol Crystal weak-point hit 1.5% / CS crit chance 3% / affix effect 5%; Azka Remnant attack damage 5%.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.5\n\n## 調整\n- **詞綴學 3.16.3**：羅亞歐金斯的天空劍：起跳震波改為 50% 護甲值 + 5% 最大生命（不再 ×2）；法力之刃 120%、法力爆發 75%、法術傷害追加 80%（已持有的天空劍也會同步）。\n- 寶石以最高品質（腐化）為上限等比下修：海克光輝 基礎傷害 1／CS 爆擊傷害 2%；韋爾特之怒 弱點傷害 10%／法術爆擊 35%／弱點命中率 2%；波爾結晶 弱點命中率 1.5%／CS 爆擊率 3%／詞綴效果 5%；阿茲卡遺骸 攻擊傷害 5%。\n",
+        "zh-Hans": "# Savaru IV v3.2.5\n\n## 调整\n- **词缀学 3.16.3**：罗亚欧金斯的天空剑：起跳震波改为 50% 护甲值 + 5% 最大生命（不再 ×2）；法力之刃 120%、法力爆发 75%、法术伤害追加 80%（已持有的天空剑也会同步）。\n- 宝石以最高品质（腐化）为上限等比下修：海克光辉 基础伤害 1／CS 爆击伤害 2%；韦尔特之怒 弱点伤害 10%／法术爆击 35%／弱点命中率 2%；波尔结晶 弱点命中率 1.5%／CS 爆击率 3%／词缀效果 5%；阿兹卡遗骸 攻击伤害 5%。\n"
+      }
+    },
     {
       "title": "v3.2.4",
       "date": "2026-12-19",
@@ -4233,11 +4242,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.2.jar",
-      "sha1": "48d999fd02a9e0d9cf96f9fe52496bedd5a3beab",
-      "size": 1652835,
+      "path": "mods/savaru-affixes-3.16.3.jar",
+      "sha1": "a9170738372c77a5ad71eab392cd54978c411026",
+      "size": 1653122,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10421/7/savaru-affixes-3.16.2.jar"
+        "https://mediafilez.forgecdn.net/files/10422/234/savaru-affixes-3.16.3.jar"
       ]
     },
     {
