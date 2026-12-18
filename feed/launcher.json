@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-17T18:03:41.350Z",
+  "generated": "2026-12-18T06:58:03.910Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.25",
-    "fileId": 10388323,
+    "version": "v3.1.26",
+    "fileId": 10403762,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.25/Savaru-IV-v3.1.25.zip",
-      "sha1": "d036066f39ca77d90f6dea36a7a5a6dadfddacf2",
-      "size": 16505124
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.26/Savaru-IV-v3.1.26.zip",
+      "sha1": "9271729e7d6cdef15e4a54c516d8c7496cf29b9e",
+      "size": 16505123
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.1.26",
+      "date": "2026-12-18",
+      "markdown": "# Savaru IV v3.1.26\n\n## Changed\n- **Dungeonology 1.13.5**: the Holy War boss is much stronger: health x35670 (was x300), attack x215 (was x30), armor = its own armor + 76560.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.1.26\n\n## 調整\n- **地城學 1.13.5**：聖戰之王大幅加強——生命改為世界王的 35670 倍（原 300 倍）、攻擊 215 倍（原 30 倍）、護甲為原有護甲再加 76560。\n",
+        "zh-Hans": "# Savaru IV v3.1.26\n\n## 调整\n- **地城学 1.13.5**：圣战之王大幅加强——生命改为世界王的 35670 倍（原 300 倍）、攻击 215 倍（原 30 倍）、护甲为原有护甲再加 76560。\n"
+      }
+    },
     {
       "title": "v3.1.25",
       "date": "2026-12-18",
@@ -4158,11 +4167,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.4.jar",
-      "sha1": "ac337005debca87af3837df59f6eace4633fb0cf",
-      "size": 571190,
+      "path": "mods/savaru-dungeonology-1.13.5.jar",
+      "sha1": "ee6be2a63bb7e37824a78515c6e8cdb4f947b86f",
+      "size": 571357,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10388/320/savaru-dungeonology-1.13.4.jar"
+        "https://mediafilez.forgecdn.net/files/10403/760/savaru-dungeonology-1.13.5.jar"
       ]
     },
     {
