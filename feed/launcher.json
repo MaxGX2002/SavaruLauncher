@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-18T15:11:12.170Z",
+  "generated": "2026-12-18T18:40:03.049Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.1.31",
-    "fileId": 10413188,
+    "version": "v3.2",
+    "fileId": 10418043,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.1.31/Savaru-IV-v3.1.31.zip",
-      "sha1": "065cd61b053b04e1e1ce3d4d63df6d1ae63ef368",
-      "size": 16505124
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2/Savaru-IV-v3.2.zip",
+      "sha1": "6e21e486465252ca62a16333546bf609ca5dab85",
+      "size": 16505120
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2: affix rebalance\n\nExisting items are rescaled automatically when read; nothing is deleted.\n\n## Affixology 3.16.0\n- Much lower ranges for weak point chance/damage, vulnerability chance/damage, current/max health damage, resistance penetration, execute, multistrike and the armor crit/berserker/warrior/ranged affixes; accessory affixes shared with armor are half the armor range.\n- Damage Bonus and Devour removed. Mana Burst deals 20% of max Mana and spends none.\n- Wing awakening: weapons/armour x1.5 (was x3), accessories x2 (was x5); Strange quality x2 (was x5). Ripple Strike, First Strike, Power, Demon Blessing and Magic Ring retuned.\n- Inscriptions have no effect on the world boss or the Holy War boss; Bafengshen, Black Flash, Charge, Chibaku Tensei, Sunmoon Corridor and Wanci retuned.\n- Fixes: space slash no longer re-hits its target, health-% damage capped at 10x attack, the Target Dummy survives true/execute damage.\n\n## Dungeonology 1.13.11\n- The Holy War boss takes full damage again but loses at most 2% of its max health per second.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2：詞綴平衡大更新\n\n舊裝備不會被清掉，數值會在讀取時自動按新範圍等比例調整。\n\n## 詞綴學 3.16.0\n\n### 詞綴數值\n- 弱點命中率 20~30% → 5~10%\n- 弱點傷害 80~150% → 5~25%\n- 易傷機率 5~20% → 5~10%\n- 易傷傷害 45~500% → 5~35%\n- 當前生命值傷害 1~10% → 0.1~2%\n- 最大生命值傷害 1% → 0.1~0.5%\n- 抗性穿透（%）10~30% → 1~5%\n- 斬殺（%）5~8% → 2~4%；斬殺（數值）→ 5~20\n- 多重打擊機率 5~20% → 1~5%；多重打擊傷害 25~75 → 5~50\n- 惡魔低語 → 造成當前生命值 2~5% 傷害\n- 爆裂 5 → 10 點\n- 法力爆發 → 造成最大魔力 20% 的魔法傷害，不消耗魔力\n- 護甲：狂徒（弱點傷害）5~15%、戰士 5~10%、爆擊傷害 2~10%、爆擊率（固定）5~10、爆擊率（%）2~5%、遠程傷害 2~5%\n- 飾品上與護甲同名的詞綴，範圍改為護甲的一半\n- 移除「傷害加成」與「吸食」\n\n### 添翼與奇異\n- 武器、護甲添翼：全詞綴 ×3 → ×1.5\n- 飾品添翼：最高詞綴 ×5 → ×2\n- 奇異品質加成 ×5 → ×2\n- 波紋打擊：1.2 倍起跳，最高 50 倍\n- 先發制人：最大生命 10% 真實傷害，後續傷害 ×3（弓弩 ×2）\n- 次方：改為該裝備攻擊力的 10% 倍率\n- 魔神祝福：生命 10% 以下才發動\n- 魔戒：所有面板 +20%，蹲下回復 2% 已損失生命\n\n### 銘刻\n- 銘刻對世界王與聖戰之王無效\n- 八風神：5 倍該裝備攻擊力\n- 黑閃：0.01%\n- 充能：常駐 75%，每 2 秒 +75%，最高 2000%（修正追加傷害變成真實傷害的問題）\n- 地爆天星：250＋目標已損失生命 10% 真實傷害\n- 日月迴廊：追加 30%\n- 萬磁：每秒 2×（目標已損失生命 5%），爆炸 10×（目標已損失生命 2.5%）真實傷害\n\n### 修正\n- 空間斬擊不再重複打主目標\n- 生命值百分比傷害單下最多為自身攻擊力 10 倍\n- 訓練假人不會再被打不見，傷害統計正常\n\n## 地城學 1.13.11\n- 聖戰之王改回承受完整傷害，但每秒最多扣最大生命 2%\n",
+        "zh-Hans": "# Savaru IV v3.2：词缀平衡大更新\n\n旧装备不会被清掉，数值会在读取时自动按新范围等比例调整。\n\n## 词缀学 3.16.0\n\n### 词缀数值\n- 弱点命中率 20~30% → 5~10%\n- 弱点伤害 80~150% → 5~25%\n- 易伤机率 5~20% → 5~10%\n- 易伤伤害 45~500% → 5~35%\n- 当前生命值伤害 1~10% → 0.1~2%\n- 最大生命值伤害 1% → 0.1~0.5%\n- 抗性穿透（%）10~30% → 1~5%\n- 斩杀（%）5~8% → 2~4%；斩杀（数值）→ 5~20\n- 多重打击机率 5~20% → 1~5%；多重打击伤害 25~75 → 5~50\n- 恶魔低语 → 造成当前生命值 2~5% 伤害\n- 爆裂 5 → 10 点\n- 法力爆发 → 造成最大魔力 20% 的魔法伤害，不消耗魔力\n- 护甲：狂徒（弱点伤害）5~15%、战士 5~10%、爆击伤害 2~10%、爆击率（固定）5~10、爆击率（%）2~5%、远程伤害 2~5%\n- 饰品上与护甲同名的词缀，范围改为护甲的一半\n- 移除「伤害加成」与「吸食」\n\n### 添翼与奇异\n- 武器、护甲添翼：全词缀 ×3 → ×1.5\n- 饰品添翼：最高词缀 ×5 → ×2\n- 奇异品质加成 ×5 → ×2\n- 波纹打击：1.2 倍起跳，最高 50 倍\n- 先发制人：最大生命 10% 真实伤害，后续伤害 ×3（弓弩 ×2）\n- 次方：改为该装备攻击力的 10% 倍率\n- 魔神祝福：生命 10% 以下才发动\n- 魔戒：所有面板 +20%，蹲下回复 2% 已损失生命\n\n### 铭刻\n- 铭刻对世界王与圣战之王无效\n- 八风神：5 倍该装备攻击力\n- 黑闪：0.01%\n- 充能：常驻 75%，每 2 秒 +75%，最高 2000%（修正追加伤害变成真实伤害的问题）\n- 地爆天星：250＋目标已损失生命 10% 真实伤害\n- 日月回廊：追加 30%\n- 万磁：每秒 2×（目标已损失生命 5%），爆炸 10×（目标已损失生命 2.5%）真实伤害\n\n### 修正\n- 空间斩击不再重复打主目标\n- 生命值百分比伤害单下最多为自身攻击力 10 倍\n- 训练假人不会再被打不见，伤害统计正常\n\n## 地城学 1.13.11\n- 圣战之王改回承受完整伤害，但每秒最多扣最大生命 2%\n"
+      }
+    },
     {
       "title": "v3.1.31",
       "date": "2026-12-18",
@@ -4188,11 +4197,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.15.7.jar",
-      "sha1": "db82340369cb9726b5375daf2ff401e25efacec8",
-      "size": 1649054,
+      "path": "mods/savaru-affixes-3.16.0.jar",
+      "sha1": "aa2e5f79b562527f944650dba3965c849b75929b",
+      "size": 1652819,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10354/713/savaru-affixes-3.15.7.jar"
+        "https://mediafilez.forgecdn.net/files/10418/38/savaru-affixes-3.16.0.jar"
       ]
     },
     {
@@ -4212,11 +4221,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.10.jar",
-      "sha1": "9381ecddd05234dc8b57794095ea2f16b924de59",
-      "size": 572830,
+      "path": "mods/savaru-dungeonology-1.13.11.jar",
+      "sha1": "bf33df66e018099add6007e36628f00bf852da4d",
+      "size": 572849,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10413/184/savaru-dungeonology-1.13.10.jar"
+        "https://mediafilez.forgecdn.net/files/10418/40/savaru-dungeonology-1.13.11.jar"
       ]
     },
     {
