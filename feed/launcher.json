@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T14:03:34.526Z",
+  "generated": "2026-12-19T16:16:12.460Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.3.2",
-    "fileId": 10437177,
+    "version": "v3.3.3",
+    "fileId": 10444371,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.2/Savaru-IV-v3.3.2.zip",
-      "sha1": "7ab8d9e7dc8e6faab1162f200d01bf0e5ad32e8c",
-      "size": 16505055
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.3/Savaru-IV-v3.3.3.zip",
+      "sha1": "7ab0143f02a872bc216465b5a5785be973039355",
+      "size": 16505054
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.3.3",
+      "date": "2026-12-20",
+      "markdown": "# Savaru IV v3.3.3 (hotfix)\n\n## Fixed\n- **Affixology 3.16.17**: when the same affix is both on an item and in its transferred affixes, it now counts once, using the higher value. Before, the tooltip only used the item's own copy (e.g. Warrior 8.33% instead of 22.5%) while some effects added both.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.3 熱修版（v3.3.3）\n\n## 修正\n- **詞綴學 3.16.17**：同一個詞綴同時出現在裝備本身和轉移詞綴時，現在只算一次，取數值較高的那個。之前面板只看裝備本身那個（例如戰士顯示 8.33%，轉移的 22.5% 沒被採用），部分效果卻又把兩個加在一起。\n",
+        "zh-Hans": "# Savaru IV v3.3 热修版（v3.3.3）\n\n## 修正\n- **词缀学 3.16.17**：同一个词缀同时出现在装备本身和转移词缀时，现在只算一次，取数值较高的那个。之前面板只看装备本身那个（例如战士显示 8.33%，转移的 22.5% 没被采用），部分效果却又把两个加在一起。\n"
+      }
+    },
     {
       "title": "v3.3.2",
       "date": "2026-12-19",
@@ -4386,11 +4395,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.16.jar",
-      "sha1": "e8c4eb0079c0adaa707b92a153c76981da9dcb1b",
-      "size": 1657885,
+      "path": "mods/savaru-affixes-3.16.17.jar",
+      "sha1": "9fcfb6366755490f8bc348b502dab89587e984cc",
+      "size": 1658027,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10437/160/savaru-affixes-3.16.16.jar"
+        "https://mediafilez.forgecdn.net/files/10444/363/savaru-affixes-3.16.17.jar"
       ]
     },
     {
