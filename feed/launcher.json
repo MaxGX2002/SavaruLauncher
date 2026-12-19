@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T11:36:04.834Z",
+  "generated": "2026-12-19T12:06:32.220Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.14",
-    "fileId": 10434676,
+    "version": "v3.2.15",
+    "fileId": 10435189,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.14/Savaru-IV-v3.2.14.zip",
-      "sha1": "bf2b06ed0c00f4a7b69ba028309f91abdf13b70c",
-      "size": 16505118
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.15/Savaru-IV-v3.2.15.zip",
+      "sha1": "54362c3a98298011de03e1d4f8d04837e6743f36",
+      "size": 16505119
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.15",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.15\n\n## Fixed\n- **Affixology 3.16.12**: unique weapons no longer lose their enhancement level and transferred affixes; enhancement boosts now apply to their fixed affixes.\n\n## Changed\n- **Affixology 3.16.12**: White Dragon Bone Claw Scythe: attack 95 (the +50 damage affix moved into the weapon), bleed 80%, vulnerability damage 3450%, armour pen 10 + 100%, resistance pen 10 + 100%, weak point chance 100%, weak point damage 1240%, Greedlife replaces Devour, Senling Poison replaces Wither. Its area damage over time is now target max HP 1% + your max HP 2% per second.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.15\n\n## 修正\n- **詞綴學 3.16.12**：獨一無二武器的強化等級與轉移詞綴不會再消失；強化的詞綴加成也會作用在固定詞綴上。\n\n## 調整\n- **詞綴學 3.16.12**：白龍骨爪鐮刀：攻擊 95（原本的傷害加成 +50 改進武器本身）、流血機率 80%、易傷傷害 3450%、護甲穿透 10＋100%、抗性穿透 10＋100%、弱點命中率 100%、弱點傷害 1240%；吸食改為貪生、凋零目標改為千靈毒。被動範圍持續傷害改為每秒「目標最大生命 1%＋自身最大生命 2%」。\n",
+        "zh-Hans": "# Savaru IV v3.2.15\n\n## 修正\n- **词缀学 3.16.12**：独一无二武器的强化等级与转移词缀不会再消失；强化的词缀加成也会作用在固定词缀上。\n\n## 调整\n- **词缀学 3.16.12**：白龙骨爪镰刀：攻击 95（原本的伤害加成 +50 改进武器本身）、流血机率 80%、易伤伤害 3450%、护甲穿透 10＋100%、抗性穿透 10＋100%、弱点命中率 100%、弱点伤害 1240%；吸食改为贪生、凋零目标改为千灵毒。被动范围持续伤害改为每秒「目标最大生命 1%＋自身最大生命 2%」。\n"
+      }
+    },
     {
       "title": "v3.2.14",
       "date": "2026-12-19",
@@ -4323,11 +4332,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.9.jar",
-      "sha1": "c02d392f636b8a59a75055d6ff6c5e48e0808376",
-      "size": 1655314,
+      "path": "mods/savaru-affixes-3.16.12.jar",
+      "sha1": "c2bcd2e05975ed757e854fe67c9f5d26a9387300",
+      "size": 1656327,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10434/673/savaru-affixes-3.16.9.jar"
+        "https://mediafilez.forgecdn.net/files/10435/185/savaru-affixes-3.16.12.jar"
       ]
     },
     {
