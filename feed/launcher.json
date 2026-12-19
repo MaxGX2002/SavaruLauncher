@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T13:06:05.822Z",
+  "generated": "2026-12-19T13:22:51.873Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.17",
-    "fileId": 10436021,
+    "version": "v3.2.18",
+    "fileId": 10436292,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.17/Savaru-IV-v3.2.17.zip",
-      "sha1": "093cba5cbfbd5e0e3a91e0d9edffe79c45077ad6",
-      "size": 16505037
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.18/Savaru-IV-v3.2.18.zip",
+      "sha1": "c88c6bab76c1a63887388f3a0a14e2d5befee615",
+      "size": 16505038
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.18",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.18\n\n## Fixed\n- **Affixology 3.16.14**: mobs killed by the Flame Steel aura now count as your kill (XP, drops and damage source).\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.18\n\n## 修正\n- **詞綴學 3.16.14**：被火炎鋼光環燒死的怪物會算成你擊殺的（有經驗、掉落與傷害來源）。\n",
+        "zh-Hans": "# Savaru IV v3.2.18\n\n## 修正\n- **词缀学 3.16.14**：被火炎钢光环烧死的怪物会算成你击杀的（有经验、掉落与伤害来源）。\n"
+      }
+    },
     {
       "title": "v3.2.17",
       "date": "2026-12-19",
@@ -4350,11 +4359,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.13.jar",
-      "sha1": "9a67944aaad53814a2a13ce434c8dba14cb2647c",
-      "size": 1656358,
+      "path": "mods/savaru-affixes-3.16.14.jar",
+      "sha1": "2a35199a72a19cc74bb15ddb36bbf56abdcf1c9a",
+      "size": 1656398,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10435/651/savaru-affixes-3.16.13.jar"
+        "https://mediafilez.forgecdn.net/files/10436/290/savaru-affixes-3.16.14.jar"
       ]
     },
     {
