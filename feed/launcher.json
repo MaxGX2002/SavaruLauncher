@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T11:22:37.399Z",
+  "generated": "2026-12-19T11:27:15.673Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.12",
-    "fileId": 10434537,
+    "version": "v3.2.13",
+    "fileId": 10434579,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.12/Savaru-IV-v3.2.12.zip",
-      "sha1": "78441915989af780df966796155d4d04a28a77a8",
-      "size": 16505119
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.13/Savaru-IV-v3.2.13.zip",
+      "sha1": "f91938b4b8aae75f761a259cd6fef16d46a3c101",
+      "size": 16505117
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.13",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.13\n\n## Changed\n- **Affixology 3.16.8**: crit / spell crit **overflow** affixes: only one takes effect (the first found on your accessories, in slot order), and every conversion rate is 0.1x of before.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.13\n\n## 調整\n- **詞綴學 3.16.8**：爆擊／法爆**溢流**詞綴只會有一條生效（飾品欄順序中第一件飾品上的那條），其餘不生效；所有轉換數值改為原本的 0.1 倍。\n",
+        "zh-Hans": "# Savaru IV v3.2.13\n\n## 调整\n- **词缀学 3.16.8**：爆击／法爆**溢流**词缀只会有一条生效（饰品栏顺序中第一件饰品上的那条），其余不生效；所有转换数值改为原本的 0.1 倍。\n"
+      }
+    },
     {
       "title": "v3.2.12",
       "date": "2026-12-19",
@@ -4305,11 +4314,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.7.jar",
-      "sha1": "59675f35a30c9de512cffd36604c419b07c48911",
-      "size": 1655078,
+      "path": "mods/savaru-affixes-3.16.8.jar",
+      "sha1": "0c2281918fbc5ccdcbbf9694fee60c3ef20f0944",
+      "size": 1655282,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10434/534/savaru-affixes-3.16.7.jar"
+        "https://mediafilez.forgecdn.net/files/10434/576/savaru-affixes-3.16.8.jar"
       ]
     },
     {
