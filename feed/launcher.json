@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "generated": "2026-12-18T21:27:51.637Z",
+  "generated": "2026-12-19T03:41:57.522Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.5",
-    "fileId": 10422238,
+    "version": "v3.2.6",
+    "fileId": 10428451,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.5/Savaru-IV-v3.2.5.zip",
-      "sha1": "aef9872a526d52621eb3eb30b532edc2ee64252d",
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.6/Savaru-IV-v3.2.6.zip",
+      "sha1": "0d7ff807aaba53675c583a723ae1a4cfc3b5e566",
       "size": 16505125
     }
   },
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.6",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.6\n\n## Fixed\n- **Affixology 3.16.4**: winged replicas lost value on affixes rescaled in v3.2 (5% ranged damage became 3.5% instead of 6.25%). Fixed, and gear already winged is repaired automatically.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.6\n\n## 修正\n- **詞綴學 3.16.4**：修正 v3.2 調整過的詞綴在複製品添翼後數值反而變低的問題（例：遠程傷害 5% 添翼後只剩 3.5%，正確應為 6.25%）。已經添翼的裝備會自動補回。\n",
+        "zh-Hans": "# Savaru IV v3.2.6\n\n## 修正\n- **词缀学 3.16.4**：修正 v3.2 调整过的词缀在复制品添翼后数值反而变低的问题（例：远程伤害 5% 添翼后只剩 3.5%，正确应为 6.25%）。已经添翼的装备会自动补回。\n"
+      }
+    },
     {
       "title": "v3.2.5",
       "date": "2026-12-19",
@@ -4242,11 +4251,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.3.jar",
-      "sha1": "a9170738372c77a5ad71eab392cd54978c411026",
-      "size": 1653122,
+      "path": "mods/savaru-affixes-3.16.4.jar",
+      "sha1": "3ebab272d35b59acc8ea7ea45360c23b48139cdf",
+      "size": 1653410,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10422/234/savaru-affixes-3.16.3.jar"
+        "https://mediafilez.forgecdn.net/files/10428/442/savaru-affixes-3.16.4.jar"
       ]
     },
     {
