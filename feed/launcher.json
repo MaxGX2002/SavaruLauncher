@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T05:55:00.342Z",
+  "generated": "2026-12-19T08:52:17.968Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.9",
-    "fileId": 10430752,
+    "version": "v3.2.10",
+    "fileId": 10432593,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.9/Savaru-IV-v3.2.9.zip",
-      "sha1": "66cd6abef8e63a7dfe759039eb340da8f3a4143a",
-      "size": 16505122
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.10/Savaru-IV-v3.2.10.zip",
+      "sha1": "398b3aa5971c07d5094ef796977844f53f375c12",
+      "size": 16505118
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.10",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.10\n\n## Added\n- **Storageology 1.4.0**: chests and barrels get two buttons on their left: **Pick up** (as if picked up from the ground, so coins and quick salvage apply) and **Move** (straight into your backpack and pouch). Vault terminals get **routing**: by item or category, items stored into one vault go to another vault; \"Apply now\" re-sorts what is already stored.\n\n## Changed\n- **Worldology 1.3.12**: normal mobs start at 40% health at level 1 (a 20 HP mob now has 8). Up to level 50 their multipliers grow smoothly to at most x17.25 health, x7.5 attack and x3.4 armour; after 50 the usual per-level growth continues. World bosses and boss-class mobs are unchanged. Players at level 50 or below get double kill EXP 50% of the time.\n- **Growthology 0.5.17**: the Class Reset Ticket refunds every talent and skill point and clears spell transformations. It no longer drops from the Ender Dragon.\n- **Dungeonology 1.13.15**: Crevice dungeon kills have a 0.05% chance to drop a Class Reset Ticket.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.10\n\n## 新增\n- **儲存學 1.4.0**：箱子、木桶左側多兩個按鈕：**拾取**（等同從地上撿起，錢幣與快速分解會生效）和**轉移**（直接放進背包與行囊）。儲存終端新增**分流**：依物品或分類設定規則，存進這個終端的東西會自動送到指定終端；「立即分流」可把已存放的東西重新整理。\n\n## 調整\n- **世界學 1.3.12**：一般怪物 1 等血量為原本的 40%（20 血的怪物變 8 血）；50 等前倍率平滑成長，最高血量 ×17.25、攻擊 ×7.5、護甲 ×3.4，51 等起照原本每級成長。世界王與 Boss 級怪物不變。50 等以下玩家擊殺怪物有 50% 機率獲得雙倍經驗。\n- **成長學 0.5.17**：職業重製券改為退回全部天賦點與技能點，並清除法術幻化；不再由終界龍掉落。\n- **地城學 1.13.15**：夾縫內擊殺怪物有 0.05% 機率掉落職業重製券。\n",
+        "zh-Hans": "# Savaru IV v3.2.10\n\n## 新增\n- **储存学 1.4.0**：箱子、木桶左侧多两个按钮：**拾取**（等同从地上捡起，钱币与快速分解会生效）和**转移**（直接放进背包与行囊）。储存终端新增**分流**：依物品或分类设定规则，存进这个终端的东西会自动送到指定终端；「立即分流」可把已存放的东西重新整理。\n\n## 调整\n- **世界学 1.3.12**：一般怪物 1 等血量为原本的 40%（20 血的怪物变 8 血）；50 等前倍率平滑成长，最高血量 ×17.25、攻击 ×7.5、护甲 ×3.4，51 等起照原本每级成长。世界王与 Boss 级怪物不变。50 等以下玩家击杀怪物有 50% 机率获得双倍经验。\n- **成长学 0.5.17**：职业重制券改为退回全部天赋点与技能点，并清除法术幻化；不再由终界龙掉落。\n- **地城学 1.13.15**：夹缝内击杀怪物有 0.05% 机率掉落职业重制券。\n"
+      }
+    },
     {
       "title": "v3.2.9",
       "date": "2026-12-19",
@@ -4286,27 +4295,27 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.16.jar",
-      "sha1": "32b3189ce9858ec94278a7a4b769e4b873e53524",
-      "size": 508582,
+      "path": "mods/savaru-growthology-0.5.17.jar",
+      "sha1": "cfd20bde42c76ebc25b05ef93a0d2ff8e7cc3417",
+      "size": 507145,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10350/172/savaru-growthology-0.5.16.jar"
+        "https://mediafilez.forgecdn.net/files/10432/584/savaru-growthology-0.5.17.jar"
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.11.jar",
-      "sha1": "5555893036f23b32c68a54fe143ef707503e884f",
-      "size": 382346,
+      "path": "mods/savaru-worldology-1.3.12.jar",
+      "sha1": "79427f2b7206ad476c44c32fb6ff6768bf3c726a",
+      "size": 382868,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10350/170/savaru-worldology-1.3.11.jar"
+        "https://mediafilez.forgecdn.net/files/10432/583/savaru-worldology-1.3.12.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.14.jar",
-      "sha1": "680d6b32053584e98183c1e6b62e841e14de1bb4",
-      "size": 575173,
+      "path": "mods/savaru-dungeonology-1.13.15.jar",
+      "sha1": "b2aff2528dcb98a2c899970ff7b9cf18f0766fae",
+      "size": 575363,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10429/283/savaru-dungeonology-1.13.14.jar"
+        "https://mediafilez.forgecdn.net/files/10432/585/savaru-dungeonology-1.13.15.jar"
       ]
     },
     {
@@ -4326,11 +4335,11 @@
       ]
     },
     {
-      "path": "mods/savaru-storageology-1.3.0.jar",
-      "sha1": "b9ac50b14ffc2b5f138f9fa814d0924d1a26b042",
-      "size": 104280,
+      "path": "mods/savaru-storageology-1.4.0.jar",
+      "sha1": "e57ba46796bf5d8ce5c1f4ce53bb246d437ddbad",
+      "size": 116231,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10430/313/savaru-storageology-1.3.0.jar"
+        "https://mediafilez.forgecdn.net/files/10432/582/savaru-storageology-1.4.0.jar"
       ]
     }
   ]
