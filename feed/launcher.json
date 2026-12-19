@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T12:06:32.220Z",
+  "generated": "2026-12-19T12:35:45.143Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.15",
-    "fileId": 10435189,
+    "version": "v3.2.16",
+    "fileId": 10435653,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.15/Savaru-IV-v3.2.15.zip",
-      "sha1": "54362c3a98298011de03e1d4f8d04837e6743f36",
-      "size": 16505119
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.16/Savaru-IV-v3.2.16.zip",
+      "sha1": "e308f06d54b848a71fa6ef408138dda7d1f59915",
+      "size": 16507452
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.16",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.16\n\n## Changed\n- **Affixology 3.16.13**: Flame Steel aura damage per second = (your max HP 20% x your armour 50%) + 2% of the target's current HP.\n- **Growthology config**: tank talents (Glancing Blow, Thornwall, Arcane Ward, Thorns, Siphoning Guard, Blood Pact) no longer lower attack damage.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.16\n\n## 調整\n- **詞綴學 3.16.13**：火炎鋼光環每秒傷害改為「（自身最大生命 20% × 自身護甲值 50%）＋ 目標當前生命 2%」。\n- **成長學設定**：坦克天賦（Glancing Blow、Thornwall、Arcane Ward、Thorns、Siphoning Guard、Blood Pact）不再降低攻擊傷害。\n",
+        "zh-Hans": "# Savaru IV v3.2.16\n\n## 调整\n- **词缀学 3.16.13**：火炎钢光环每秒伤害改为「（自身最大生命 20% × 自身护甲值 50%）＋ 目标当前生命 2%」。\n- **成长学设定**：坦克天赋（Glancing Blow、Thornwall、Arcane Ward、Thorns、Siphoning Guard、Blood Pact）不再降低攻击伤害。\n"
+      }
+    },
     {
       "title": "v3.2.15",
       "date": "2026-12-19",
@@ -4332,11 +4341,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.12.jar",
-      "sha1": "c2bcd2e05975ed757e854fe67c9f5d26a9387300",
-      "size": 1656327,
+      "path": "mods/savaru-affixes-3.16.13.jar",
+      "sha1": "9a67944aaad53814a2a13ce434c8dba14cb2647c",
+      "size": 1656358,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10435/185/savaru-affixes-3.16.12.jar"
+        "https://mediafilez.forgecdn.net/files/10435/651/savaru-affixes-3.16.13.jar"
       ]
     },
     {
