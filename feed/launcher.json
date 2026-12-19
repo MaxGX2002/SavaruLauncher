@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T13:47:34.304Z",
+  "generated": "2026-12-19T13:50:37.903Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.3",
-    "fileId": 10436887,
+    "version": "v3.3.1",
+    "fileId": 10436933,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3/Savaru-IV-v3.3.zip",
-      "sha1": "58d8100fb2703228b80654a137553d1b2ec9a17f",
-      "size": 16505052
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.1/Savaru-IV-v3.3.1.zip",
+      "sha1": "46caa8d181e751e02328e2fb7a40e672994484a4",
+      "size": 16505055
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.3.1",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.3.1 (hotfix)\n\n## Changed\n- **Affixology 3.16.15**: choose which accessory's overflow counts: hold the accessory, sneak and right-click it, then wear it. Without a pick, the first accessory in slot order counts.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.3 熱修版（v3.3.1）\n\n## 調整\n- **詞綴學 3.16.15**：可以指定哪一件飾品的溢流生效：把飾品拿在手上，蹲下按右鍵指定，再裝回飾品欄。沒有指定時取飾品欄第一個有溢流的飾品。\n",
+        "zh-Hans": "# Savaru IV v3.3 热修版（v3.3.1）\n\n## 调整\n- **词缀学 3.16.15**：可以指定哪一件饰品的溢流生效：把饰品拿在手上，蹲下按右键指定，再装回饰品栏。没有指定时取饰品栏第一个有溢流的饰品。\n"
+      }
+    },
     {
       "title": "v3.3",
       "date": "2026-12-19",
@@ -4368,11 +4377,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.14.jar",
-      "sha1": "2a35199a72a19cc74bb15ddb36bbf56abdcf1c9a",
-      "size": 1656398,
+      "path": "mods/savaru-affixes-3.16.15.jar",
+      "sha1": "43f730835a17640124531f2aa2b0cd56fc3211eb",
+      "size": 1657816,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10436/290/savaru-affixes-3.16.14.jar"
+        "https://mediafilez.forgecdn.net/files/10436/931/savaru-affixes-3.16.15.jar"
       ]
     },
     {
