@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "generated": "2026-12-19T05:35:34.176Z",
+  "generated": "2026-12-19T05:55:00.342Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.8",
-    "fileId": 10430317,
+    "version": "v3.2.9",
+    "fileId": 10430752,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.8/Savaru-IV-v3.2.8.zip",
-      "sha1": "404fc99021c02975ff88ac1442fa398b5545eeab",
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.9/Savaru-IV-v3.2.9.zip",
+      "sha1": "66cd6abef8e63a7dfe759039eb340da8f3a4143a",
       "size": 16505122
     }
   },
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.9",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.9\n\n## Changed\n- **Affixology 3.16.5**: the Eternity gem's -50% max health is applied last on every item and multiplies per gem (1 gem = 50%, 2 = 25%).\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.9\n\n## 調整\n- **詞綴學 3.16.5**：永恆寶石的「最大生命 -50%」改為最後結算，每顆疊乘（1 顆剩 50%、2 顆 25%、4 顆 6.25%）。之前鑲在武器、護甲、法杖上只扣基礎生命的一半。\n",
+        "zh-Hans": "# Savaru IV v3.2.9\n\n## 调整\n- **词缀学 3.16.5**：永恒宝石的「最大生命 -50%」改为最后结算，每颗叠乘（1 颗剩 50%、2 颗 25%、4 颗 6.25%）。之前镶在武器、护甲、法杖上只扣基础生命的一半。\n"
+      }
+    },
     {
       "title": "v3.2.8",
       "date": "2026-12-19",
@@ -4269,11 +4278,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.4.jar",
-      "sha1": "3ebab272d35b59acc8ea7ea45360c23b48139cdf",
-      "size": 1653410,
+      "path": "mods/savaru-affixes-3.16.5.jar",
+      "sha1": "fda693385dad9597d2d6763c51be3d49f63ad2d9",
+      "size": 1653493,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10428/442/savaru-affixes-3.16.4.jar"
+        "https://mediafilez.forgecdn.net/files/10430/749/savaru-affixes-3.16.5.jar"
       ]
     },
     {
