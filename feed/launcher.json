@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T12:35:45.143Z",
+  "generated": "2026-12-19T13:06:05.822Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.16",
-    "fileId": 10435653,
+    "version": "v3.2.17",
+    "fileId": 10436021,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.16/Savaru-IV-v3.2.16.zip",
-      "sha1": "e308f06d54b848a71fa6ef408138dda7d1f59915",
-      "size": 16507452
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.17/Savaru-IV-v3.2.17.zip",
+      "sha1": "093cba5cbfbd5e0e3a91e0d9edffe79c45077ad6",
+      "size": 16505037
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.17",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.17\n\n## Changed\n- **Growthology 0.5.18**: Paladins bounce 75% of every attack on them back at the attacker, even when the hit is blocked or does nothing.\n- **Growthology config**: Warrior and Paladin gain +400% damage reflect from their class bonus, so a tank's total reflect is above 400%.\n\n## Fixed\n- **Dungeonology 1.13.16 / Worldology 1.3.13**: battle standards (banners) are no longer picked as bosses (Holy War, dungeons, world bosses).\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.17\n\n## 調整\n- **成長學 0.5.18**：聖騎士受到任何攻擊（不論是否有效）時，反彈該次攻擊的 75% 給攻擊者。\n- **成長學設定**：戰士與聖騎士的職業加成多 400% 傷害反射，坦克反傷總值超過 400%。\n\n## 修正\n- **地城學 1.13.16／世界學 1.3.13**：旗幟（戰旗）不會再被當成 BOSS（聖戰、地城、世界王）。\n",
+        "zh-Hans": "# Savaru IV v3.2.17\n\n## 调整\n- **成长学 0.5.18**：圣骑士受到任何攻击（不论是否有效）时，反弹该次攻击的 75% 给攻击者。\n- **成长学设定**：战士与圣骑士的职业加成多 400% 伤害反射，坦克反伤总值超过 400%。\n\n## 修正\n- **地城学 1.13.16／世界学 1.3.13**：旗帜（战旗）不会再被当成 BOSS（圣战、地城、世界王）。\n"
+      }
+    },
     {
       "title": "v3.2.16",
       "date": "2026-12-19",
@@ -4349,27 +4358,27 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.17.jar",
-      "sha1": "cfd20bde42c76ebc25b05ef93a0d2ff8e7cc3417",
-      "size": 507145,
+      "path": "mods/savaru-growthology-0.5.18.jar",
+      "sha1": "fadf2404af5fba8c09ec88edf24b2ce070c68e07",
+      "size": 507491,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10432/584/savaru-growthology-0.5.17.jar"
+        "https://mediafilez.forgecdn.net/files/10436/15/savaru-growthology-0.5.18.jar"
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.12.jar",
-      "sha1": "79427f2b7206ad476c44c32fb6ff6768bf3c726a",
-      "size": 382868,
+      "path": "mods/savaru-worldology-1.3.13.jar",
+      "sha1": "b8e9ebdc865351359c38aa0be89bc5b2089ab0c4",
+      "size": 382914,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10432/583/savaru-worldology-1.3.12.jar"
+        "https://mediafilez.forgecdn.net/files/10436/18/savaru-worldology-1.3.13.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.15.jar",
-      "sha1": "b2aff2528dcb98a2c899970ff7b9cf18f0766fae",
-      "size": 575363,
+      "path": "mods/savaru-dungeonology-1.13.16.jar",
+      "sha1": "c6a6f1908272e098e08d7204dfe5a06129fd3786",
+      "size": 575420,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10432/585/savaru-dungeonology-1.13.15.jar"
+        "https://mediafilez.forgecdn.net/files/10436/17/savaru-dungeonology-1.13.16.jar"
       ]
     },
     {
