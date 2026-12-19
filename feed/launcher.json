@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T10:03:34.224Z",
+  "generated": "2026-12-19T11:22:37.399Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.11",
-    "fileId": 10433489,
+    "version": "v3.2.12",
+    "fileId": 10434537,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.11/Savaru-IV-v3.2.11.zip",
-      "sha1": "78b996a6652e73a223d923502e5554b42bb4af15",
-      "size": 16505118
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.12/Savaru-IV-v3.2.12.zip",
+      "sha1": "78441915989af780df966796155d4d04a28a77a8",
+      "size": 16505119
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.12",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.12\n\n## Changed\n- **Affixology 3.16.7**: unique weapons return to their values from before the v3.2 rebalance (Sky Sword: mana blade 250%, mana burst 125%, spell damage 800%, leap 120% armour + 10% max HP). Uniques can now be enhanced and take transferred affixes; an affix transferred onto a unique is worth x10.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.12\n\n## 調整\n- **詞綴學 3.16.7**：獨一無二武器的固定詞綴恢復為 v3.2 詞綴下修前的數值（天空劍：法力之刃 250%、法力爆發 125%、全法術加成 800%、跳躍衝擊 120% 護甲＋10% 最大生命）。獨一無二開放強化與轉移詞綴（已登記的解構石），轉移進來的詞綴數值 ×10。\n",
+        "zh-Hans": "# Savaru IV v3.2.12\n\n## 调整\n- **词缀学 3.16.7**：独一无二武器的固定词缀恢复为 v3.2 词缀下修前的数值（天空剑：法力之刃 250%、法力爆发 125%、全法术加成 800%、跳跃冲击 120% 护甲＋10% 最大生命）。独一无二开放强化与转移词缀（已登记的解构石），转移进来的词缀数值 ×10。\n"
+      }
+    },
     {
       "title": "v3.2.11",
       "date": "2026-12-19",
@@ -4296,11 +4305,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.6.jar",
-      "sha1": "17ab3fae40ec3ebadf98a8adcb682c9341432c1f",
-      "size": 1654595,
+      "path": "mods/savaru-affixes-3.16.7.jar",
+      "sha1": "59675f35a30c9de512cffd36604c419b07c48911",
+      "size": 1655078,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10433/486/savaru-affixes-3.16.6.jar"
+        "https://mediafilez.forgecdn.net/files/10434/534/savaru-affixes-3.16.7.jar"
       ]
     },
     {
