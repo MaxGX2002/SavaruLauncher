@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T04:26:22.419Z",
+  "generated": "2026-12-19T05:35:34.176Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.7",
-    "fileId": 10429285,
+    "version": "v3.2.8",
+    "fileId": 10430317,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.7/Savaru-IV-v3.2.7.zip",
-      "sha1": "04cb0989a7628ee598749fec97cf28bab595c3a2",
-      "size": 16505125
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.8/Savaru-IV-v3.2.8.zip",
+      "sha1": "404fc99021c02975ff88ac1442fa398b5545eeab",
+      "size": 16505122
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.8",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.8\n\n## Added\n- **Storageology 1.3.0**: sell from the terminal with G, durability bars, Pouch view (store pouch items in the terminal), Tab completion when adding players, back button to the F4 list, custom terminal order in F4.\n- **Savaru Trading 1.11.0**: item lock (default key: comma) so locked items are never sold; auto sell can also sell gear whose potential is not SSS.\n\n## Fixed\n- **Dungeonology 1.13.14** (from v3.2.7): Holy War Lord x10 size, no more server lag in the fight.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.8\n\n## 新增\n- **儲存學 1.3.0**：\n  - 終端物品滑鼠移上去按 G 直接賣出（一次一組）。\n  - 終端顯示耐久條。\n  - 物品欄可切換成「行囊」：點行囊物品存進終端，Shift+點同種全部存入；這時 Shift+點終端物品會放進行囊。\n  - 加入權限玩家時按 Tab 補全線上玩家名字。\n  - 終端左上角 ◀ 返回 F4 終端清單。\n  - F4 清單新增「排序：自訂」，用 ▲▼ 調整順序。\n- **交易 1.11.0**：\n  - 物品鎖定（預設逗號鍵 , ）：滑鼠移到物品上按一下鎖定，鎖住的物品不會被 G 快賣、自動販賣或一鍵賣出賣掉。\n  - 自動販賣新增「潛力非 SSS 也賣」：武器、盔甲、飾品只要潛力不是 SSS 就賣（奇異與獨特裝備、已鎖定物品不會賣）。\n\n## 修正\n- **地城學 1.13.14**（v3.2.7）：聖戰之王體型改為 10 倍，修正戰鬥時伺服器卡頓。\n",
+        "zh-Hans": "# Savaru IV v3.2.8\n\n## 新增\n- **储存学 1.3.0**：\n  - 终端物品鼠标移上去按 G 直接卖出（一次一组）。\n  - 终端显示耐久条。\n  - 物品栏可切换成「行囊」：点行囊物品存进终端，Shift+点同种全部存入；这时 Shift+点终端物品会放进行囊。\n  - 加入权限玩家时按 Tab 补全线上玩家名字。\n  - 终端左上角 ◀ 返回 F4 终端清单。\n  - F4 清单新增「排序：自订」，用 ▲▼ 调整顺序。\n- **交易 1.11.0**：\n  - 物品锁定（默认逗号键 , ）：鼠标移到物品上按一下锁定，锁住的物品不会被 G 快卖、自动贩卖或一键卖出卖掉。\n  - 自动贩卖新增「潜力非 SSS 也卖」：武器、盔甲、饰品只要潜力不是 SSS 就卖（奇异与独特装备、已锁定物品不会卖）。\n\n## 修正\n- **地城学 1.13.14**（v3.2.7）：圣战之王体型改为 10 倍，修正战斗时服务器卡顿。\n"
+      }
+    },
     {
       "title": "v3.2.7",
       "date": "2026-12-19",
@@ -3900,11 +3909,11 @@
       ]
     },
     {
-      "path": "mods/savaru-trading-1.10.0.jar",
-      "sha1": "c2669ed9e8eafba06b27b45c45d1e1b77cc082d5",
-      "size": 191571,
+      "path": "mods/savaru-trading-1.11.0.jar",
+      "sha1": "a420d4b6c6be3530d352066953493259777a0c52",
+      "size": 194875,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10224/621/savaru-trading-1.10.0.jar"
+        "https://mediafilez.forgecdn.net/files/10430/315/savaru-trading-1.11.0.jar"
       ]
     },
     {
@@ -4308,11 +4317,11 @@
       ]
     },
     {
-      "path": "mods/savaru-storageology-1.2.0.jar",
-      "sha1": "79bc9c296c5e1089522fe0512b3822970f176dc3",
-      "size": 96417,
+      "path": "mods/savaru-storageology-1.3.0.jar",
+      "sha1": "b9ac50b14ffc2b5f138f9fa814d0924d1a26b042",
+      "size": 104280,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10419/563/savaru-storageology-1.2.0.jar"
+        "https://mediafilez.forgecdn.net/files/10430/313/savaru-storageology-1.3.0.jar"
       ]
     }
   ]
