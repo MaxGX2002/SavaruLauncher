@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "generated": "2026-12-19T03:41:57.522Z",
+  "generated": "2026-12-19T04:26:22.419Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.6",
-    "fileId": 10428451,
+    "version": "v3.2.7",
+    "fileId": 10429285,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.6/Savaru-IV-v3.2.6.zip",
-      "sha1": "0d7ff807aaba53675c583a723ae1a4cfc3b5e566",
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.7/Savaru-IV-v3.2.7.zip",
+      "sha1": "04cb0989a7628ee598749fec97cf28bab595c3a2",
       "size": 16505125
     }
   },
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.7",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.7\n\n## Fixed\n- **Dungeonology 1.13.14**: Holy War Lord fights no longer lag the server: the boss is x10 size instead of x15 and skips the block scans over its hitbox.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.7\n\n## 修正\n- **地城學 1.13.14**：修正聖戰之王戰鬥時伺服器卡頓。聖戰之王體型由 15 倍改為 10 倍，並且不再每刻掃描巨大碰撞箱內的方塊。\n",
+        "zh-Hans": "# Savaru IV v3.2.7\n\n## 修正\n- **地城学 1.13.14**：修正圣战之王战斗时服务器卡顿。圣战之王体型由 15 倍改为 10 倍，并且不再每刻扫描巨大碰撞箱内的方块。\n"
+      }
+    },
     {
       "title": "v3.2.6",
       "date": "2026-12-19",
@@ -4275,11 +4284,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.13.jar",
-      "sha1": "bac819e8e2489c2a9164feee417556de2952999b",
-      "size": 573606,
+      "path": "mods/savaru-dungeonology-1.13.14.jar",
+      "sha1": "680d6b32053584e98183c1e6b62e841e14de1bb4",
+      "size": 575173,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10421/8/savaru-dungeonology-1.13.13.jar"
+        "https://mediafilez.forgecdn.net/files/10429/283/savaru-dungeonology-1.13.14.jar"
       ]
     },
     {
