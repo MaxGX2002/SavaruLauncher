@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "generated": "2026-12-19T13:50:37.903Z",
+  "generated": "2026-12-19T14:03:34.526Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.3.1",
-    "fileId": 10436933,
+    "version": "v3.3.2",
+    "fileId": 10437177,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.1/Savaru-IV-v3.3.1.zip",
-      "sha1": "46caa8d181e751e02328e2fb7a40e672994484a4",
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.2/Savaru-IV-v3.3.2.zip",
+      "sha1": "7ab8d9e7dc8e6faab1162f200d01bf0e5ad32e8c",
       "size": 16505055
     }
   },
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.3.2",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.3.2 (hotfix)\n\n## Fixed\n- **Affixology 3.16.16**: transferred affixes on Strange gear that was winged before v3.2 were halved by mistake; they now show their full value.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.3 熱修版（v3.3.2）\n\n## 修正\n- **詞綴學 3.16.16**：v3.2 之前添翼的奇異裝備，身上的轉移詞綴被多砍了一半，現在恢復成正確數值（例：二次添翼的戰士 22.5%）。\n",
+        "zh-Hans": "# Savaru IV v3.3 热修版（v3.3.2）\n\n## 修正\n- **词缀学 3.16.16**：v3.2 之前添翼的奇异装备，身上的转移词缀被多砍了一半，现在恢复成正确数值（例：二次添翼的战士 22.5%）。\n"
+      }
+    },
     {
       "title": "v3.3.1",
       "date": "2026-12-19",
@@ -4377,11 +4386,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.15.jar",
-      "sha1": "43f730835a17640124531f2aa2b0cd56fc3211eb",
-      "size": 1657816,
+      "path": "mods/savaru-affixes-3.16.16.jar",
+      "sha1": "e8c4eb0079c0adaa707b92a153c76981da9dcb1b",
+      "size": 1657885,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10436/931/savaru-affixes-3.16.15.jar"
+        "https://mediafilez.forgecdn.net/files/10437/160/savaru-affixes-3.16.16.jar"
       ]
     },
     {
