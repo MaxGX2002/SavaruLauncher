@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T11:27:15.673Z",
+  "generated": "2026-12-19T11:36:04.834Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.2.13",
-    "fileId": 10434579,
+    "version": "v3.2.14",
+    "fileId": 10434676,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.13/Savaru-IV-v3.2.13.zip",
-      "sha1": "f91938b4b8aae75f761a259cd6fef16d46a3c101",
-      "size": 16505117
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.2.14/Savaru-IV-v3.2.14.zip",
+      "sha1": "bf2b06ed0c00f4a7b69ba028309f91abdf13b70c",
+      "size": 16505118
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.2.14",
+      "date": "2026-12-19",
+      "markdown": "# Savaru IV v3.2.14\n\n## Changed\n- **Affixology 3.16.9**: crit overflow affixes are back to their original rates; spell crit overflow stays at 0.1x. Only one overflow affix takes effect.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.2.14\n\n## 調整\n- **詞綴學 3.16.9**：爆擊溢流數值改回原本；法爆溢流維持原本的 0.1 倍。溢流詞綴仍然只有一條生效。\n",
+        "zh-Hans": "# Savaru IV v3.2.14\n\n## 调整\n- **词缀学 3.16.9**：爆击溢流数值改回原本；法爆溢流维持原本的 0.1 倍。溢流词缀仍然只有一条生效。\n"
+      }
+    },
     {
       "title": "v3.2.13",
       "date": "2026-12-19",
@@ -4314,11 +4323,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.8.jar",
-      "sha1": "0c2281918fbc5ccdcbbf9694fee60c3ef20f0944",
-      "size": 1655282,
+      "path": "mods/savaru-affixes-3.16.9.jar",
+      "sha1": "c02d392f636b8a59a75055d6ff6c5e48e0808376",
+      "size": 1655314,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10434/576/savaru-affixes-3.16.8.jar"
+        "https://mediafilez.forgecdn.net/files/10434/673/savaru-affixes-3.16.9.jar"
       ]
     },
     {
