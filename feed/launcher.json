@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-19T16:16:12.460Z",
+  "generated": "2026-12-20T04:24:08.267Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.3.3",
-    "fileId": 10444371,
+    "version": "v3.3.4",
+    "fileId": 10460292,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.3/Savaru-IV-v3.3.3.zip",
-      "sha1": "7ab0143f02a872bc216465b5a5785be973039355",
-      "size": 16505054
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.4/Savaru-IV-v3.3.4.zip",
+      "sha1": "16f9064e873dc630e85985c8ed1f23ece9f9f7a1",
+      "size": 16505031
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.3.4",
+      "date": "2026-12-20",
+      "markdown": "Savaru IV v3.3.4\n\n- New item: Enhancement Success Ticket. Put it in the Structure Analyzer for a 0% failure chance. Drops: world boss 0.005%, Holy War King 0.07%, Alchemical Furnace clear 5%.\n- Singleplayer: the Newcomer Guide now stands 5 blocks from the world spawn.\n\nAffixology 3.16.18, Dungeonology 1.13.17, Worldology 1.3.14, SVR Quests 0.7.13\n",
+      "i18n": {
+        "zh-Hant": "Savaru IV v3.3.4\n\n- 新道具「強化成功券」：放入構造解析台的催化欄，該次強化失敗機率變為 0%（會消耗）。取得方式：擊殺世界王 0.005%、聖戰之王 0.07%、煉金熔爐通關獎勵 5%。\n- 單人遊戲：新人嚮導固定出現在世界重生點旁 5 格。\n\n詞綴學 3.16.18、地城學 1.13.17、世界學 1.3.14、SVR Quests 0.7.13\n",
+        "zh-Hans": "Savaru IV v3.3.4\n\n- 新道具「强化成功券」：放入构造解析台的催化栏，该次强化失败机率变为 0%（会消耗）。取得方式：击杀世界王 0.005%、圣战之王 0.07%、炼金熔炉通关奖励 5%。\n- 单人游戏：新人向导固定出现在世界重生点旁 5 格。\n\n词缀学 3.16.18、地城学 1.13.17、世界学 1.3.14、SVR Quests 0.7.13\n"
+      }
+    },
     {
       "title": "v3.3.3",
       "date": "2026-12-20",
@@ -4395,11 +4404,11 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.17.jar",
-      "sha1": "9fcfb6366755490f8bc348b502dab89587e984cc",
-      "size": 1658027,
+      "path": "mods/savaru-affixes-3.16.18.jar",
+      "sha1": "f877ab7f96fd3ab471f8e218d6c2c385812f3545",
+      "size": 1659864,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10444/363/savaru-affixes-3.16.17.jar"
+        "https://mediafilez.forgecdn.net/files/10460/283/savaru-affixes-3.16.18.jar"
       ]
     },
     {
@@ -4411,27 +4420,27 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.13.jar",
-      "sha1": "b8e9ebdc865351359c38aa0be89bc5b2089ab0c4",
-      "size": 382914,
+      "path": "mods/savaru-worldology-1.3.14.jar",
+      "sha1": "c42c40a78dd64c9cd643ea1842e827a257a01de9",
+      "size": 383042,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10436/18/savaru-worldology-1.3.13.jar"
+        "https://mediafilez.forgecdn.net/files/10460/286/savaru-worldology-1.3.14.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.16.jar",
-      "sha1": "c6a6f1908272e098e08d7204dfe5a06129fd3786",
-      "size": 575420,
+      "path": "mods/savaru-dungeonology-1.13.17.jar",
+      "sha1": "e1c3ede37dda290148c2f12ff67b5284152268b0",
+      "size": 575660,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10436/17/savaru-dungeonology-1.13.16.jar"
+        "https://mediafilez.forgecdn.net/files/10460/285/savaru-dungeonology-1.13.17.jar"
       ]
     },
     {
-      "path": "mods/svr-quests-0.7.12.jar",
-      "sha1": "7e68504b6f4543952d2b83f936f49e9a91902057",
-      "size": 915514,
+      "path": "mods/svr-quests-0.7.13.jar",
+      "sha1": "e2876bea1891e42c54fde1ddeea851603cf605b0",
+      "size": 916782,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10323/642/svr-quests-0.7.12.jar"
+        "https://mediafilez.forgecdn.net/files/10460/287/svr-quests-0.7.13.jar"
       ]
     },
     {
