@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-21T10:02:39.033Z",
+  "generated": "2026-12-21T19:31:25.222017+00:00",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.3.5",
-    "fileId": 10497883,
+    "version": "v3.3.6",
+    "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.5/Savaru-IV-v3.3.5.zip",
-      "sha1": "7ca2804470e0d5daa8eee7311ee8665002057fb5",
-      "size": 16505020
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.6/Savaru-IV-v3.3.6.zip",
+      "size": 13336209,
+      "sha1": "8f1f0b6c08588bcb9e1dd59a36996dfd44c85cef"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.3.6",
+      "date": "2026-12-22",
+      "markdown": "# Savaru IV v3.3.6\n\n## Combat and progression\n- Floating damage numbers show elemental spells, critical hits, weak points, vulnerability and true damage.\n- Combine a weapon, an Infusion Mold and a blank Deconstruction Stone at the Infusion Station. Use the recorded stone to learn the weapon's supported skills.\n- Only elite enemies can drop skill points.\n\n## Inventory and chat\n- Quick sell from any occupied item cell. Compatible equipment slots light up while dragging.\n- Scroll through friends and keep cached avatars offline.\n- Shared items appear in chat, with equipment cards for linked Discord servers.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.3.6\n\n## 戰鬥與成長\n- 受擊位置會跳出傷害數字，分別標示元素法術、爆擊、弱點、弱傷與真實傷害。\n- 在灌注台放入武器、灌注模具與空白解構石，登記武器支援的技能。使用刻印後的解構石即可學習。\n- 只有菁英怪有機會掉落技能點。\n\n## 物品欄與聊天\n- 快速販賣可選取物品占用的任一格，拖曳裝備時會標示可穿戴部位。\n- 好友清單可捲動，好友離線後保留已快取的頭像。\n- 展示物品會送到聊天頻道，已連結的 Discord 伺服器可收到裝備概覽圖。\n",
+        "zh-Hans": "# Savaru IV v3.3.6\n\n## 战斗与成长\n- 受击位置会跳出伤害数字，分别标示元素法术、爆击、弱点、弱伤与真实伤害。\n- 在灌注台放入武器、灌注模具与空白解构石，登记武器支援的技能。使用刻印後的解构石即可学习。\n- 只有菁英怪有机会掉落技能点。\n\n## 物品栏与聊天\n- 快速贩卖可选取物品占用的任一格，拖曳装备时会标示可穿戴部位。\n- 好友清单可卷动，好友离线後保留已快取的头像。\n- 展示物品会送到聊天频道，已连结的 Discord 伺服器可收到装备概览图。\n\n"
+      }
+    },
     {
       "title": "v3.3.5",
       "date": "2026-12-21",
@@ -2283,15 +2292,6 @@
       ]
     },
     {
-      "path": "mods/immersivedamageindicators-2.0.0-1.21.1-fabric.jar",
-      "sha1": "0986681d95fadb4392e8e62fc33c6dae9681eaea",
-      "size": 80987,
-      "urls": [
-        "https://cdn.modrinth.com/data/tTKSJOdG/versions/yvFM8eqD/immersivedamageindicators-2.0.0%2B1.21.1-fabric.jar",
-        "https://mediafilez.forgecdn.net/files/10148/886/immersivedamageindicators-2.0.0-1.21.1-fabric.jar"
-      ]
-    },
-    {
       "path": "mods/immersivemessages-2.0.0-1.21.1-fabric.jar",
       "sha1": "8df2e1850e68dd28ee437375e48bf103a343e6cf",
       "size": 1310317,
@@ -3339,14 +3339,6 @@
       ]
     },
     {
-      "path": "mods/savaru-chat-0.5.0.jar",
-      "sha1": "f54f3586dc99fcf506abb0786c804470f4972c86",
-      "size": 128873,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/9797/791/savaru-chat-0.5.0.jar"
-      ]
-    },
-    {
       "path": "mods/savaru-cursorfx-0.1.3.jar",
       "sha1": "9037ff79e9a89ce7b419499e66d221bc213f519d",
       "size": 2212991,
@@ -3376,14 +3368,6 @@
       "size": 85700,
       "urls": [
         "https://mediafilez.forgecdn.net/files/8192/638/savaru-hitstop-1.0.0.jar"
-      ]
-    },
-    {
-      "path": "mods/savaru-inv-fabric-1.21.1-2.2.7.jar",
-      "sha1": "fe9d614ec4db7b313fff5de80847553631d27a83",
-      "size": 85841,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/9983/251/savaru-inv-fabric-1.21.1-2.2.7.jar"
       ]
     },
     {
@@ -4045,14 +4029,6 @@
       ]
     },
     {
-      "path": "mods/savaru-trading-1.11.0.jar",
-      "sha1": "a420d4b6c6be3530d352066953493259777a0c52",
-      "size": 194875,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10430/315/savaru-trading-1.11.0.jar"
-      ]
-    },
-    {
       "path": "mods/combat_styles-fabric-1.0.4.jar",
       "sha1": "b15a851d5d0b09e7455ebc1704107d1cb7056b01",
       "size": 3097858,
@@ -4405,22 +4381,6 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.18.jar",
-      "sha1": "f877ab7f96fd3ab471f8e218d6c2c385812f3545",
-      "size": 1659864,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10460/283/savaru-affixes-3.16.18.jar"
-      ]
-    },
-    {
-      "path": "mods/savaru-growthology-0.5.19.jar",
-      "sha1": "20d006dc773561225d1485aa216c2de09e958976",
-      "size": 513613,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10436/885/savaru-growthology-0.5.19.jar"
-      ]
-    },
-    {
       "path": "mods/savaru-worldology-1.3.14.jar",
       "sha1": "c42c40a78dd64c9cd643ea1842e827a257a01de9",
       "size": 383042,
@@ -4458,6 +4418,54 @@
       "size": 116231,
       "urls": [
         "https://mediafilez.forgecdn.net/files/10432/582/savaru-storageology-1.4.0.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-damage-1.0.0.jar",
+      "sha1": "46f5178fd86f344821b409daec737491674b6d28",
+      "size": 18111,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10506/299/savaru-damage-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-affixes-3.16.19.jar",
+      "sha1": "ebc5459184ad8d109b2536affce9398475a282f9",
+      "size": 1664449,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10508/278/savaru-affixes-3.16.19.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-growthology-0.5.20.jar",
+      "sha1": "0f1702e983e160a9ee8f2c52a6b6cd1c40e6670a",
+      "size": 514793,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10508/281/savaru-growthology-0.5.20.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-trading-1.11.1.jar",
+      "sha1": "acddaf98660bdd58c5829cc35292a7b655e6223a",
+      "size": 195148,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10508/283/savaru-trading-1.11.1.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-chat-0.5.1.jar",
+      "sha1": "1372e6fef9f57411c6369db06899685b62e60377",
+      "size": 134752,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10508/287/savaru-chat-0.5.1.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-inv-fabric-1.21.1-2.2.8.jar",
+      "sha1": "8c9aaf0c418d47e3d07848ec5f67d8121fcc0b25",
+      "size": 86193,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10508/289/savaru-inv-fabric-1.21.1-2.2.8.jar"
       ]
     }
   ]
