@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-20T04:24:08.267Z",
+  "generated": "2026-12-21T10:02:39.033Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.3.4",
-    "fileId": 10460292,
+    "version": "v3.3.5",
+    "fileId": 10497883,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.4/Savaru-IV-v3.3.4.zip",
-      "sha1": "16f9064e873dc630e85985c8ed1f23ece9f9f7a1",
-      "size": 16505031
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.5/Savaru-IV-v3.3.5.zip",
+      "sha1": "7ca2804470e0d5daa8eee7311ee8665002057fb5",
+      "size": 16505020
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.3.5",
+      "date": "2026-12-21",
+      "markdown": "# Savaru IV v3.3.5 (hotfix)\n\n## Removed\n- **Entity Culling**: its CurseForge download fails in some regions (e.g. mainland China), which broke pack installs. Our benchmarks showed no measurable FPS difference without it; Sodium already culls entities.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.3 熱修版（v3.3.5）\n\n## 修正\n- **移除 Entity Culling**：部分地區（例如中國大陸）無法從 CurseForge 下載這個模組，導致整合包裝不起來。實測拿掉後效能沒有明顯差異，Sodium 本身也有實體剔除。\n",
+        "zh-Hans": "# Savaru IV v3.3 热修版（v3.3.5）\n\n## 修正\n- **移除 Entity Culling**：部分地区（例如中国大陆）无法从 CurseForge 下载这个模组，导致整合包装不起来。实测拿掉后效能没有明显差异，Sodium 本身也有实体剔除。\n"
+      }
+    },
     {
       "title": "v3.3.4",
       "date": "2026-12-20",
@@ -1921,14 +1930,6 @@
       "urls": [
         "https://cdn.modrinth.com/data/OVuFYfre/versions/HBZAPs3u/enhancedblockentities-0.10.2%2B1.21.jar",
         "https://mediafilez.forgecdn.net/files/5738/288/enhancedblockentities-0.10.2%2B1.21.jar"
-      ]
-    },
-    {
-      "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
-      "sha1": "f4e1efe2c9423c83b9caa61b19f82634a8d18528",
-      "size": 1536680,
-      "urls": [
-        "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar"
       ]
     },
     {
