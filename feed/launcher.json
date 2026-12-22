@@ -1124,12 +1124,12 @@
     }
   ],
   "launcher": {
-    "version": "0.8.6",
+    "version": "0.8.7",
     "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/latest",
     "download": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/v0.8.6/SavaruLauncher-0.8.6-win64.zip",
-      "sha1": "5c18c8b1eff7c5081c76fbf2ca3134e33ee580bd",
-      "size": 208498728
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/v0.8.7/SavaruLauncher-0.8.7-win64.zip",
+      "sha1": "01b6e8644b94d6463d31033a338aab58758e71cf",
+      "size": 208499294
     },
     "comments": {
       "read": "https://docs.google.com/spreadsheets/d/1Fjxg5RM6XNIVARUZN8r3EmFxF-zgXFwymzGABihWdzE/gviz/tq?tqx=out:json&headers=1&gid=1829927269&tq=select%20A%2CB%20order%20by%20A%20desc%20limit%2060",
