@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-21T19:31:25.222017+00:00",
+  "generated": "2026-12-22T20:07:08.657Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.3.6",
+    "version": "v3.3.7",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.6/Savaru-IV-v3.3.6.zip",
-      "size": 13336209,
-      "sha1": "8f1f0b6c08588bcb9e1dd59a36996dfd44c85cef"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/Savaru-IV-v3.3.7.zip",
+      "size": 13800640,
+      "sha1": "a5658f07dd5b42e3ea1d150a43cf39239a021010"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.3.7",
+      "date": "2026-12-23",
+      "markdown": "# Savaru IV v3.3.7\n\n## Streamer gift\n- Dec 23 00:00 to Dec 31 23:59 (Taiwan time): talk to the gift NPC next to the Newcomer Guide at spawn once for Wish Tickets, reset points, a Class Reset Ticket, Boss Crevice passes, Infusion Molds, Deconstruction Stones and Ash.\n\n## XP boost tickets\n- 7% drop from dungeon bosses, also sold in the combat shop. +20% to +300% character XP for 30, 60 or 90 minutes, with an on-screen timer.\n\n## Gear and combat\n- Tooltips show item combat power and level requirements; [+N] tags are gold; +16 and above is announced server-wide; richer Discord item cards.\n- F8 toggles the damage meter. The scoreboard scales with player count.\n\n## Tutorial and season event\n- First-join tutorial (/savarututorial to replay). Season event Barracks Expansion runs until Jan 20; see /event.\n\n## Open dungeons (Apocalypse City, Spider Cave, Bone Forest)\n- Smaller, more frequent waves (max 40 alive). Kill goals 137 / 176 / 235 / 294.\n- After the goal, a 120-second extended hunt keeps spawning before the run ends.\n- +20% XP; enemies have +30% health, attack and armor.\n\n## Golden Divine Pig\n- Drops Mythic to Unrivaled gear (5 on Boss, 1 on Hard) and a 5% Wish Ticket.\n\n## Removed EEEAB's Mobs\n- Players who owned its gear get 5 Enhancement Stones and 1 Wish Ticket on login.\n\n## Other\n- Simplified Chinese is built in. Launcher 0.8.7 falls back to mirrors in mainland China.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.3.7\n\n## 臉白實況主回饋禮包\n\n感謝實況主「吓得我脸白」帶來的觀看與支持！台灣時間 2026 年 12 月 23 日 00:00 至 12 月 31 日 23:59，前往出生平台，在新人嚮導旁找到「臉白實況主回饋禮包」並交談，每人可領一次。\n\n- 許願券 ×2、重製點數 ×2、職業重製券 ×1\n- 魔王難度「夾縫」專屬地城券 ×5\n- 灌注模具 ×30、解構石 ×15、灰燼 ×120\n\n背包放不下的獎勵會掉在腳邊，領取後記得撿起來。\n\n## 經驗加成券\n\n- 地城首領有 7% 機會掉落經驗加成券，也可向戰鬥商店購買。\n- 角色經驗可額外增加 20%、30%、50%、100%、150% 或 300%，持續 30、60 或 90 分鐘。\n- 20%／30 分鐘售價 15 銀。加成或時間每提高一階，售價增加 50 銀。\n- 畫面會顯示剩餘時間。效果期間無法疊加或覆蓋，離線時仍會倒數。\n\n## 裝備與戰力\n\n- 裝備提示新增單件戰力。設有需求等級的武器會顯示門檻，紅色表示等級不足，綠色表示已達標。按 C 可查看角色總戰力。\n- 裝備名稱的 [+N] 強化標記統一為金色，名稱保留稀有度配色。\n- 成功強化至 +16 或更高等級時，全服都會收到喜訊。\n- Discord 裝備展示卡新增繁中名稱、物品圖示、稀有度外框、說明、詞綴、附魔與強化等級。圖示與翻譯依伺服器可用資源顯示。\n\n## 戰鬥與計分面板\n\n- 按 F8 切換傷害統計，查看連擊、總傷害、平均秒傷及各類傷害。預設停止攻擊 5 秒後重置。\n- 在模組選單的 Savaru Damage 設定中，可調整數字大小、字型、物理與法術爆擊顏色及重置秒數。\n- 計分面板會依線上人數縮放並分欄。面板開啟期間，地面物品名稱與拾取通知會暫時隱藏。\n\n## 新手導覽\n\n首次進入時，導覽會逐步標出快捷鍵、任務追蹤、技能列、生命與魔力球，最後指引你前往新人嚮導。按提示鍵或點一下即可繼續，也能隨時略過。輸入 /savarututorial 可重新觀看。\r\n\n## 賽季活動【兵營的擴建】\n\n一起來裝飾營地，把簡陋的兵營變成奧拉裡漂亮的軍營！\n\n- 台灣時間 2026 年 12 月 23 日 00:00 開始，2027 年 1 月 20 日 23:59:59 結算。活動期間上線一次即可參加。\n- 結算時每人可獲得 **許願券 ×5、1,200 金幣、魔王夾縫入場券 ×5**。離線的玩家會在下次登入時收到。背包放不下的物品會掉在腳邊。\n- 點選賽季面板的「活動」或輸入 /活動，即可查看活動內容、剩餘時間、獎勵和參加狀態。\n\n## 開放地城（末日之城、蜘蛛洞窟、骸骨森林）\n\n- 怪物改為一次少量、波次更多更密集，場上同時最多 40 隻。\n- 擊殺需求：簡單 137、普通 176、困難 235、魔王與煉獄 294 隻。\n- 達標後立即結算，接著進入 120 秒延長狩獵，怪物會繼續出現，倒數結束才真正結束。\n- 經驗額外增加 20%，怪物生命、攻擊、防禦提高 30%。\n\n## 金神豬\n\n- 擊敗後額外掉落神話至無與倫比的裝備，魔王難度 5 件、困難 1 件，並有 5% 機率掉落許願券。\n\n## 移除 EEEAB 怪物模組\n\n- 因怪物問題過多，移除 EEEAB's Mobs。持有該模組裝備的玩家，上線後會自動獲得強化石 ×5、許願券 ×1 補償。\n- 已取得的相關稱號不受影響。\n\n## 其他\n\n- 簡體中文翻譯改為內建，切換成「简体中文」即可顯示，不需另外開啟資源包。\n- 啟動器 0.8.7：中國大陸連不上原站時，會自動改用鏡像下載。\n",
+        "zh-Hans": "# Savaru IV v3.3.7\n\n## 脸白实况主回馈礼包\n- 台湾时间 12 月 23 日 00:00 至 12 月 31 日 23:59，到出生平台新人向导旁找「脸白实况主回馈礼包」交谈，每人可领一次：许愿券 ×2、重制点数 ×2、职业重制券 ×1、魔王「夹缝」专属地城券 ×5、灌注模具 ×30、解构石 ×15、灰烬 ×120。\n\n## 经验加成券\n- 地城首领有 7% 机会掉落，也可在战斗商店购买。经验额外 +20% 至 +300%，持续 30、60 或 90 分钟，画面显示剩余时间，期间无法叠加。\n\n## 装备与战力\n- 装备提示显示单件战力与需求等级；[+N] 强化标记统一为金色；强化至 +16 以上会全服广播；Discord 装备卡新增中文名称、图示与词缀。\n\n## 战斗与计分面板\n- F8 切换伤害统计（连击、总伤害、平均秒伤）；计分面板依人数缩放，开启时隐藏地面物品名称。\n\n## 新手导览与赛季活动\n- 首次进入会有按键导览，/savarututorial 可重看。\n- 赛季活动【兵营的扩建】至 2027 年 1 月 20 日，结算时每人获得许愿券 ×5、1,200 金币、魔王夹缝入场券 ×5。输入 /活动 查看。\n\n## 开放地城（末日之城、蜘蛛洞窟、骸骨森林）\n- 怪物一次少量、波次更多更密集，场上同时最多 40 只。\n- 击杀需求：简单 137、普通 176、困难 235、魔王与炼狱 294 只。\n- 达标后立即结算，接着进入 120 秒延长狩猎，倒数结束才真正结束。\n- 经验额外 +20%，怪物生命、攻击、防御提高 30%。\n\n## 金神猪\n- 击败后额外掉落神话至无与伦比装备，魔王 5 件、困难 1 件，并有 5% 机率掉落许愿券。\n\n## 移除 EEEAB 怪物模组\n- 持有该模组装备的玩家，上线后自动获得强化石 ×5、许愿券 ×1 补偿。\n\n## 其他\n- 简体中文翻译改为内置，切换成「简体中文」即可显示。\n- 启动器 0.8.7：中国大陆连不上原站时会自动改用镜像下载。\n"
+      }
+    },
     {
       "title": "v3.3.6",
       "date": "2026-12-22",
@@ -1861,15 +1870,6 @@
       ]
     },
     {
-      "path": "mods/eeeabsmobs-1.21.1-1.0.3-fabric.jar",
-      "sha1": "5d5c1807fc2e97ef6b3d55e0e372acfcd466ea25",
-      "size": 29293992,
-      "urls": [
-        "https://cdn.modrinth.com/data/qP6APTMF/versions/vPHf3wlq/eeeabsmobs-1.21.1-1.0.3-fabric.jar",
-        "https://mediafilez.forgecdn.net/files/9845/709/eeeabsmobs-1.21.1-1.0.3-fabric.jar"
-      ]
-    },
-    {
       "path": "mods/EffectDescriptions-v21.1.1-1.21.1-Fabric.jar",
       "sha1": "64c0bf0d975af33560f0ff85836c7b933c63927b",
       "size": 65352,
@@ -3387,27 +3387,11 @@
       ]
     },
     {
-      "path": "mods/savaru-lootology-0.1.5.jar",
-      "sha1": "b7020d1f8d279e815774ada88c29b331fdbd3519",
-      "size": 55672,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10224/622/savaru-lootology-0.1.5.jar"
-      ]
-    },
-    {
       "path": "mods/savaru-mana-fabric-1.21.1-1.5.5.jar",
       "sha1": "172853e805adfce17e54f22b084b4f18477d95e0",
       "size": 58812,
       "urls": [
         "https://mediafilez.forgecdn.net/files/10136/290/savaru-mana-fabric-1.21.1-1.5.5.jar"
-      ]
-    },
-    {
-      "path": "mods/savaru-seasonology-0.2.4.jar",
-      "sha1": "ac8bbaabd8413ca2ed20f659b6de534841f9d04a",
-      "size": 135499,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10323/641/savaru-seasonology-0.2.4.jar"
       ]
     },
     {
@@ -4321,14 +4305,6 @@
       ]
     },
     {
-      "path": "mods/svr-keyhints-0.1.1.jar",
-      "sha1": "a5187a86e0a278df119eb89c550c4546914ef4be",
-      "size": 27125,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10214/793/svr-keyhints-0.1.1.jar"
-      ]
-    },
-    {
       "path": "mods/skill_tree-fabric-1.6.1+1.21.1.jar",
       "sha1": "17f2e26c8cefad738df176c7df0cda54d6fa21de",
       "size": 2989796,
@@ -4381,30 +4357,6 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.14.jar",
-      "sha1": "c42c40a78dd64c9cd643ea1842e827a257a01de9",
-      "size": 383042,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10460/286/savaru-worldology-1.3.14.jar"
-      ]
-    },
-    {
-      "path": "mods/savaru-dungeonology-1.13.17.jar",
-      "sha1": "e1c3ede37dda290148c2f12ff67b5284152268b0",
-      "size": 575660,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10460/285/savaru-dungeonology-1.13.17.jar"
-      ]
-    },
-    {
-      "path": "mods/svr-quests-0.7.13.jar",
-      "sha1": "e2876bea1891e42c54fde1ddeea851603cf605b0",
-      "size": 916782,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10460/287/svr-quests-0.7.13.jar"
-      ]
-    },
-    {
       "path": "mods/StorageDrawers-fabric-1.21.1-13.11.4.jar",
       "sha1": "4e0956acf40a68bf0c4acac290c0cf169445dee4",
       "size": 1148425,
@@ -4421,30 +4373,6 @@
       ]
     },
     {
-      "path": "mods/savaru-damage-1.0.0.jar",
-      "sha1": "46f5178fd86f344821b409daec737491674b6d28",
-      "size": 18111,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10506/299/savaru-damage-1.0.0.jar"
-      ]
-    },
-    {
-      "path": "mods/savaru-affixes-3.16.19.jar",
-      "sha1": "ebc5459184ad8d109b2536affce9398475a282f9",
-      "size": 1664449,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10508/278/savaru-affixes-3.16.19.jar"
-      ]
-    },
-    {
-      "path": "mods/savaru-growthology-0.5.20.jar",
-      "sha1": "0f1702e983e160a9ee8f2c52a6b6cd1c40e6670a",
-      "size": 514793,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10508/281/savaru-growthology-0.5.20.jar"
-      ]
-    },
-    {
       "path": "mods/savaru-trading-1.11.1.jar",
       "sha1": "acddaf98660bdd58c5829cc35292a7b655e6223a",
       "size": 195148,
@@ -4453,19 +4381,91 @@
       ]
     },
     {
-      "path": "mods/savaru-chat-0.5.1.jar",
-      "sha1": "1372e6fef9f57411c6369db06899685b62e60377",
-      "size": 134752,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10508/287/savaru-chat-0.5.1.jar"
-      ]
-    },
-    {
       "path": "mods/savaru-inv-fabric-1.21.1-2.2.8.jar",
       "sha1": "8c9aaf0c418d47e3d07848ec5f67d8121fcc0b25",
       "size": 86193,
       "urls": [
         "https://mediafilez.forgecdn.net/files/10508/289/savaru-inv-fabric-1.21.1-2.2.8.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-affixes-3.16.20.jar",
+      "sha1": "b63474c9edc93df787cefdc24fb83207d499bc92",
+      "size": 1665487,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-affixes-3.16.20.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-chat-0.5.2.jar",
+      "sha1": "b89f6f8076ca71ad317c015af77fab23a8677e92",
+      "size": 144087,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-chat-0.5.2.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-damage-1.0.1.jar",
+      "sha1": "95a0483d83ed8de8c01bf98ee61ed4d9dc15913d",
+      "size": 26914,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-damage-1.0.1.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-dungeonology-1.13.18.jar",
+      "sha1": "05ba93915d022761f379d0d080f8640d54db78f7",
+      "size": 579941,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-dungeonology-1.13.18.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-growthology-0.5.21.jar",
+      "sha1": "50602fa0130539e2c3ced9bb0b9669361fa88612",
+      "size": 515679,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-growthology-0.5.21.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-lootology-0.1.6.jar",
+      "sha1": "630b0acb12880b171c5455e7777fd5aaa08cb417",
+      "size": 56121,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-lootology-0.1.6.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-seasonology-0.2.5.jar",
+      "sha1": "737b7659aeb74b552af22625f0c1f56be463269c",
+      "size": 150111,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-seasonology-0.2.5.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-worldology-1.3.15.jar",
+      "sha1": "af64733a57ffd76be60142539f8201cea74fade1",
+      "size": 391904,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-worldology-1.3.15.jar"
+      ]
+    },
+    {
+      "path": "mods/svr-keyhints-0.1.2.jar",
+      "sha1": "5be1c515e55579c85cd800e15b9e59f54cf1b44b",
+      "size": 32646,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/svr-keyhints-0.1.2.jar"
+      ]
+    },
+    {
+      "path": "mods/svr-quests-0.7.15.jar",
+      "sha1": "5c2aade5710f02c60c4dc8a6f64cf0003f813127",
+      "size": 920326,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/svr-quests-0.7.15.jar"
       ]
     }
   ]
