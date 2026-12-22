@@ -8,11 +8,44 @@ const { Readable } = require('stream');
 
 const UA = 'SavaruLauncher/' + require('../../package.json').version;
 
+// 12-23: mainland China often can't reach GitHub raw / Mojang / Fabric. Every URL gets a mirror tried after it:
+// jsDelivr for raw GitHub files, BMCLAPI for Mojang + Fabric, MCIM for mods (the same files; download() still checks sha1/size).
+// ponytail: GitHub release assets (launcher self-update, pre-approval pack zip) have no mirror; players there use the netdisk copy.
+const MIRRORS = [
+  [/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.*)$/, 'https://cdn.jsdelivr.net/gh/$1/$2@$3/$4'],
+  [/^https:\/\/(?:piston-meta|piston-data|launchermeta|launcher)\.mojang\.com\//, 'https://bmclapi2.bangbang93.com/'],
+  [/^https:\/\/resources\.download\.minecraft\.net\//, 'https://bmclapi2.bangbang93.com/assets/'],
+  [/^https:\/\/libraries\.minecraft\.net\//, 'https://bmclapi2.bangbang93.com/maven/'],
+  [/^https:\/\/maven\.fabricmc\.net\//, 'https://bmclapi2.bangbang93.com/maven/'],
+  [/^https:\/\/meta\.fabricmc\.net\//, 'https://bmclapi2.bangbang93.com/fabric-meta/'],
+  // mods: MCIM (the mirror PCL/HMCL use) for Modrinth and CurseForge files
+  [/^https:\/\/cdn\.modrinth\.com\//, 'https://mod.mcimirror.top/'],
+  [/^https:\/\/(?:mediafilez|edge)\.forgecdn\.net\//, 'https://mod.mcimirror.top/'],
+];
+const withMirrors = url => {
+  const out = [url];
+  for (const [rx, to] of MIRRORS) if (rx.test(url)) out.push(url.replace(/\?t=\d+$/, '').replace(rx, to));
+  return out;
+};
+// A blocked host can hang for minutes before failing; give up on it if no response starts within 15 s.
+async function fetchQuick(url) {
+  const ac = new AbortController();
+  const t = setTimeout(() => ac.abort(), 15000);
+  try { return await fetch(url, { headers: { 'User-Agent': UA }, signal: ac.signal }); }
+  finally { clearTimeout(t); }
+}
+
 async function fetchJson(src) {
   if (!/^https?:/i.test(src)) return JSON.parse(await fsp.readFile(src, 'utf8'));
-  const res = await fetch(src, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} ${src}`);
-  return res.json();
+  let last;
+  for (const url of withMirrors(src)) {
+    try {
+      const res = await fetchQuick(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
+      return await res.json();
+    } catch (e) { last = e; }
+  }
+  throw last;
 }
 
 // Fetch a JSON and keep a copy, so a later launch works offline from the copy.
@@ -40,11 +73,11 @@ const sha1 = buf => crypto.createHash('sha1').update(buf).digest('hex');
 async function download(task, onBytes) {
   let last;
   for (let attempt = 0; attempt < 3; attempt++) {
-    for (const url of task.urls) {
+    for (const url of task.urls.flatMap(withMirrors)) {
       let got = 0;
       try {
         await fsp.mkdir(path.dirname(task.path), { recursive: true });
-        const res = await fetch(url, { headers: { 'User-Agent': UA } });
+        const res = await fetchQuick(url);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const h = crypto.createHash('sha1');
         const part = task.path + '.part';
