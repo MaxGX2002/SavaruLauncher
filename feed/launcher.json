@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-23T16:21:48.401Z",
+  "generated": "2026-12-23T21:32:57.357Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4",
+    "version": "v3.4.1",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/Savaru-IV-v3.4.zip",
-      "size": 13813700,
-      "sha1": "cfd2caa0c26154fe75a56a4488a8df627c7eea1c"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.1/Savaru-IV-v3.4.1.zip",
+      "size": 13849671,
+      "sha1": "5f534bad1ad87df752c399483382a367ea798072"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.1",
+      "date": "2026-12-24",
+      "markdown": "# Savaru IV v3.4.1\n\n## Bring single-player characters to the server\n\n- After playing in a single-player world without cheats, you can save the character with Legacyology and load it on the server, gear and money included.\n- Only single-player worlds created with v3.4.1 or later count. Older worlds cannot be checked, so their characters stay there.\n- Any of these disqualifies a world for good: commands allowed, opened to LAN with commands, creative mode, an added datapack, or loading a save that is unverified or has a cheat record.\n- Worlds with mods outside the modpack, or with changed exp, shop, dungeon, affix or season settings, are refused as well.\n- Every time you save, the game tells you whether this world can bring characters to the server.\n- At most 10 world levels per 24 hours come from single-player. Anything above is not applied, and all skill and talent points are returned for you to place again.\n- Breakthroughs, daily and weekly quests follow your progress on the server.\n- To take a server character to single-player, save it once on the updated server first, then load it in your world.\n\n## Fixes\n\n- Fixed season characters being labelled as non-season after being loaded and saved again in a single-player world. The server's season record was never affected.\n- The quest book is now fully in Simplified Chinese, and about 30 missing English lines were added. The newcomer guide's dialogue has Simplified Chinese and English.\n\n## Launcher 0.8.9\n\n- New \"Game data folder\" setting: move the game, saves and settings to another drive without downloading again.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.1\n\n## 單人世界的角色可以帶回伺服器\n\n- 在沒有作弊的單人世界遊玩後，可以用傳承學存檔，把角色、裝備和金錢帶回伺服器。\n- 只承認在 v3.4.1 之後新建立的單人世界。更早的世界無法確認是否作弊過，不能帶回。\n- 世界只要出現過以下任何一項，就會永久失去資格：開啟指令、開區域網並允許指令、使用創造模式、加入資料包、讀取無法確認或有作弊紀錄的存檔。\n- 加裝模組包以外的模組，或修改經驗、商店、地城、詞綴、賽季的設定，也不能帶回。\n- 每次存檔時，遊戲會直接告訴你這個世界能不能帶回伺服器。\n- 每 24 小時最多從單人世界帶回 10 個世界等級。超過的部分不會套用，技能與天賦點數會全部退回，讓你重新分配。\n- 等階突破、每日與每週任務以伺服器的進度為準。\n- 想把伺服器角色帶去單人遊玩，請先在更新後的伺服器重新存檔一次，再到單人世界讀取。\n\n## 修正\n\n- 修正賽季角色在單人世界讀取再存檔後，被標示為非賽季角色的問題。伺服器上的賽季紀錄不受影響。\n- 任務書改為完整的簡體中文，並補上約 30 句缺少的英文。新人嚮導的對話加入簡體中文與英文。\n\n## 啟動器 0.8.9\n\n- 設定頁新增「遊戲資料位置」，可以把遊戲、存檔和設定搬到其他磁碟，不需要重新下載。\n",
+        "zh-Hans": "# Savaru IV v3.4.1\n\n## 单人世界的角色可以带回服务器\n\n- 在没有作弊的单人世界游玩后，可以用传承学存档，把角色、装备和金钱带回服务器。\n- 只承认在 v3.4.1 之后新创建的单人世界。更早的世界无法确认是否作弊过，不能带回。\n- 世界只要出现过以下任何一项，就会永久失去资格：开启指令、开局域网并允许指令、使用创造模式、加入数据包、读取无法确认或有作弊记录的存档。\n- 加装整合包以外的模组，或修改经验、商店、地城、词缀、赛季的设置，也不能带回。\n- 每次存档时，游戏会直接告诉你这个世界能不能带回服务器。\n- 每 24 小时最多从单人世界带回 10 个世界等级。超过的部分不会套用，技能与天赋点数会全部退回，让你重新分配。\n- 等阶突破、每日与每周任务以服务器的进度为准。\n- 想把服务器角色带去单人游玩，请先在更新后的服务器重新存档一次，再到单人世界读取。\n\n## 修正\n\n- 修正赛季角色在单人世界读取再存档后，被标示为非赛季角色的问题。服务器上的赛季记录不受影响。\n- 任务书改为完整的简体中文，并补上约 30 句缺少的英文。新人向导的对话加入简体中文与英文。\n\n## 启动器 0.8.9\n\n- 设置页新增「游戏数据位置」，可以把游戏、存档和设置搬到其他磁盘，不需要重新下载。\n"
+      }
+    },
     {
       "title": "v3.4",
       "date": "2026-12-23",
@@ -1151,12 +1160,12 @@
     }
   ],
   "launcher": {
-    "version": "0.8.8",
+    "version": "0.8.9",
     "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/latest",
     "download": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/v0.8.8/SavaruLauncher-0.8.8-win64.zip",
-      "sha1": "8470e28611cfede3c29873c3ad1c777fa37ac264",
-      "size": 208499503
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/v0.8.9/SavaruLauncher-0.8.9-win64.zip",
+      "sha1": "af689819ce7b4c041b0554a51fd38df9ace0df80",
+      "size": 208503791
     },
     "comments": {
       "read": "https://docs.google.com/spreadsheets/d/1Fjxg5RM6XNIVARUZN8r3EmFxF-zgXFwymzGABihWdzE/gviz/tq?tqx=out:json&headers=1&gid=1829927269&tq=select%20A%2CB%20order%20by%20A%20desc%20limit%2060",
@@ -3421,11 +3430,11 @@
       ]
     },
     {
-      "path": "mods/savaru_legacyology-0.5.1.jar",
-      "sha1": "98ae986ed681d2bcdc938b2be11cb365499b07e4",
-      "size": 126958,
+      "path": "mods/savaru_legacyology-0.5.2.jar",
+      "sha1": "f2a5f6e4aa31d61d309e0c3e313c9b71f93abbac",
+      "size": 142530,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10305/659/savaru_legacyology-0.5.1.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.1/savaru_legacyology-0.5.2.jar"
       ]
     },
     {
@@ -4423,11 +4432,11 @@
       ]
     },
     {
-      "path": "mods/savaru-seasonology-0.2.5.jar",
-      "sha1": "737b7659aeb74b552af22625f0c1f56be463269c",
-      "size": 150111,
+      "path": "mods/savaru-seasonology-0.2.6.jar",
+      "sha1": "35d2055ecea782da22dba8224dc38df24d9ff675",
+      "size": 150196,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-seasonology-0.2.5.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.1/savaru-seasonology-0.2.6.jar"
       ]
     },
     {
