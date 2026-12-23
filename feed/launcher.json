@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-22T20:07:08.657Z",
+  "generated": "2026-12-23T08:16:43.340Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.3.7",
+    "version": "v3.3.8",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/Savaru-IV-v3.3.7.zip",
-      "size": 13800640,
-      "sha1": "a5658f07dd5b42e3ea1d150a43cf39239a021010"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.8/Savaru-IV-v3.3.8.zip",
+      "size": 13800793,
+      "sha1": "e5891a40d1b7f156fed659ff58eb0653d9942770"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.3.8",
+      "date": "2026-12-23",
+      "markdown": "# Savaru IV v3.3.8\n\n## Quest book\n- The ascension quest now shows in the quest book's Tasks tab, above the daily and weekly tasks.\n\n## Territory\n- Territories can now be claimed from level 100 (was 150).\n\n## Server performance\n- Overworld mob cap of 1000: above it natural spawning stops and the oldest untouched wild mobs are removed (tamed, named, leashed, villagers, golems, elites and bosses are kept).\n- Fewer wild animals spawn.\n\n## Inferno difficulty\n- Dungeon elites and super monsters on Inferno have 35% of their former health, armor and attack.\n\n## Marketplace\n- Grid / list toggle next to the search box; the grid shows unit prices on each slot.\n- Search matches tooltips (rarity, affixes), @mod, #item id and the seller; separate terms with spaces.\n- Listing broadcasts are translated, including on Discord.\n\n## Launcher 0.8.8\n- More download mirrors for mainland China.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.3.8\n\n## 任務書\n\n- 任務書「任務」分頁新增升階任務，顯示在每日／每週任務上方，分頁標題改為「升階與每日／每週任務」。\n\n## 領地\n\n- 建立領地的等級需求從 150 等降為 100 等。\n\n## 伺服器效能\n\n- 主世界生物上限 1000 隻。超過時停止自然生成，並自動清除最早出現、沒被動過的野生生物。已馴服、命名、拴繩、村民、魔像、菁英怪與首領不會被清除。\n- 野外動物的生成頻率與數量上限下調。\n\n## 煉獄難度\n\n- 地城煉獄難度的菁英怪與超級怪，生命、護甲與攻擊降為原本的 35%。\n\n## 交易所\n\n- 搜尋框旁新增「格狀／條列」切換。格狀模式每格顯示單價，金、銀、銅分色。\n- 搜尋可比對說明文字（品質、詞綴）、@模組、#物品ID 與賣家，多個條件用空白分隔。\n- 上架廣播改為中文顯示，Discord 上的物品名稱與交易所訊息也改為中文。\n\n## 啟動器 0.8.8\n\n- 中國大陸：更新清單與模組包下載新增更多鏡像線路。\n",
+        "zh-Hans": "# Savaru IV v3.3.8\n\n## 任务书\n- 任务书「任务」分页新增升阶任务，显示在每日／每周任务上方，分页标题改为「升阶与每日／每周任务」。\n\n## 领地\n- 建立领地的等级需求从 150 级降为 100 级。\n\n## 服务器性能\n- 主世界生物上限 1000 只。超过时停止自然生成，并自动清除最早出现、没被动过的野生生物。已驯服、命名、拴绳、村民、魔像、精英怪与首领不会被清除。\n- 野外动物的生成频率与数量上限下调。\n\n## 炼狱难度\n- 地城炼狱难度的精英怪与超级怪，生命、护甲与攻击降为原本的 35%。\n\n## 交易所\n- 搜索框旁新增「网格／列表」切换。网格模式每格显示单价，金、银、铜分色。\n- 搜索可匹配说明文字（品质、词缀）、@模组、#物品ID 与卖家，多个条件用空格分隔。\n- 上架广播改为中文显示，Discord 上的物品名称与交易所消息也改为中文。\n\n## 启动器 0.8.8\n- 中国大陆：更新清单与整合包下载新增更多镜像线路。\n"
+      }
+    },
     {
       "title": "v3.3.7",
       "date": "2026-12-23",
@@ -1133,12 +1142,12 @@
     }
   ],
   "launcher": {
-    "version": "0.8.7",
+    "version": "0.8.8",
     "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/latest",
     "download": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/v0.8.7/SavaruLauncher-0.8.7-win64.zip",
-      "sha1": "01b6e8644b94d6463d31033a338aab58758e71cf",
-      "size": 208499294
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/v0.8.8/SavaruLauncher-0.8.8-win64.zip",
+      "sha1": "8470e28611cfede3c29873c3ad1c777fa37ac264",
+      "size": 208499503
     },
     "comments": {
       "read": "https://docs.google.com/spreadsheets/d/1Fjxg5RM6XNIVARUZN8r3EmFxF-zgXFwymzGABihWdzE/gviz/tq?tqx=out:json&headers=1&gid=1829927269&tq=select%20A%2CB%20order%20by%20A%20desc%20limit%2060",
@@ -4373,14 +4382,6 @@
       ]
     },
     {
-      "path": "mods/savaru-trading-1.11.1.jar",
-      "sha1": "acddaf98660bdd58c5829cc35292a7b655e6223a",
-      "size": 195148,
-      "urls": [
-        "https://mediafilez.forgecdn.net/files/10508/283/savaru-trading-1.11.1.jar"
-      ]
-    },
-    {
       "path": "mods/savaru-inv-fabric-1.21.1-2.2.8.jar",
       "sha1": "8c9aaf0c418d47e3d07848ec5f67d8121fcc0b25",
       "size": 86193,
@@ -4413,14 +4414,6 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.18.jar",
-      "sha1": "05ba93915d022761f379d0d080f8640d54db78f7",
-      "size": 579941,
-      "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-dungeonology-1.13.18.jar"
-      ]
-    },
-    {
       "path": "mods/savaru-growthology-0.5.21.jar",
       "sha1": "50602fa0130539e2c3ced9bb0b9669361fa88612",
       "size": 515679,
@@ -4445,14 +4438,6 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.15.jar",
-      "sha1": "af64733a57ffd76be60142539f8201cea74fade1",
-      "size": 391904,
-      "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-worldology-1.3.15.jar"
-      ]
-    },
-    {
       "path": "mods/svr-keyhints-0.1.2.jar",
       "sha1": "5be1c515e55579c85cd800e15b9e59f54cf1b44b",
       "size": 32646,
@@ -4466,6 +4451,30 @@
       "size": 920326,
       "urls": [
         "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/svr-quests-0.7.15.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-worldology-1.3.16.jar",
+      "sha1": "49dff2b549d43589bb4b546a9050ee04558f1643",
+      "size": 395437,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.8/savaru-worldology-1.3.16.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-dungeonology-1.13.19.jar",
+      "sha1": "e520a25a7fb1d4ca148c1bab6204a5eede81ce64",
+      "size": 580684,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.8/savaru-dungeonology-1.13.19.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-trading-1.12.0.jar",
+      "sha1": "75ae43dea6a7be03b7413e025f0c6a98975661ae",
+      "size": 197828,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.8/savaru-trading-1.12.0.jar"
       ]
     }
   ]
