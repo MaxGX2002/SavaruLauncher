@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-23T08:16:43.340Z",
+  "generated": "2026-12-23T16:21:48.401Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.3.8",
+    "version": "v3.4",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.8/Savaru-IV-v3.3.8.zip",
-      "size": 13800793,
-      "sha1": "e5891a40d1b7f156fed659ff58eb0653d9942770"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/Savaru-IV-v3.4.zip",
+      "size": 13813700,
+      "sha1": "cfd2caa0c26154fe75a56a4488a8df627c7eea1c"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4",
+      "date": "2026-12-23",
+      "markdown": "# Savaru IV v3.4\n\nServer side changes go live after tonight's 03:30 maintenance.\n\n## Newcomer guide\n- Tour of attacking, jumping, sneaking, walking, rolling, the stats panel, the mouse cursor and picking items up, plus a guided walk from the skill tree to your first skill.\n- The first time you hold an Affixology material a card shows what it is and where to use it; gold frames then lead you step by step at the anvil, the Infusion Station and the Sacrifice Altar.\n- Newcomers get a practice sword and material with it (not for inscriptions and sacrifices).\n- Off from world level 50; `/savarututorial affix` turns the affix guides on again.\n- A card and a quest on founding your own safe zone.\n- Short cards for chests, gear affixes and custom weapons, and a dungeon panel hint at level 30.\n- Key hints fade out in combat.\n- New quest leading to the Combat Shop's EXP boosts; the live tree practice area is marked.\n\n## Keys\n- Left Alt now calls the mouse cursor; custom skills no longer use Alt combinations.\n\n## Enhancing\n- Enhancing gear no longer costs experience levels.\n\n## Affixes\n- Fixed Follow-up Strike growing without limit on consecutive hits. It adds the previous hit's own damage, at most 2.5x.\n- Socketing Bind warns that it destroys the gems in your gear and asks for a second click.\n- Fixed custom weapons showing two empty gem sockets they do not have.\n\n## Dungeons\n- Invisible walls along cave floors and open map edges.\n- All dungeon mobs resist 80% of knockback.\n- Illusioners no longer inflict Blindness or Darkness.\n\n## World bosses\n- Fixed the Ender Dragon flying off, being teleported back and flying through blocks where nobody could hit it. It now circles the place it appeared at, dives at players and lands regularly.\n- It stays on the ground for about 20 seconds, within reach of melee weapons, and arrows hurt it there.\n\n## Shops\n- The Life Shop sells 45 building materials.\n- Arrows in the Combat Shop: 64 for 4 silver.\n\n## Discord\n- Shared items and marketplace announcements come with a picture of the item tooltip; the Holy War call is posted too.\n\n## Server performance\n- Less work per tick for weapon checks, affixes, live trees and RTS Building.\n- Players wait at the edge of terrain that is still being generated instead of stalling the whole server.\n- Overworld, Nether and End are open up to 10000 blocks for now; land beyond that nobody had visited is closed for the time being.\n- The map is generated ahead while nobody is online.\n\n## Language\n- Simplified Chinese for all of the above and for Dungeonology.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4\n\n伺服器端的內容會在今晚 03:30 停機更新後生效。\n\n## 新手指引\n\n- 新增操作教學：揮動攻擊、跳躍、蹲下、行走、翻滾、加成面板、呼叫滑鼠與撿拾物品。\n- 新增職業與技能教學：從技能樹一路帶到開啟第一個技能。\n- 第一次拿到詞綴學材料時，會顯示教學卡，說明這是什麼、要拿去哪裡用。\n- 鐵砧、灌注台、獻祭壇新增金框逐步教學：鑑定、解構、刻入、強化、解除強化失敗、鑲嵌、灰燼修復、解除鑲嵌、灌注、銘刻、束縛、破咒、獻祭。\n- 新人第一次拿到材料時會獲贈練習用鐵劍與材料，不必動用自己的裝備。銘刻與獻祭不附贈。\n- 世界等級 50 以上預設不顯示詞綴學教學，輸入 `/savarututorial affix` 可重新開啟。\n- 新增「建立自己的安全區」教學卡與任務。\n- 新增箱子、裝備詞綴、自製武器的簡易說明，以及 30 級的地城面板指引。\n- 按鍵提示在戰鬥中淡出，脫離戰鬥後淡入。\n- 新手任務標出活樹練習區；新增任務「買一張經驗加成」，帶新人前往戰鬥商店，「交易所與錢幣」任務加送 15 銀幣。\n\n## 按鍵\n\n- 左 Alt 預設改為呼叫滑鼠游標，自訂技能不再佔用 Alt 組合鍵。\n\n## 強化\n\n- 裝備強化不再消耗經驗等級。\n\n## 詞綴\n\n- 修正「追加打擊」連續命中時傷害無限增長的錯誤。追加傷害改以前一擊的原始傷害計算，最高仍為 2.5 倍。\n- 使用「鑲嵌束縛」時，若裝備上有寶石，會先警告寶石將被銷毀，再按一次才會執行。\n- 修正自製武器的物品說明多顯示兩個空寶石插槽。\n\n## 地城\n\n- 洞窟地板四周與開放地圖邊緣新增空氣牆，怪物不會再卡在兩側岩壁上。\n- 所有地城怪物獲得 80% 抗擊退。\n- 幻術師攻擊不再造成失明與黑暗。\n\n## 世界王\n\n- 修正終界龍來回飛走、被傳送回原地並穿入方塊而無法攻擊的問題。現在會在出現地點上空盤旋、俯衝玩家，並定期降落。\n- 終界龍降落後會停留約 20 秒，近戰可以靠近攻擊，弓箭也能造成傷害。\n\n## 商店\n\n- 生活商店新增 45 種建材與基礎物資：原木、石材、泥土、沙、玻璃、磚、燈具等。\n- 戰鬥商店的箭改為 64 支 4 銀幣。\n\n## Discord\n\n- 聊天分享裝備與交易所上架廣播，會附上遊戲內的物品說明圖片。\n- 聖戰開放報名時會發送通知。\n\n## 伺服器效能\n\n- 降低武器判定、詞綴計算、活樹與 RTS 建造的運算負擔。\n- 前方地形尚未產生時，玩家會在邊緣稍候，不再讓全伺服器一起停頓。\n- 主世界、地獄、終界暫時開放到座標 10000 格。更遠且從未有人到過的區域暫時封閉，已去過的區域不受影響。\n- 無人在線時會自動預先產生地圖。\n\n## 語言\n\n- 補齊上述內容與地城學的簡體中文。\n",
+        "zh-Hans": "# Savaru IV v3.4\n\n服务器端的内容会在今晚 03:30 停机更新后生效。\n\n## 新手指引\n- 添加操作教学：挥动攻击、跳跃、蹲下、行走、翻滚、加成面板、调用鼠标与捡拾物品。\n- 添加职业与技能教学：从技能树一路带到打开第一个技能。\n- 第一次拿到词缀学材料时，会显示教学卡，说明这是什么、要拿去哪里用。\n- 铁砧、灌注台、献祭坛添加金框逐步教学：鉴定、解构、刻入、强化、解除强化失败、镶嵌、灰烬修复、解除镶嵌、灌注、铭刻、束缚、破咒、献祭。\n- 新人第一次拿到材料时会获赠练习用铁剑与材料，不必动用自己的装备。铭刻与献祭不附赠。\n- 世界等级 50 以上预设不显示词缀学教学，输入 `/savarututorial affix` 可重新打开。\n- 添加「建立自己的安全区」教学卡与任务。\n- 添加箱子、装备词缀、自制武器的简易说明，以及 30 级的地城面板指引。\n- 按键提示在战斗中淡出，脱离战斗后淡入。\n- 新手任务标出活树练习区；添加任务「买一张经验加成」，带新人前往战斗商店，「交易所与钱币」任务加送 15 银币。\n\n## 按键\n- 左 Alt 预设改为调用鼠标光标，自订技能不再占用 Alt 组合键。\n\n## 强化\n- 装备强化不再消耗经验等级。\n\n## 词缀\n- 修正「追加打击」连续命中时伤害无限增长的错误。追加伤害改以前一击的原始伤害计算，最高仍为 2.5 倍。\n- 使用「镶嵌束缚」时，若装备上有宝石，会先警告宝石将被销毁，再按一次才会执行。\n- 修正自制武器的物品说明多显示两个空宝石插槽。\n\n## 地城\n- 洞窟地板四周与开放地图边缘添加空气墙，怪物不会再卡在两侧岩壁上。\n- 所有地城怪物获得 80% 抗击退。\n- 幻术师攻击不再造成失明与黑暗。\n\n## 世界王\n- 修正末影龙来回飞走、被传送回原地并穿入方块而无法攻击的问题。现在会在出现地点上空盘旋、俯冲玩家，并定期降落。\n- 末影龙降落后会停留约 20 秒，近战可以靠近攻击，弓箭也能造成伤害。\n\n## 商店\n- 生活商店添加 45 种建材与基础物资：原木、石材、泥土、沙、玻璃、砖、灯具等。\n- 战斗商店的箭改为 64 支 4 银币。\n\n## Discord\n- 聊天分享装备与交易所上架广播，会附上游戏内的物品说明图片。\n- 圣战开放报名时会发送通知。\n\n## 服务器性能\n- 降低武器判定、词缀计算、活树与 RTS 建造的运算负担。\n- 前方地形尚未产生时，玩家会在边缘稍候，不再让全服务器一起停顿。\n- 主世界、地狱、终界暂时开放到座标 10000 格。更远且从未有人到过的区域暂时封闭，已去过的区域不受影响。\n- 无人在线时会自动预先产生地图。\n\n## 语言\n- 补齐上述内容与地城学的简体中文。\n"
+      }
+    },
     {
       "title": "v3.3.8",
       "date": "2026-12-23",
@@ -4390,22 +4399,6 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.20.jar",
-      "sha1": "b63474c9edc93df787cefdc24fb83207d499bc92",
-      "size": 1665487,
-      "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-affixes-3.16.20.jar"
-      ]
-    },
-    {
-      "path": "mods/savaru-chat-0.5.2.jar",
-      "sha1": "b89f6f8076ca71ad317c015af77fab23a8677e92",
-      "size": 144087,
-      "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-chat-0.5.2.jar"
-      ]
-    },
-    {
       "path": "mods/savaru-damage-1.0.1.jar",
       "sha1": "95a0483d83ed8de8c01bf98ee61ed4d9dc15913d",
       "size": 26914,
@@ -4438,14 +4431,6 @@
       ]
     },
     {
-      "path": "mods/svr-keyhints-0.1.2.jar",
-      "sha1": "5be1c515e55579c85cd800e15b9e59f54cf1b44b",
-      "size": 32646,
-      "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/svr-keyhints-0.1.2.jar"
-      ]
-    },
-    {
       "path": "mods/svr-quests-0.7.15.jar",
       "sha1": "5c2aade5710f02c60c4dc8a6f64cf0003f813127",
       "size": 920326,
@@ -4454,27 +4439,51 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.16.jar",
-      "sha1": "49dff2b549d43589bb4b546a9050ee04558f1643",
-      "size": 395437,
+      "path": "mods/savaru-worldology-1.3.17.jar",
+      "sha1": "5295295ccabc4a77a8928f2129a5a9d6b96e1a93",
+      "size": 401142,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.8/savaru-worldology-1.3.16.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-worldology-1.3.17.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.19.jar",
-      "sha1": "e520a25a7fb1d4ca148c1bab6204a5eede81ce64",
-      "size": 580684,
+      "path": "mods/savaru-affixes-3.16.24.jar",
+      "sha1": "1fb34a571c628a1faf65ec77a95ff2939c56dfa6",
+      "size": 1672163,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.8/savaru-dungeonology-1.13.19.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-affixes-3.16.24.jar"
       ]
     },
     {
-      "path": "mods/savaru-trading-1.12.0.jar",
-      "sha1": "75ae43dea6a7be03b7413e025f0c6a98975661ae",
-      "size": 197828,
+      "path": "mods/savaru-dungeonology-1.13.20.jar",
+      "sha1": "40cbfcd8e2feae74e71da3d578920da19c152e87",
+      "size": 586591,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.8/savaru-trading-1.12.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-dungeonology-1.13.20.jar"
+      ]
+    },
+    {
+      "path": "mods/svr-keyhints-0.2.2.jar",
+      "sha1": "29deaf2d24a6ffc28b22b50d6bd870480724af57",
+      "size": 79529,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/svr-keyhints-0.2.2.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-chat-0.6.0.jar",
+      "sha1": "765e2040e5c85eb87caac1ddf54e0717809b0e6b",
+      "size": 153238,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-chat-0.6.0.jar"
+      ]
+    },
+    {
+      "path": "mods/savaru-trading-1.12.1.jar",
+      "sha1": "e141185d2788c46335efd092f82b54fe91d17606",
+      "size": 198561,
+      "urls": [
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-trading-1.12.1.jar"
       ]
     }
   ]
