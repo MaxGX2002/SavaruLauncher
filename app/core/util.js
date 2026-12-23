@@ -10,9 +10,14 @@ const UA = 'SavaruLauncher/' + require('../../package.json').version;
 
 // 12-23: mainland China often can't reach GitHub raw / Mojang / Fabric. Every URL gets a mirror tried after it:
 // jsDelivr for raw GitHub files, BMCLAPI for Mojang + Fabric, MCIM for mods (the same files; download() still checks sha1/size).
-// ponytail: GitHub release assets (launcher self-update, pre-approval pack zip) have no mirror; players there use the netdisk copy.
 const MIRRORS = [
   [/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.*)$/, 'https://cdn.jsdelivr.net/gh/$1/$2@$3/$4'],
+  // 0.8.8: cdn.jsdelivr.net is patchy in mainland China; fastly/gcore are jsDelivr's own hosts that answer there
+  [/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.*)$/, 'https://fastly.jsdelivr.net/gh/$1/$2@$3/$4'],
+  [/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.*)$/, 'https://gcore.jsdelivr.net/gh/$1/$2@$3/$4'],
+  // GitHub release assets (self-update zip, mods before CF approval) through gh-proxy; download() still checks sha1/size
+  [/^(https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\/.*)$/, 'https://gh-proxy.com/$1'],
+  [/^(https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\/.*)$/, 'https://ghproxy.net/$1'],
   [/^https:\/\/(?:piston-meta|piston-data|launchermeta|launcher)\.mojang\.com\//, 'https://bmclapi2.bangbang93.com/'],
   [/^https:\/\/resources\.download\.minecraft\.net\//, 'https://bmclapi2.bangbang93.com/assets/'],
   [/^https:\/\/libraries\.minecraft\.net\//, 'https://bmclapi2.bangbang93.com/maven/'],
