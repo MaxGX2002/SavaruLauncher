@@ -9,6 +9,7 @@ const ROOT = path.join(__dirname, '..');
 const DOCS = path.join(ROOT, 'docs');
 const SITE = 'https://maxgx2002.github.io/SavaruLauncher/';
 const FEED = 'https://raw.githubusercontent.com/MaxGX2002/SavaruLauncher/main/feed/launcher.json';
+const FEED_CN = 'https://fastly.jsdelivr.net/gh/MaxGX2002/SavaruLauncher@main/feed/launcher.json';
 const REL = JSON.parse(fs.readFileSync(path.join(ROOT, 'feed', 'launcher-release.json'), 'utf8'));
 const MB = Math.round(REL.download.size / 1048576);
 const LINKS = {
@@ -44,6 +45,8 @@ const S = {
   platform: ['Windows 64 位元', 'Windows 64 位', 'Windows 64-bit'],
   mirror: ['備用下載（Google 雲端硬碟）', '备用下载（Google 云端硬盘）', 'Mirror (Google Drive)'],
   allVersions: ['所有版本', '所有版本', 'All versions'],
+  // 12-23: mainland players can't reach GitHub release downloads; gh-proxy relays the same file
+  mirrorCn: ['中國大陸加速下載', '中国大陆加速下载', 'Mainland China mirror'],
   needs: [
     '需要擁有 Minecraft Java 版的 Microsoft 帳號，並安裝<a href="{mc}">官方 Minecraft Launcher</a>。',
     '需要拥有 Minecraft Java 版的 Microsoft 账号，并安装<a href="{mc}">官方 Minecraft Launcher</a>。',
@@ -160,7 +163,7 @@ ${serifCss ? `<link rel="preconnect" href="https://fonts.gstatic.com" crossorigi
       <span class="dl-title">${t('download')}</span>
       <span class="dl-meta"><span id="dl-ver">v${REL.version}</span> · ${t('platform')} · <span id="dl-size">${MB} MB</span></span>
     </a>
-    <p class="alt"><a href="${LINKS.drive}">${t('mirror')}</a><span aria-hidden="true">·</span><a href="${LINKS.releases}">${t('allVersions')}</a></p>
+    <p class="alt"><a id="dl-cn" href="https://gh-proxy.com/${REL.download.url}">${t('mirrorCn')}</a><span aria-hidden="true">·</span><a href="${LINKS.drive}">${t('mirror')}</a><span aria-hidden="true">·</span><a href="${LINKS.releases}">${t('allVersions')}</a></p>
     <p class="needs">${t('needs')}</p>
   </div>
   <div class="reel">
@@ -209,10 +212,12 @@ ${serifCss ? `<link rel="preconnect" href="https://fonts.gstatic.com" crossorigi
   <p class="legal">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.<br>${t('notOfficial')}</p>
 </footer>
 <script>
-fetch('${FEED}', { cache: 'no-store' }).then(r => r.json()).then(f => {
+// raw GitHub is blocked in mainland China; jsDelivr's fastly host answers there
+fetch('${FEED}', { cache: 'no-store' }).then(r => r.json()).catch(() => fetch('${FEED_CN}').then(r => r.json())).then(f => {
   const l = f.launcher, d = l && l.download;
   if (!d) return;
   document.getElementById('dl').href = d.url;
+  document.getElementById('dl-cn').href = 'https://gh-proxy.com/' + d.url;
   document.getElementById('dl-ver').textContent = 'v' + l.version;
   document.getElementById('dl-size').textContent = Math.round(d.size / 1048576) + ' MB';
 }).catch(() => {});
