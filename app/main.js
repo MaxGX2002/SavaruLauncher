@@ -8,10 +8,13 @@ const auth = require('./core/auth');
 const { ping } = require('./core/ping');
 const U = require('./core/util');
 const O = require('./core/options');
+const place = require('./core/place');
 const CONFIG = require('./config.json');
 
 // Game files live beside .minecraft, not in Electron's userData (which also holds browser caches).
-const BASE = process.env.SAVARU_HOME || path.join(app.getPath('appData'), '.savaru-iv');
+// HOME is the default folder; the player can move the data to another drive (settings page, see core/place.js).
+const HOME = process.env.SAVARU_HOME || path.join(app.getPath('appData'), '.savaru-iv');
+const { base: BASE, missing: BASE_MISSING } = place.locate(HOME);
 const FEED_URL = process.env.SAVARU_FEED || CONFIG.feedUrl;
 const CLIENT_ID = process.env.SAVARU_MSA_CLIENT_ID || CONFIG.msaClientId;
 // Dev runs only (npx electron .): a packaged build always requires a Microsoft sign-in.
@@ -156,6 +159,7 @@ function view() {
     account: acc ? { name: acc.name } : null,
     loginConfigured: !!CLIENT_ID || !!DEV_OFFLINE,
     settings: settings(), totalMemMb,
+    dataDir: BASE, dataMoved: BASE !== HOME,
     launcherVersion: app.getVersion(),
     mods: feed ? feed.files.filter(f => f.path.startsWith('mods/')).map(f => f.path.slice(5)) : [],
     launcherUpdate: feed?.launcher?.version && newer(feed.launcher.version, app.getVersion()) ? feed.launcher : null,
@@ -489,6 +493,20 @@ const handlers = {
   logs: () => logFiles(),
   'log-read': rel => logRead(String(rel)),
   'log-upload': rel => logUpload(String(rel)),
+  // Moves everything (game, saves, settings) to the picked folder, or back to the default one, then starts again from there.
+  'data-move': ({ home } = {}) => exclusive(async () => {
+    if (gameRunning()) throw new Error('game_running');
+    let picked = null;
+    if (!home) {
+      const dev = !app.isPackaged && process.env.SAVARU_DEV_PICK; // tests skip the dialog
+      const r = dev ? { filePaths: [dev] } : await dialog.showOpenDialog(win, { properties: ['openDirectory', 'createDirectory'] });
+      if (r.canceled || !r.filePaths[0]) return view();
+      picked = r.filePaths[0];
+    }
+    await place.move(HOME, BASE, picked, p => send('progress', { phase: 'move', ...p }));
+    app.relaunch();
+    app.exit();
+  }),
   'pick-java': async () => {
     const r = await dialog.showOpenDialog(win, { properties: ['openFile'], filters: [{ name: 'Java', extensions: ['exe'] }] });
     if (r.canceled || !r.filePaths[0]) return view();
@@ -531,8 +549,28 @@ for (const [ch, fn] of Object.entries(handlers)) {
   });
 }
 
+// The chosen folder is gone (drive not connected): wait for it, or go back to the default folder. Never installs anew by itself.
+function askMissing() {
+  const zh = systemLang() !== 'en', cn = systemLang() === 'zh-Hans';
+  while (!fs.existsSync(BASE)) {
+    const r = dialog.showMessageBoxSync({
+      type: 'warning', title: 'Savaru IV', cancelId: 2, noLink: true,
+      message: (cn ? '找不到游戏数据文件夹：' : zh ? '找不到遊戲資料夾：' : 'The game data folder is missing: ') + BASE,
+      detail: cn ? '如果它在外接硬盘上，请先接上再重试。' : zh ? '如果它在外接硬碟上，請先接上再重試。' : 'If it is on an external drive, connect the drive and try again.',
+      buttons: cn ? ['重试', '改用默认位置', '退出'] : zh ? ['重試', '改用預設位置', '離開'] : ['Try again', 'Use the default folder', 'Quit'],
+    });
+    if (r === 2) return app.exit();
+    if (r === 1) { place.forget(HOME); app.relaunch(); return app.exit(); }
+  }
+}
+
 app.whenReady().then(() => {
+  if (BASE_MISSING) { askMissing(); if (!fs.existsSync(BASE)) return; }
   feed = readJson(F.feed, null); // the last feed, so the server status can be asked before the network answers
+  // First start after a move: drop the old copy, and point the official launcher's profile at the new folder.
+  if (place.cleanup(HOME, BASE) && feed && settings().launcher !== 'direct' && game.isInstalled(BASE, feed, settings().instance).version) {
+    game.officialProfile(BASE, feed, MC_DIR, { ...launchOpts(settings()), icon: 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'img', 'profile-icon.png')).toString('base64') }).catch(() => {});
+  }
   win = new BrowserWindow({
     width: 1200, height: 720, minWidth: 1040, minHeight: 640,
     frame: false, backgroundColor: '#15120e', show: false,

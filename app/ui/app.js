@@ -37,6 +37,11 @@ const ERR = {
   bad_option: '這個設定值無法使用。',
   skin_size: '皮膚必須是 64×64 或 64×32 的 PNG 圖檔。',
   upload_failed: '上傳失敗，請稍後再試。',
+  place_inside: '不能搬到目前的遊戲資料夾裡面，請選其他位置。',
+  place_used: '這個位置已經有「Savaru IV」資料夾，而且裡面有檔案，請選其他位置。',
+  place_denied: '無法在這個位置寫入檔案，請選其他資料夾。',
+  place_full: '這個磁碟的空間不足，請選其他位置。',
+  place_failed: '搬移失敗，遊戲資料仍留在原本的位置。請再試一次。',
 };
 const errText = e => {
   const m = e?.message || String(e);
@@ -106,6 +111,7 @@ function render(v) {
   put($('#win-w'), v.settings.width || ''); put($('#win-h'), v.settings.height || '');
   $$('input[name="java"]').forEach(r => { r.checked = r.value === (v.settings.javaPath ? 'custom' : 'auto'); });
   $('#java-path').value = v.settings.javaPath;
+  $('#data-dir').value = v.dataDir; $('#data-home').hidden = !v.dataMoved;
   put($('#jvm-args'), v.settings.jvmArgs);
   $('#server-addr').placeholder = v.feed?.server?.address || '';
   put($('#server-addr'), v.settings.server);
@@ -510,6 +516,7 @@ api.on('progress', p => {
       setBar(pct);
       break;
     }
+    case 'move': { const pct = p.total ? (p.done / p.total) * 100 : 100; setStatus(t('搬移遊戲資料中 {pct}%', { pct: Math.floor(pct) }), t('{done} / {size}，請不要關閉啟動器', { done: mb(p.done), size: mb(p.total) })); setBar(pct); break; }
     case 'extract': setStatus(t('安裝模組包設定…')); setBar(100, 'indeterminate'); break;
     case 'launch': setStatus(t('啟動遊戲中…'), t('第一次啟動約需一到兩分鐘')); setBar(100, 'indeterminate'); break;
     case 'done': setBar(100); break;
@@ -613,6 +620,12 @@ $$('input[name="java"]').forEach(r => r.addEventListener('change', async e => {
   render(await api.call('pick-java'));
 }));
 $('#java-pick').addEventListener('click', async () => render(await api.call('pick-java')));
+const moveData = async c => {
+  if (phase || running) return;
+  try { const v = await api.call('data-move', c); if (v) render(v); } catch (e) { phase = null; failed(e); toast(errText(e), true); }
+};
+$('#data-move').addEventListener('click', () => moveData());
+$('#data-home').addEventListener('click', () => moveData({ home: true }));
 $('#jvm-args').addEventListener('change', e => setting({ jvmArgs: e.target.value }));
 $('#server-addr').addEventListener('change', e => setting({ server: e.target.value.trim() }, e.target));
 $('#auto-join').addEventListener('change', e => setting({ autoJoin: e.target.checked }));

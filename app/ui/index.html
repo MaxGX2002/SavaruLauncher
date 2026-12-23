@@ -231,6 +231,10 @@
         <label class="check"><input type="checkbox" id="auto-join"><span>開始遊戲後直接連線到伺服器</span></label>
         <p class="hint">直接連線只在「使用 Savaru 啟動器直接啟動」時有效；官方啟動器請在遊戲的多人遊戲清單選擇伺服器。</p>
       </details>
+      <details class="fold"><summary>遊戲資料位置</summary>
+        <div class="inst-row"><input class="text" id="data-dir" readonly aria-label="遊戲資料位置" data-no-t><button type="button" class="small" id="data-move">更改…</button><button type="button" class="small" id="data-home" hidden>移回預設位置</button></div>
+        <p class="hint">可以把遊戲、存檔和設定搬到其他磁碟，不需要重新下載。啟動器會在你選的位置建立「Savaru IV」資料夾，複製完成後自動重新啟動，並刪除原本位置的檔案。</p>
+      </details>
       <details class="fold"><summary>啟動</summary>
         <label class="check"><input type="checkbox" id="hide-on-launch"><span>遊戲開始後隱藏啟動器</span></label>
         <label class="check"><input type="checkbox" id="ui-sound"><span>介面音效</span></label>
