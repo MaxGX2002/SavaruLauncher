@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-23T21:32:57.357Z",
+  "generated": "2026-12-24T09:29:05.087Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.1",
+    "version": "v3.4.2",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.1/Savaru-IV-v3.4.1.zip",
-      "size": 13849671,
-      "sha1": "5f534bad1ad87df752c399483382a367ea798072"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/Savaru-IV-v3.4.2.zip",
+      "size": 13856629,
+      "sha1": "170d1ae533ebecde73672fe3a12cd19cb7b6abec"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.2",
+      "date": "2026-12-24",
+      "markdown": "# Savaru IV v3.4.2\n\n## New dungeon: Starfall Trail\n\n- A staged dungeon, open every day. The route is one line of three areas.\n- Each area has an objective: collect the star shards, or bring the whole party to the pillar of light. Then the light wall ahead opens.\n- The scenery is random each run: forest, ancient ruins, snowfield, cherry grove and swamp. One area is always the rope bridge canyon.\n- After the three areas, defeat the boss, The Nightsky Warden.\n- If you fall, you start again from the last light wall you opened.\n\n## New unique weapon: Night Sky Sword\n\n- The Nightsky Warden has a 0.05% chance to drop a Night Sky Shard. Use it at the Sacrifice Altar to summon the sword. The shard does not drop while a Night Sky Sword already exists on the server.\n- 67 attack damage, 3.1 attack speed, 4 range. At 500 or more attack damage, attack speed becomes 7.63.\n- Passive, Gigas Cedar: while held, it drains 2% attack damage per second from every enemy within 30 blocks, and each target gives you +3.5% attack damage. Targets without attack damage lose health instead. A target drained to zero loses another 80% defence. Above +50%, range becomes 7.\n- Active, Armament Full Control: takes 80% defence and 50% current health from every enemy within 50 blocks and heals you for 20% of maximum health. For 60 seconds each enemy gives +170% attack damage, up to 18763%. 120 second cooldown.\n- All four exclusive arts have a 2 second cooldown.\n\n## Improvements\n\n- Casting without enough mana now shows a message and no longer repeats the cast bar.\n- Item pictures in chat and Discord have four times the resolution, and no text is covered.\n- The website has a new gear codex with search, crafting materials and drop sources.\n\n## Fixes\n\n- Durability affixes now really raise the maximum durability, so the real value matches the number shown.\n- Gear with an Eternity gem no longer loses durability.\n- The Holy War boss no longer disappears after the start.\n- Inventory panels no longer cover text on small windows or large GUI scales.\n- Picking a class after a talent reset no longer unlocks the gear skills of other classes and every gear passive. You get the active skills of your own schools, and gear passives work while you hold or wear that gear.\n- Action bar text is no longer hidden behind the skill bar.\n- Player summons such as the Ancestral Totem, pets and tiny minions are no longer picked as world bosses or dungeon bosses.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.2\n\n## 新地城：星墜古道\n\n- 每天開放的流程型地城，路線是一條直線，共三個區域。\n- 每個區域都有目標：收集星之碎片，或全隊抵達光柱。完成後，前方的光牆才會打開。\n- 景觀每次隨機組合，包括森林、古代遺跡、雪地、櫻花林與沼澤，其中一區固定是吊橋峽谷。\n- 通過三個區域後，討伐首領「夜空守望者」。\n- 倒下後會從最近一道已打開的光牆重新開始。\n\n## 新獨一無二武器：夜空之劍\n\n- 擊敗夜空守望者有 0.05% 機率取得夜空碎片，再到獻祭祭壇召喚。伺服器上已有夜空之劍時不會掉落碎片。\n- 基礎數值：67 攻擊傷害、3.1 攻擊速度、4 攻擊範圍。攻擊傷害達 500 以上時，攻擊速度變為 7.63。\n- 被動「基家斯西達」：手持時每秒吸取半徑 30 格內每個敵人 2% 攻擊力，每個目標使自身攻擊傷害 +3.5%。目標沒有攻擊力時改為吸取生命。攻擊力被吸到 0% 的目標，防禦再降低 80%。加成超過 50% 時，攻擊範圍變為 7。\n- 主動「武裝完全支配術」：吸取半徑 50 格內所有敵人 80% 防禦與 50% 當前生命，回復自身 20% 最大生命；60 秒內每個敵人使攻擊傷害 +170%，最高 18763%。冷卻 120 秒。\n- 專屬四式的冷卻時間都是 2 秒。\n\n## 改善\n\n- 魔力不足時會顯示提示，不再重複讀條。\n- 聊天室與 Discord 的裝備圖片解析度提高為 4 倍，文字不再被遮住。\n- 官網新增裝備圖鑑，可以搜尋模組包內的裝備、合成材料與掉落來源。\n\n## 修正\n\n- 修正耐久度詞綴沒有真正提高裝備耐久上限的問題，實際耐久現在與顯示的數字相同。\n- 修正鑲嵌永恆寶石的裝備仍會消耗耐久的問題。\n- 修正聖戰之王開場後可能消失的問題。\n- 修正視窗較小或介面較大時，物品欄面板遮住文字的問題。\n- 修正重製天賦再選職業後，會取得其他職業的裝備技能，並自動套用全部裝備被動的問題。現在只會取得自己派系的主動技能，裝備被動需要手持或穿戴該裝備才會生效。\n- 修正動作列文字被技能列遮住的問題。\n- 修正先祖圖騰等召喚物、寵物與小型僕從會成為世界王或地城首領的問題。\n",
+        "zh-Hans": "# Savaru IV v3.4.2\n\n## 新地城：星坠古道\n\n- 每天开放的流程型地城，路线是一条直线，共三个区域。\n- 每个区域都有目标：收集星之碎片，或全队抵达光柱。完成后，前方的光墙才会打开。\n- 景观每次随机组合，包括森林、古代遗迹、雪地、樱花林与沼泽，其中一区固定是吊桥峡谷。\n- 通过三个区域后，讨伐首领「夜空守望者」。\n- 倒下后会从最近一道已打开的光墙重新开始。\n\n## 新独一无二武器：夜空之剑\n\n- 击败夜空守望者有 0.05% 机率取得夜空碎片，再到献祭祭坛召唤。服务器上已有夜空之剑时不会掉落碎片。\n- 基础数值：67 攻击伤害、3.1 攻击速度、4 攻击范围。攻击伤害达 500 以上时，攻击速度变为 7.63。\n- 被动「基家斯西达」：手持时每秒吸取半径 30 格内每个敌人 2% 攻击力，每个目标使自身攻击伤害 +3.5%。目标没有攻击力时改为吸取生命。攻击力被吸到 0% 的目标，防御再降低 80%。加成超过 50% 时，攻击范围变为 7。\n- 主动「武装完全支配术」：吸取半径 50 格内所有敌人 80% 防御与 50% 当前生命，回复自身 20% 最大生命；60 秒内每个敌人使攻击伤害 +170%，最高 18763%。冷却 120 秒。\n- 专属四式的冷却时间都是 2 秒。\n\n## 改善\n\n- 魔力不足时会显示提示，不再重复读条。\n- 聊天室与 Discord 的装备图片解析度提高为 4 倍，文字不再被遮住。\n- 官网新增装备图鉴，可以搜寻模组包内的装备、合成材料与掉落来源。\n\n## 修正\n\n- 修正耐久度词缀没有真正提高装备耐久上限的问题，实际耐久现在与显示的数字相同。\n- 修正镶嵌永恒宝石的装备仍会消耗耐久的问题。\n- 修正圣战之王开场后可能消失的问题。\n- 修正视窗较小或介面较大时，物品栏面板遮住文字的问题。\n- 修正重制天赋再选职业后，会取得其他职业的装备技能，并自动套用全部装备被动的问题。现在只会取得自己派系的主动技能，装备被动需要手持或穿戴该装备才会生效。\n- 修正动作列文字被技能列遮住的问题。\n- 修正先祖图腾等召唤物、宠物与小型仆从会成为世界王或地城首领的问题。\n"
+      }
+    },
     {
       "title": "v3.4.1",
       "date": "2026-12-24",
@@ -3382,11 +3391,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeon-hud-0.7.3.jar",
-      "sha1": "a08838167ffde0fc13f8568d131dc9580e249ea9",
-      "size": 143752,
+      "path": "mods/savaru-dungeon-hud-0.7.4.jar",
+      "sha1": "7503a6ddebe36dcb24340fd56b206fd9c84bdf87",
+      "size": 144073,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10188/747/savaru-dungeon-hud-0.7.3.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-dungeon-hud-0.7.4.jar"
       ]
     },
     {
@@ -3414,11 +3423,11 @@
       ]
     },
     {
-      "path": "mods/savaru-mana-fabric-1.21.1-1.5.5.jar",
-      "sha1": "172853e805adfce17e54f22b084b4f18477d95e0",
-      "size": 58812,
+      "path": "mods/savaru-mana-fabric-1.21.1-1.5.6.jar",
+      "sha1": "4934958ebe278f39850dc061fd523c995295fa1e",
+      "size": 60401,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10136/290/savaru-mana-fabric-1.21.1-1.5.5.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-mana-fabric-1.21.1-1.5.6.jar"
       ]
     },
     {
@@ -3742,11 +3751,11 @@
       ]
     },
     {
-      "path": "mods/svr-inventory-1.1.2.jar",
-      "sha1": "4713961be796acb28f714316e22b98409f90d137",
-      "size": 71626,
+      "path": "mods/svr-inventory-1.1.3.jar",
+      "sha1": "28d0ea785e4b390317422179b27f14447a3cc3ac",
+      "size": 74611,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/9960/838/svr-inventory-1.1.2.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/svr-inventory-1.1.3.jar"
       ]
     },
     {
@@ -3758,11 +3767,11 @@
       ]
     },
     {
-      "path": "mods/svr-tooltips-1.0.0.jar",
-      "sha1": "8670d1173de959be625f07d1a2971b6bfcb862e1",
-      "size": 38799,
+      "path": "mods/svr-tooltips-1.0.1.jar",
+      "sha1": "752d15fb9509c3530765d2dedb9e2e92e8cf296a",
+      "size": 41630,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/9629/88/svr-tooltips-1.0.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/svr-tooltips-1.0.1.jar"
       ]
     },
     {
@@ -4416,11 +4425,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.21.jar",
-      "sha1": "50602fa0130539e2c3ced9bb0b9669361fa88612",
-      "size": 515679,
+      "path": "mods/savaru-growthology-0.5.22.jar",
+      "sha1": "6cea1c517fd3a4fa72459314fbf4b9259582234e",
+      "size": 516441,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/savaru-growthology-0.5.21.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-growthology-0.5.22.jar"
       ]
     },
     {
@@ -4432,11 +4441,11 @@
       ]
     },
     {
-      "path": "mods/savaru-seasonology-0.2.6.jar",
-      "sha1": "35d2055ecea782da22dba8224dc38df24d9ff675",
-      "size": 150196,
+      "path": "mods/savaru-seasonology-0.2.7.jar",
+      "sha1": "d278e93291e2e0ca78361d4cb94fee83c7588587",
+      "size": 150210,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.1/savaru-seasonology-0.2.6.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-seasonology-0.2.7.jar"
       ]
     },
     {
@@ -4448,27 +4457,27 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.17.jar",
-      "sha1": "5295295ccabc4a77a8928f2129a5a9d6b96e1a93",
-      "size": 401142,
+      "path": "mods/savaru-worldology-1.3.18.jar",
+      "sha1": "8b25ebaf9a8b68f7bca3ac6740b27c62e0a96827",
+      "size": 401247,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-worldology-1.3.17.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-worldology-1.3.18.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.16.24.jar",
-      "sha1": "1fb34a571c628a1faf65ec77a95ff2939c56dfa6",
-      "size": 1672163,
+      "path": "mods/savaru-affixes-3.17.0.jar",
+      "sha1": "63f27b00782c7dea931fd73e5d09a26ee3a8a9b8",
+      "size": 1698426,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-affixes-3.16.24.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-affixes-3.17.0.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.13.20.jar",
-      "sha1": "40cbfcd8e2feae74e71da3d578920da19c152e87",
-      "size": 586591,
+      "path": "mods/savaru-dungeonology-1.14.0.jar",
+      "sha1": "d8702085c355f6c416c90d32f54ea55894dbf97b",
+      "size": 607549,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-dungeonology-1.13.20.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-dungeonology-1.14.0.jar"
       ]
     },
     {
@@ -4480,11 +4489,11 @@
       ]
     },
     {
-      "path": "mods/savaru-chat-0.6.0.jar",
-      "sha1": "765e2040e5c85eb87caac1ddf54e0717809b0e6b",
-      "size": 153238,
+      "path": "mods/savaru-chat-0.6.1.jar",
+      "sha1": "926db477812720a39e3cf3ef1bf85a003d09e887",
+      "size": 153285,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-chat-0.6.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-chat-0.6.1.jar"
       ]
     },
     {
