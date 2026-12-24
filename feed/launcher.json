@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-24T09:29:05.087Z",
+  "generated": "2026-12-24T19:44:20.134Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.2",
+    "version": "v3.4.3",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/Savaru-IV-v3.4.2.zip",
-      "size": 13856629,
-      "sha1": "170d1ae533ebecde73672fe3a12cd19cb7b6abec"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/Savaru-IV-v3.4.3.zip",
+      "size": 13834234,
+      "sha1": "e78dd3f8b83fddacc7bea128c482f621a8e15b4d"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.3",
+      "date": "2026-12-25",
+      "markdown": "# Savaru IV v3.4.3\n\n## Improvements\n\n- The marketplace has a new NPC Shops tab: buy from the combat and life shops at the same prices as the merchants in town.\n- New ore shop in the marketplace: ingots and gems, priced by rarity.\n- Recruit party members in chat with the new button in the party screen or /dg recruit [note]. Everyone gets a button to join. A call stays open for 5 minutes.\n- Planning a territory now shows a confirm button in chat, and a button for the border afterwards. The border is visible from farther away.\n- In dungeons, the Night Sky Shard and other unique materials only drop on Boss and Inferno.\n- The minimap and the full map now show your territories. Green: yours. Blue: ones you manage. Yellow: ones you may visit. The full map also shows the name and size.\n- A small plate above the mana orb now shows your experience level, the one enchanting and anvils use. The green line below it is the progress to the next level.\n- Kills in dungeons and in the Spiral Abyss give 170% of the experience they give outside, players of level 20 to 30 earn double, and killing monsters below your own level costs half as much experience as before (in dungeons at least 30% remains).\n- A player's class now shows above their name and on the scoreboard.\n- Frost Mage is stronger: Ice Lance, Blizzard, Frost Spikes, Frost Nova and Frost Ray hit harder.\n- The Frost Elemental now uses its summoner's spell power (x1.5) and frost power (x1.2). Its health and attack went up too.\n- Spiral Abyss and parties: members who pick the same floor meet in the same arena, whichever portal they use, and get a button in chat to join.\n- New Spiral Abyss quests: one guide and 4 title quests.\n\n## Fixes\n\n- Players are no longer pulled back over and over, and stuck, inside the Spiral Abyss because of the region level.\n- Lightning Mage gear is complete: lightning wands, lightning robes and the other lightning gear now belong to the class and are no longer cut to 20%.\n- Druid gear is complete: wands, druid armor and the shared staffs now belong to the class.\n- A portal you may not enter yet now names the rank and level it really needs. The Nether needs Survivor (level 51); the message wrongly said Adventurer (level 31).\n- Portals no longer turn players away when the world is set to free exploration.\n- Whispering Ice, Dreadwake and 19 Fantasy Weapons now have attack moves and work with combat styles.\n- Custom NPCs tools such as the NPC wand, and a few spawn eggs, no longer drop as equipment.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.3\n\n## 改善\n\n- 交易所新增「NPC 商店」分頁，可以直接購買戰鬥商店與生活商店的商品，價格和城裡的商人相同。\n- 交易所新增礦物商店，販售各種金屬錠與寶石，依稀有度定價。\n- 新增聊天招募：在隊伍畫面按「聊天招募」，或輸入 /dg recruit [說明]，所有人都會在聊天欄看到招募訊息，按「加入隊伍」就能入隊。招募維持 5 分鐘。\n- 小地圖與大地圖現在會顯示自己的領地範圍：綠色是自己的，藍色是擔任管理員的，黃色是受邀造訪的。大地圖上還會標示領地名稱與大小。\n- 規劃領地後，聊天欄會出現「確認領地」按鈕，並提醒確認前不受保護。確認後可以直接按「顯示邊界」。領地邊界從更遠的地方也看得到。\n- 夜空碎片與其他獨一無二素材，在地城中只有魔王與煉獄難度會掉落。\n- 魔力球上方新增經驗等級牌子，顯示附魔與鐵砧使用的經驗等級，下方綠線是距離下一級的進度。\n- 在地城與深境螺旋中擊殺怪物，獲得的經驗提高為主世界的 170%。\n- 20～30 等的玩家，擊殺與戰鬥獲得的經驗變為 2 倍。\n- 擊殺等級低於自己的怪物時，經驗的扣減幅度減半；在地城與深境螺旋中，最少可獲得原本的 30%，不會再歸零。\n- 玩家頭頂名稱上方與記分板現在會顯示職業。\n- 冰霜法師增強：寒冰之槍、暴風雪、寒霜尖刺、冰霜新星與冰霜射線傷害提高。\n- 冰霜元素現在會吃召喚者的法術強度與冰霜法術強度，威力為法術強度 ×1.5、冰霜法術強度 ×1.2，生命與攻擊力也一併提高。\n- 深境螺旋支援隊伍：隊友選同一層會進入同一間，不受使用的傳送門影響；隊友進入時，聊天欄會出現「一起進入」。\n- 新增深境螺旋教學任務與 4 個稱號任務：初探深境、螺旋行者、深淵征服者、無盡之人。\n\n## 修正\n\n- 修正在深境螺旋內因區域等級不足而被反覆拉回原位、無法離開的問題。\n- 修正閃電法師的職業裝備不完整的問題。閃電魔杖、閃電系法袍等裝備現在都屬於閃電法師，數值不再被降為 20%。\n- 修正德魯伊的職業裝備不完整的問題。魔杖、德魯伊護甲與各系通用法杖現在都屬於德魯伊。\n- 修正等級不足時，傳送門提示的所需階級錯誤的問題。地獄需要生存者（LV:51），先前誤顯示為冒險者（LV:31）。\n- 修正世界設為自由探索時，傳送門仍會擋下玩家的問題。\n- 修正低語寒冰、破曉之災與 19 把奇幻武器沒有攻擊招式、無法使用戰鬥風格的問題。\n- 修正 NPC 魔杖等自訂 NPC 工具，以及部分生怪蛋會被當成裝備掉落的問題。\n",
+        "zh-Hans": "# Savaru IV v3.4.3\n\n## 改善\n\n- 交易所新增「NPC 商店」分页，可以直接购买战斗商店与生活商店的商品，价格和城里的商人相同。\n- 交易所新增矿物商店，贩售各种金属锭与宝石，依稀有度定价。\n- 新增聊天招募：在队伍画面按「聊天招募」，或输入 /dg recruit [说明]，所有人都会在聊天栏看到招募讯息，按「加入队伍」就能入队。招募维持 5 分钟。\n- 小地图与大地图现在会显示自己的领地范围：绿色是自己的，蓝色是担任管理员的，黄色是受邀造访的。大地图上还会标示领地名称与大小。\n- 规划领地后，聊天栏会出现「确认领地」按钮，并提醒确认前不受保护。确认后可以直接按「显示边界」。领地边界从更远的地方也看得到。\n- 夜空碎片与其他独一无二素材，在地城中只有魔王与炼狱难度会掉落。\n- 魔力球上方新增经验等级牌子，显示附魔与铁砧使用的经验等级，下方绿线是距离下一级的进度。\n- 在地城与深境螺旋中击杀怪物，获得的经验提高为主世界的 170%。\n- 20～30 等的玩家，击杀与战斗获得的经验变为 2 倍。\n- 击杀等级低于自己的怪物时，经验的扣减幅度减半；在地城与深境螺旋中，最少可获得原本的 30%，不会再归零。\n- 玩家头顶名称上方与记分板现在会显示职业。\n- 冰霜法师增强：寒冰之枪、暴风雪、寒霜尖刺、冰霜新星与冰霜射线伤害提高。\n- 冰霜元素现在会吃召唤者的法术强度与冰霜法术强度，威力为法术强度 ×1.5、冰霜法术强度 ×1.2，生命与攻击力也一并提高。\n- 深境螺旋支援队伍：队友选同一层会进入同一间，不受使用的传送门影响；队友进入时，聊天栏会出现「一起进入」。\n- 新增深境螺旋教学任务与 4 个称号任务：初探深境、螺旋行者、深渊征服者、无尽之人。\n\n## 修正\n\n- 修正在深境螺旋内因区域等级不足而被反复拉回原位、无法离开的问题。\n- 修正闪电法师的职业装备不完整的问题。闪电魔杖、闪电系法袍等装备现在都属于闪电法师，数值不再被降为 20%。\n- 修正德鲁伊的职业装备不完整的问题。魔杖、德鲁伊护甲与各系通用法杖现在都属于德鲁伊。\n- 修正等级不足时，传送门提示的所需阶级错误的问题。地狱需要生存者（LV:51），先前误显示为冒险者（LV:31）。\n- 修正世界设为自由探索时，传送门仍会挡下玩家的问题。\n- 修正低语寒冰、破晓之灾与 19 把奇幻武器没有攻击招式、无法使用战斗风格的问题。\n- 修正 NPC 魔杖等自订 NPC 工具，以及部分生怪蛋会被当成装备掉落的问题。\n"
+      }
+    },
     {
       "title": "v3.4.2",
       "date": "2026-12-24",
@@ -3391,11 +3400,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeon-hud-0.7.4.jar",
-      "sha1": "7503a6ddebe36dcb24340fd56b206fd9c84bdf87",
-      "size": 144073,
+      "path": "mods/savaru-dungeon-hud-0.7.5.jar",
+      "sha1": "fa81d055e7004d32130afb92e97537db8f72cf0f",
+      "size": 144614,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-dungeon-hud-0.7.4.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-dungeon-hud-0.7.5.jar"
       ]
     },
     {
@@ -4457,27 +4466,27 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.18.jar",
-      "sha1": "8b25ebaf9a8b68f7bca3ac6740b27c62e0a96827",
-      "size": 401247,
+      "path": "mods/savaru-worldology-1.3.19.jar",
+      "sha1": "b88231fc38610e6f906d19e09ce87976fe36dd72",
+      "size": 413692,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-worldology-1.3.18.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-worldology-1.3.19.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.17.0.jar",
-      "sha1": "63f27b00782c7dea931fd73e5d09a26ee3a8a9b8",
-      "size": 1698426,
+      "path": "mods/savaru-affixes-3.17.1.jar",
+      "sha1": "7e159408d192213353cf39a401f433895eafd123",
+      "size": 1698759,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-affixes-3.17.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-affixes-3.17.1.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.14.0.jar",
-      "sha1": "d8702085c355f6c416c90d32f54ea55894dbf97b",
-      "size": 607549,
+      "path": "mods/savaru-dungeonology-1.14.1.jar",
+      "sha1": "a2db223ff0dc13ba5ca937c1cb140a99db475200",
+      "size": 622836,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-dungeonology-1.14.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-dungeonology-1.14.1.jar"
       ]
     },
     {
@@ -4497,11 +4506,11 @@
       ]
     },
     {
-      "path": "mods/savaru-trading-1.12.1.jar",
-      "sha1": "e141185d2788c46335efd092f82b54fe91d17606",
-      "size": 198561,
+      "path": "mods/savaru-trading-1.13.0.jar",
+      "sha1": "6942c58a5df8d957c8dfde57ac43e5925e1dfbe1",
+      "size": 200812,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/savaru-trading-1.12.1.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-trading-1.13.0.jar"
       ]
     }
   ]
