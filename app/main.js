@@ -80,7 +80,8 @@ async function loadFeed() {
   try {
     if (!FEED_URL) throw new Error('no feed url');
     // The query string skips GitHub's 5-minute raw cache, so a pushed update shows up at once.
-    feed = await U.fetchJson(/^https?:/.test(FEED_URL) ? `${FEED_URL}?t=${Date.now()}` : FEED_URL);
+    const got = await U.fetchNewest(/^https?:/.test(FEED_URL) ? `${FEED_URL}?t=${Date.now()}` : FEED_URL), saved = readJson(F.feed, null);
+    feed = /^https?:/.test(FEED_URL) && saved?.generated > got.generated ? saved : got; // never back to an older mirror copy
     writeJson(F.feed, feed);
     feedOnline = true;
     startSelfUpdate();

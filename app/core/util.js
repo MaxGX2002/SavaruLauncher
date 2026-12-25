@@ -53,6 +53,24 @@ async function fetchJson(src) {
   throw last;
 }
 
+// The feed changes in place, and jsDelivr can keep serving a copy that is hours old (gcore ignores its own purge).
+// When GitHub does not answer, ask every mirror at once and take the newest answer instead of the first one.
+async function fetchNewest(src) {
+  if (!/^https?:/i.test(src)) return fetchJson(src);
+  const get = async (url, ms) => {
+    const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(ms) });
+    if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
+    return res.json();
+  };
+  try { return await get(src, 8000); } catch (e) {
+    const raw = src.replace(/\?t=\d+$/, '');
+    const urls = [...withMirrors(src).slice(1), 'https://gh-proxy.com/' + raw, 'https://ghproxy.net/' + raw];
+    const got = (await Promise.allSettled(urls.map(u => get(u, 20000)))).filter(r => r.status === 'fulfilled' && r.value?.pack).map(r => r.value);
+    if (!got.length) throw e;
+    return got.reduce((a, b) => (b.generated || '') > (a.generated || '') ? b : a);
+  }
+}
+
 // Fetch a JSON and keep a copy, so a later launch works offline from the copy.
 async function cachedJson(url, file) {
   try {
@@ -178,4 +196,4 @@ function safeJoin(root, rel) {
   return out;
 }
 
-module.exports = { UA, fetchJson, cachedJson, sha1File, sha1, download, pool, unzip, zipPick, safeJoin };
+module.exports = { UA, fetchJson, fetchNewest, cachedJson, sha1File, sha1, download, pool, unzip, zipPick, safeJoin };
