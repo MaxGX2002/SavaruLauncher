@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-24T21:15:07.826Z",
+  "generated": "2026-12-25T03:36:23.602Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.3",
+    "version": "v3.4.4",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/Savaru-IV-v3.4.3-rose.zip",
-      "size": 13836697,
-      "sha1": "240582a458e01c21bc048b0c04e81317dea65b87"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/Savaru-IV-v3.4.4.zip",
+      "size": 13836955,
+      "sha1": "2b70814b8b05b78fa14786eeb8fbadf2288ae026"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.4",
+      "date": "2026-12-26",
+      "markdown": "# Savaru IV v3.4.4\n\n## Improvements\n\n- The Spell Haste affix is gone, since spells no longer have a cast time to shorten. Gear that had it now has the same amount as Spell Cooldown. Gear that had both adds them together, and the converted part is not held to the usual Spell Cooldown cap.\n- Unique weapons and the materials they are made from now show who holds the weapon, also in JEI.\n- When somebody already holds a unique weapon, the Sacrifice Altar refuses the ritual, names the holder and keeps your materials.\n- Rose Cleave now also adds your weapon damage.\n- Blue Rose Sword: the backlash of Memory Release now stops at 70% of your maximum health.\n\n## Fixes\n\n- Elite mobs and world bosses no longer drop unique weapons that vanished as soon as you picked them up.\n- The Ghast Hive and similar dungeons no longer start you inside rock.\n- A two-handed weapon in a belt slot now hides the off hand.\n- The server no longer gets stuck now and then while saving at shutdown.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.4\n\n## 改善\n\n- 移除「法術急速」詞綴：技能改為瞬發後，急速不再有施放時間可以縮短。原本有法術急速的裝備，會以相同數值轉為「法術冷卻」；已經有法術冷卻的裝備，兩個數值會相加，而且轉換來的部分不受原本的冷卻上限限制。\n- 獨一無二武器與製作它們的素材，現在會顯示「目前由誰持有」，在 JEI 也看得到。\n- 獨一無二武器已經有人持有時，獻祭壇會直接拒絕儀式並告訴你持有者是誰，素材不會被消耗。\n- 薔薇橫掃現在會額外加上武器傷害。\n- 藍薔薇之劍：記憶解放術的反噬上限改為自身最大生命的 70%。\n\n## 修正\n\n- 修正菁英怪與世界王會掉落獨一無二武器，撿起後立刻消失的問題。\n- 修正惡魂巢穴等地城，進入時會卡在岩壁裡無法移動的問題。\n- 修正雙手武器放在腰帶欄使用時，副手仍然有作用的問題。\n- 修正伺服器關閉時偶爾卡在存檔階段的問題。\n",
+        "zh-Hans": "# Savaru IV v3.4.4\n\n## 改善\n\n- 移除「法术急速」词缀：技能改为瞬发后，急速不再有施放时间可以缩短。原本有法术急速的装备，会以相同数值转为「法术冷却」；已经有法术冷却的装备，两个数值会相加，而且转换来的部分不受原本的冷却上限限制。\n- 独一无二武器与制作它们的素材，现在会显示「目前由谁持有」，在 JEI 也看得到。\n- 独一无二武器已经有人持有时，献祭坛会直接拒绝仪式并告诉你持有者是谁，素材不会被消耗。\n- 蔷薇横扫现在会额外加上武器伤害。\n- 蓝蔷薇之剑：记忆解放术的反噬上限改为自身最大生命的 70%。\n\n## 修正\n\n- 修正菁英怪与世界王会掉落独一无二武器，捡起后立刻消失的问题。\n- 修正恶魂巢穴等地城，进入时会卡在岩壁里无法移动的问题。\n- 修正双手武器放在腰带栏使用时，副手仍然有作用的问题。\n- 修正服务器关闭时偶尔卡在存档阶段的问题。\n"
+      }
+    },
     {
       "title": "v3.4.3",
       "date": "2026-12-25 ",
@@ -3760,11 +3769,11 @@
       ]
     },
     {
-      "path": "mods/svr-inventory-1.1.4.jar",
-      "sha1": "7fc3e8cf20f0fdab7e93499a2f66232e3ed716bf",
-      "size": 78960,
+      "path": "mods/svr-inventory-1.1.5.jar",
+      "sha1": "649c658514055ce272d70d70c71f3da868164fe1",
+      "size": 81047,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/svr-inventory-1.1.4.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/svr-inventory-1.1.5.jar"
       ]
     },
     {
@@ -4450,11 +4459,11 @@
       ]
     },
     {
-      "path": "mods/savaru-seasonology-0.2.7.jar",
-      "sha1": "d278e93291e2e0ca78361d4cb94fee83c7588587",
-      "size": 150210,
+      "path": "mods/savaru-seasonology-0.2.8.jar",
+      "sha1": "39488a6e1aff2fef6566c1355c7c3ed344890b1c",
+      "size": 150228,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-seasonology-0.2.7.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/savaru-seasonology-0.2.8.jar"
       ]
     },
     {
@@ -4466,27 +4475,27 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.19.jar",
-      "sha1": "b88231fc38610e6f906d19e09ce87976fe36dd72",
-      "size": 413692,
+      "path": "mods/savaru-worldology-1.3.20.jar",
+      "sha1": "6373fde051c27c851731f7f60b82f3f3ba834805",
+      "size": 413916,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-worldology-1.3.19.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/savaru-worldology-1.3.20.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.0.jar",
-      "sha1": "29040c14aa5e6df4f77bdaf410e8e83ddd8185ec",
-      "size": 1735899,
+      "path": "mods/savaru-affixes-3.18.1.jar",
+      "sha1": "a021cb5d2e15ed0eb26df8b2c2e950e3f8cbe407",
+      "size": 1742300,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-affixes-3.18.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/savaru-affixes-3.18.1.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.0.jar",
-      "sha1": "06704b30fddb541089be9dd13b7c555e627e2819",
-      "size": 631975,
+      "path": "mods/savaru-dungeonology-1.15.1.jar",
+      "sha1": "4ec64e17856ad60d42810bd0b1077bd76f4ba571",
+      "size": 632890,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-dungeonology-1.15.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/savaru-dungeonology-1.15.1.jar"
       ]
     },
     {
