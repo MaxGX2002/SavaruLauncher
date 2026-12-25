@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-25T03:36:23.602Z",
+  "generated": "2026-12-25T07:53:26.475Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.4",
+    "version": "v3.4.5",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/Savaru-IV-v3.4.4.zip",
-      "size": 13836955,
-      "sha1": "2b70814b8b05b78fa14786eeb8fbadf2288ae026"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.5/Savaru-IV-v3.4.5.zip",
+      "size": 13896131,
+      "sha1": "8ed1ff72ce6b6e7d56f55b82ff872d481654033f"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.5",
+      "date": "2026-12-25",
+      "markdown": "# Savaru IV v3.4.5\n\n## Improvements\n\n- The three skill pages (Class Skills, Weapon Skills, Druids Skills) are closed and moved into Skill Transformation in Growthology. Each skill lists its own upgrades, class passives fit on any skill of that class, and weapon skills can be transformed while you hold the weapon. One per skill, 25 skill points, refunded when removed. Earlier picks on the pages are cleared, and the old key opens Skill Transformation. The small 1% attribute and weapon mastery bonuses are gone.\n- All mage class skills deal more damage: at least 1.5 times as before, with the other mages brought close to the Fire Mage. Water, Earth, Air and Battlemages gain the most.\n- Mage ultimates hit much harder. They cost 25 talent points instead of 50, and the difference is refunded automatically.\n- Mage skill cooldowns are 30% shorter.\n- Mages can move freely while casting. Channelled skills take about half as long with the same number of hits and the same total damage.\n- Mage skills have aim assist: when nothing is under the crosshair, the enemy closest to it (within 15 degrees) is picked. Narrow cones are wider.\n- Mage skill descriptions show their spell power ratio.\n- Mana, mana cost and mana regeneration affixes roll about a third as often, and Spell Cooldown about twice as often. Existing gear is unchanged.\n- Mage basic attacks (staff bolts, melee swings and spell weapon passives) deal 5% of what they did. Players who have not learned a mage skill yet are not affected, and Lightning Bolt counts as a Lightning Mage skill.\n- Frost Elemental, Fire Hydra and Storm Elemental now get their health and attack from Spell Power × their own school's power, so both bonuses count.\n- Growthology has new basic points for Lightning, Water, Earth and Air Power.\n- The novice wand now works for mages of every school.\n- Lightning gear counts as Elemental Wizard gear in dungeon drops.\n- Every bow skill now uses exactly 1 arrow per cast.\n- Passives on spell weapons are weaker: Arcane, Flame and Frost Burst 2.1 → 1.2, Spellstrike 0.4 → 0.25, Greater Spellstrike 1 → 0.6.\n- The countdown before entering a dungeon is 5 seconds instead of 10.\n- Dungeon clear rewards now follow your auto sell settings. Wished items are never sold.\n- Every bow and crossbow now has Infinity built in: normal shots need no arrow and use none. Tipped and spectral arrows are still used up.\n- Arrows are now for skills only, and their tooltip says so.\n- When the server is overloaded it shortens its simulation distance and slows natural mob spawning by itself, then goes back. Dungeon monsters are not affected.\n- The Reserve affix is now a chance for a skill to not consume an arrow.\n\n## Fixes\n\n- The Homing transformation did almost nothing for fast projectiles such as the Lightning Mage's, so you still had to aim. Projectiles now fly straight at the nearest enemy in sight within 24 blocks.\n- Large elite monsters in dungeons no longer appear inside walls and drop below the floor.\n- The Spider Queen no longer gets stuck in a wall.\n- A Crevice no longer gets stuck short of its kill goal, without the Golden Divine Pig, when a monster vanishes.\n- Unique weapons such as Noname and the White Dragon Scythe no longer cost the server time every tick.\n- The bolts of the Fire Hydra, the Frost Elemental and Arcane Barrage no longer deal a fraction of their damage; they use the summoner's full spell power.\n- Your own summons are no longer killed by your spells.\n- Water, Earth and Air Mage and Druid skills used up runes instead of mana.\n- Some bows could not shoot without arrows, or left arrows that could be picked up.\n- A transferred Overflow affix showed \"+1.00\". It now shows its real rate, which transferring never changed.\n- On some Intel graphics the game crashed when a quest mark over an NPC came into view.\n- For some players, an item shown in chat only appeared as a plain card on Discord instead of the full item picture.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.5\n\n## 改善\n\n- 三個技能頁面（Class Skills、Weapon Skills、Druids Skills）已關閉，內容移到成長學的「技能幻化」：每個技能的強化直接列在該技能下方，職業被動可以裝在該職業的任一技能上，手持武器時也能幻化該武器帶有的技能。每個技能選一種，花費 25 技能點，移除會退還。原本頁面上的選擇會被清空，按原本的按鍵會直接開啟「技能幻化」。1% 屬性與武器專精的小加成不再提供。\n- 所有法師職業的技能傷害提高：至少為原本的 1.5 倍，並以火焰法師為準，把其他法師拉到相近的水準。水元素、大地、風暴與戰鬥法師提升最多。\n- 法師大招的傷害大幅提高；學習費用由 50 點天賦降為 25 點，已經學會的玩家會自動退還差額。\n- 法師技能的冷卻時間縮短 30%。\n- 法師施放技能時不再減速或定身，可以自由移動。引導技能的時間縮短約一半，命中次數與總傷害不變。\n- 法師技能新增瞄準輔助：準星沒有對準時，會自動選取準星附近（15 度內）最近的敵人；較窄的錐形技能也放寬範圍。\n- 法師技能說明新增「法強倍率」。\n- 詞綴中魔力上限、魔力消耗與魔力回復類的出現機率降為約三分之一，法術冷卻的出現機率提高約一倍。已經擁有的裝備不受影響。\n- 法師的普通攻擊（法杖彈、近戰揮砍與法術武器被動）降為原本的 5%。尚未學習任何法師技能的玩家不受影響。「閃電」屬於雷電法師的技能，不受影響。\n- 冰霜元素、火焰九頭蛇與風暴元素的生命與攻擊力現在取決於「法術強度 × 該屬性法術強度」，兩種加成都會生效。\n- 成長學基礎加點新增雷電、水元素、大地與風四種法術強度。\n- 新手魔杖現在對所有屬性的法師都有效。\n- 雷電裝備在地城掉落中歸類為元素法師裝備。\n- 所有弓箭技能每次施放固定只消耗 1 支箭矢。\n- 法術武器的被動係數下調：奧術、火焰、冰霜爆發 2.1 → 1.2；法術打擊 0.4 → 0.25；高等法術打擊 1 → 0.6。\n- 進入地城前的倒數由 10 秒縮短為 5 秒。\n- 地城通關獎勵現在會依照「自動販賣設定」直接賣出。許願券指定的裝備不會被賣出。\n- 所有弓與弩現在自帶無限：普通射擊不需要箭矢，也不會消耗箭矢。藥水箭與光靈箭仍會照常消耗。\n- 箭矢現在只有技能需要，物品說明會標註「技能需要」。\n- 伺服器負載過高時，會自動縮小運算距離並放慢野外怪物的自然生成，負載下降後自動恢復。地城怪物不受影響。\n- 「儲備」詞綴改為：技能有機率不消耗箭矢。\n\n## 修正\n\n- 修正「追蹤」幻化對閃電法師等高速投射物幾乎沒有效果、仍需要自己瞄準的問題。現在投射物會直接飛向 24 格內看得到的最近敵人。\n- 修正地城中的大型菁英怪會生成在牆壁裡，然後掉到地板下的問題。\n- 修正蜘蛛洞穴的蜘蛛女王卡在牆裡無法移動的問題。\n- 修正夾縫有怪物消失後擊殺數無法湊滿，金神豬不會出現的問題。\n- 修正「無名」與「白龍骨爪鐮刀」等獨一無二武器持續佔用伺服器效能的問題。\n- 修正火焰九頭蛇、冰霜元素與奧秘彈幕射出的飛彈傷害過低的問題，現在會依召喚者的法術強度計算完整傷害。\n- 修正自己的召喚物會被自己的法術打死的問題。\n- 修正水元素法師、大地法師、風暴法師與德魯伊的技能沒有使用魔力、仍要消耗符文的問題。\n- 修正部分弓在沒有箭矢時無法射擊，或射出的箭矢可以撿回的問題。\n- 修正轉移後的溢流詞綴顯示為「+1.00」的問題，現在會顯示實際的轉換比例。轉換比例本身在轉移前後相同。\n- 修正使用 Intel 內建顯示卡時，看到任務標記會導致遊戲崩潰的問題。\n- 修正部分玩家在聊天室展示裝備時，Discord 只顯示簡易卡片、沒有完整裝備說明圖的問題。\n",
+        "zh-Hans": "# Savaru IV v3.4.5\n\n## 改善\n\n- 三个技能页面（Class Skills、Weapon Skills、Druids Skills）已关闭，内容移到成长学的「技能幻化」：每个技能的强化直接列在该技能下方，职业被动可以装在该职业的任一技能上，手持武器时也能幻化该武器带有的技能。每个技能选一种，花费 25 技能点，移除会退还。原本页面上的选择会被清空，按原本的按键会直接打开「技能幻化」。1% 属性与武器专精的小加成不再提供。\n- 所有法师职业的技能伤害提高：至少为原本的 1.5 倍，并以火焰法师为准，把其他法师拉到相近的水准。水元素、大地、风暴与战斗法师提升最多。\n- 法师大招的伤害大幅提高；学习费用由 50 点天赋降为 25 点，已经学会的玩家会自动退还差额。\n- 法师技能的冷却时间缩短 30%。\n- 法师施放技能时不再减速或定身，可以自由移动。引导技能的时间缩短约一半，命中次数与总伤害不变。\n- 法师技能添加瞄准辅助：准星没有对准时，会自动选取准星附近（15 度内）最近的敌人；较窄的锥形技能也放宽范围。\n- 法师技能说明添加「法强倍率」。\n- 词缀中魔力上限、魔力消耗与魔力回复类的出现概率降为约三分之一，法术冷却的出现概率提高约一倍。已经拥有的装备不受影响。\n- 法师的普通攻击（法杖弹、近战挥砍与法术武器被动）降为原本的 5%。尚未学习任何法师技能的玩家不受影响。「闪电」属于雷电法师的技能，不受影响。\n- 冰霜元素、火焰九头蛇与风暴元素的生命与攻击力现在取决于「法术强度 × 该属性法术强度」，两种加成都会生效。\n- 成长学基础加点添加雷电、水元素、大地与风四种法术强度。\n- 新手魔杖现在对所有属性的法师都有效。\n- 雷电装备在地城掉落中归类为元素法师装备。\n- 所有弓箭技能每次施放固定只消耗 1 支箭矢。\n- 法术武器的被动系数下调：奥术、火焰、冰霜爆发 2.1 → 1.2；法术打击 0.4 → 0.25；高等法术打击 1 → 0.6。\n- 进入地城前的倒数由 10 秒缩短为 5 秒。\n- 地城通关奖励现在会依照「自动贩卖设置」直接卖出。许愿券指定的装备不会被卖出。\n- 所有弓与弩现在自带无限：普通射击不需要箭矢，也不会消耗箭矢。药水箭与光灵箭仍会照常消耗。\n- 箭矢现在只有技能需要，物品说明会标注「技能需要」。\n- 服务器负载过高时，会自动缩小运算距离并放慢野外怪物的自然生成，负载下降后自动恢复。地城怪物不受影响。\n- 「储备」词缀改为：技能有概率不消耗箭矢。\n\n## 修正\n\n- 修正「追踪」幻化对闪电法师等高速投射物几乎没有效果、仍需要自己瞄准的问题。现在投射物会直接飞向 24 格内看得到的最近敌人。\n- 修正地城中的大型菁英怪会生成在墙壁里，然后掉到地板下的问题。\n- 修正蜘蛛洞穴的蜘蛛女王卡在墙里无法移动的问题。\n- 修正夹缝有怪物消失后击杀数无法凑满，金神猪不会出现的问题。\n- 修正「无名」与「白龙骨爪镰刀」等独一无二武器持续占用服务器性能的问题。\n- 修正火焰九头蛇、冰霜元素与奥秘弹幕射出的飞弹伤害过低的问题，现在会依召唤者的法术强度计算完整伤害。\n- 修正自己的召唤物会被自己的法术打死的问题。\n- 修正水元素法师、大地法师、风暴法师与德鲁伊的技能没有使用魔力、仍要消耗符文的问题。\n- 修正部分弓在没有箭矢时无法射击，或射出的箭矢可以捡回的问题。\n- 修正转移后的溢流词缀显示为「+1.00」的问题，现在会显示实际的转换比例。转换比例本身在转移前后相同。\n- 修正使用 Intel 内置显卡时，看到任务标记会导致游戏崩溃的问题。\n- 修正部分玩家在聊天室展示装备时，Discord 只显示简易卡片、没有完整装备说明图的问题。\n"
+      }
+    },
     {
       "title": "v3.4.4",
       "date": "2026-12-26",
@@ -4443,11 +4452,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.23.jar",
-      "sha1": "7237deee4966b85fdc990d335fcc3964e59c51b4",
-      "size": 518412,
+      "path": "mods/savaru-growthology-0.5.24.jar",
+      "sha1": "e828ecfd8af618d5c363c656243c7d9fff21a6ee",
+      "size": 541861,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-growthology-0.5.23.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.5/savaru-growthology-0.5.24.jar"
       ]
     },
     {
@@ -4467,11 +4476,11 @@
       ]
     },
     {
-      "path": "mods/svr-quests-0.7.15.jar",
-      "sha1": "5c2aade5710f02c60c4dc8a6f64cf0003f813127",
-      "size": 920326,
+      "path": "mods/svr-quests-0.7.16.jar",
+      "sha1": "fb3ed31f4af7f9e3e08376320fc0ac290018b6f2",
+      "size": 920667,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.3.7/svr-quests-0.7.15.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.5/svr-quests-0.7.16.jar"
       ]
     },
     {
@@ -4483,19 +4492,19 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.1.jar",
-      "sha1": "a021cb5d2e15ed0eb26df8b2c2e950e3f8cbe407",
-      "size": 1742300,
+      "path": "mods/savaru-affixes-3.18.2.jar",
+      "sha1": "6917acc30778cf13e222b1d3b267ec2ce3947b89",
+      "size": 1747890,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/savaru-affixes-3.18.1.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.5/savaru-affixes-3.18.2.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.1.jar",
-      "sha1": "4ec64e17856ad60d42810bd0b1077bd76f4ba571",
-      "size": 632890,
+      "path": "mods/savaru-dungeonology-1.15.2.jar",
+      "sha1": "629cfb8191fe45b5b98cd132231e74e53e1bba04",
+      "size": 635388,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/savaru-dungeonology-1.15.1.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.5/savaru-dungeonology-1.15.2.jar"
       ]
     },
     {
@@ -4507,11 +4516,11 @@
       ]
     },
     {
-      "path": "mods/savaru-chat-0.6.1.jar",
-      "sha1": "926db477812720a39e3cf3ef1bf85a003d09e887",
-      "size": 153285,
+      "path": "mods/savaru-chat-0.6.2.jar",
+      "sha1": "02ecddc938e70324a32f0c5b51f27641bacfce03",
+      "size": 153609,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-chat-0.6.1.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.5/savaru-chat-0.6.2.jar"
       ]
     },
     {
