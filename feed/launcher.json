@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-25T09:03:29.445Z",
+  "generated": "2026-12-25T11:32:09.648Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
@@ -38,7 +38,7 @@
     },
     {
       "title": "v3.4.4",
-      "date": "2026-12-26",
+      "date": "2026-12-25",
       "markdown": "# Savaru IV v3.4.4\n\n## Improvements\n\n- The Spell Haste affix is gone, since spells no longer have a cast time to shorten. Gear that had it now has the same amount as Spell Cooldown. Gear that had both adds them together, and the converted part is not held to the usual Spell Cooldown cap.\n- Unique weapons and the materials they are made from now show who holds the weapon, also in JEI.\n- When somebody already holds a unique weapon, the Sacrifice Altar refuses the ritual, names the holder and keeps your materials.\n- Rose Cleave now also adds your weapon damage.\n- Blue Rose Sword: the backlash of Memory Release now stops at 70% of your maximum health.\n\n## Fixes\n\n- Elite mobs and world bosses no longer drop unique weapons that vanished as soon as you picked them up.\n- The Ghast Hive and similar dungeons no longer start you inside rock.\n- A two-handed weapon in a belt slot now hides the off hand.\n- The server no longer gets stuck now and then while saving at shutdown.\n",
       "i18n": {
         "zh-Hant": "# Savaru IV v3.4.4\n\n## 改善\n\n- 移除「法術急速」詞綴：技能改為瞬發後，急速不再有施放時間可以縮短。原本有法術急速的裝備，會以相同數值轉為「法術冷卻」；已經有法術冷卻的裝備，兩個數值會相加，而且轉換來的部分不受原本的冷卻上限限制。\n- 獨一無二武器與製作它們的素材，現在會顯示「目前由誰持有」，在 JEI 也看得到。\n- 獨一無二武器已經有人持有時，獻祭壇會直接拒絕儀式並告訴你持有者是誰，素材不會被消耗。\n- 薔薇橫掃現在會額外加上武器傷害。\n- 藍薔薇之劍：記憶解放術的反噬上限改為自身最大生命的 70%。\n\n## 修正\n\n- 修正菁英怪與世界王會掉落獨一無二武器，撿起後立刻消失的問題。\n- 修正惡魂巢穴等地城，進入時會卡在岩壁裡無法移動的問題。\n- 修正雙手武器放在腰帶欄使用時，副手仍然有作用的問題。\n- 修正伺服器關閉時偶爾卡在存檔階段的問題。\n",
