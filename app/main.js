@@ -217,7 +217,7 @@ async function autoUpdate() {
 // the page hears about any change at once, and auto-update / self-update start from here.
 async function poll() {
   if (busy) return;
-  const key = () => JSON.stringify([feed?.pack?.version, feed?.launcher?.version, feed?.server, feed?.news?.[0]?.date]);
+  const key = () => JSON.stringify([feed?.pack?.version, feed?.launcher?.version, feed?.server, feed?.news?.[0]]);
   const was = key();
   await loadFeed();
   if (key() !== was) send('feed', view());

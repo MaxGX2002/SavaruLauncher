@@ -201,7 +201,7 @@ function md(src) {
 let newsKey = '', NEWS = [];
 const series = title => { const m = /^v?(\d+\.\d+)/.exec(title || ''); return m ? m[1] + (/_b/.test(title) ? ' ' + t('測試版') : '') : t('其他'); };
 function renderNews(news) {
-  const key = LANG + '|' + news.map(n => n.title + n.date).join();
+  const key = LANG + '|' + news.map(n => n.title + n.date + (n.markdown || '').length).join();
   if (key === newsKey) return;
   newsKey = key; NEWS = news;
   if (!news.length) { $('#news').innerHTML = `<p>${t('目前沒有更新日誌。')}</p>`; return; }
