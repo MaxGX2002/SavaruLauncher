@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-25T11:32:09.648Z",
+  "generated": "2026-12-25T19:48:12.831Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.6",
+    "version": "v3.4.7",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.6/Savaru-IV-v3.4.6.zip",
-      "size": 13896131,
-      "sha1": "00c216088d47dfa09b2c8a6d400a69ee737c6ad1"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/Savaru-IV-v3.4.7.zip",
+      "size": 13901011,
+      "sha1": "2d1c5f71d39fc560469c047d4c8aaf29ed967255"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.7",
+      "date": "2026-12-26",
+      "markdown": "# Savaru IV v3.4.7\n\n## New\n\n- New unique weapon Hama, a longbow with 35 ranged damage and a 1.7 s draw.\n  - Passive, Hama Arrow: every 15 s the next shot is empowered and deals (5% critical damage bonus + 15% weak point damage bonus) x the target's armor as true damage. For that shot and 5 s after it the draw takes 0.5 s, and hits also deal (1% of the target's current health x 5% of its armor) magic damage, at most once every 0.5 s per target.\n  - Active, Purify (sneak + use): removes every harmful effect and gives +30% movement speed for 10 s, with a 0.7 s draw. Hits during it give a shield of (10% of the damage taken + 12% of the target's armor) for 30 s. 150 s cooldown.\n  - Affixes: Weakpoint Damage 1250%, Weakpoint Hit Chance 50%, Piercing Path 100%, Lifeshot 5, Finisher Shot 450%, Vulnerability Chance 35%, Vulnerability Damage 560%.\n  - Made at the Sacrifice Altar from a Hama Talisman: 0.05% from the boss of Fletcher's Gorge (Demon King or Inferno), only while nobody owns the bow.\n- Dungeon rewards can go straight into a storage vault. Pick the vault in the vault list (F4) and choose gear, materials or everything; items picked up inside a dungeon can go there too. Auto-sell still comes first.\n- Staves can now get the wing effect Power: damage is multiplied by 10% of the staff's own spell power (at least 1x). It uses the staff's strongest school and counts the spell bonus from quality, enhancement, mastery, gems and affixes. Spell damage only.\n\n## Balance\n\n- The unique Blackgold Greatsword is stronger:\n  - Ever-Bolder lasts 15 s instead of 10 s, and each hit gives +0.35 attack speed instead of +0.2.\n  - Blackgold Strike: the next attack deals 70x damage instead of 6x.\n  - Triple Slash: 5.6x per slash (was 2.5x), finisher 12.7x (was 8.5x).\n  - Charge Slash: 6.3x (was 1.5x), finisher 15.5x (was 6x).\n  - Skyward Strike: 50x (was 20x).\n  - Spinning Slash: 4.7x per hit (was 2.5x).\n- The unique Soul Eater is stronger:\n  - Soul Rend adds 120% magic damage instead of 100% and heals 70% of it instead of half. Most of that extra damage used to be lost to the target's hurt cooldown; it lands in full now.\n  - Soul Feast: the final blast deals 150 damage per 1% lifesteal instead of a fixed 1,500.\n  - Affixes: True Damage 50% to 70%, Execute 20% to 35%, Lifesteal 10% to 25%, Weakpoint Hit Chance 50% to 65%, Weakpoint Damage 500% to 760%.\n\n## Improvements\n\n- Fewer frame drops at tool blocks:\n  - Every inventory screen, the anvil and chests included: the full data of each item is no longer copied every frame, and item frames are drawn together.\n  - Infusion Station: the offered options are no longer worked out again every frame.\n  - Transcendent Remodeling Table: the skill list is only rebuilt when the weapon changes, not twice a frame.\n  - Construction Cube and the remodeling canvas: the canvas, colour picker and gallery thumbnails are drawn together.\n  - Sacrifice Altar and Structure Analyzer: slot frames are drawn together, and the text is no longer laid out every frame.\n\n- Storage terminals can switch recipes: when several items share a pattern (the iron katana, longsword and rapier, for example), a button next to the result picks which one to make.\n- The breakthrough quest in the Divine chapter always shows in the quest book now, with its requirements and goals.\n- Storage terminals: shift-clicking a large craft no longer freezes the server for seconds.\n- Less server load: checking for unidentified gear no longer copies the full data of each item.\n- Server simulation distance lowered from 6 to 5 chunks to keep up with more players. Crops, machines and mobs more than about 80 blocks from any player pause.\n- Hired companions no longer gather in the main town. Without a bed of your own, your companion now waits on the meadow southeast of town at (-672, 66, -198), and one left in town by an owner who logs off goes there too. Companions keep their gear; with a bed outside the town they go home to it.\n\n## Fixes\n\n- Ice Storm was treated as a mage's basic attack and dealt only 5% of its damage. It is a skill again, and spell tooltips now say which spells count as basic attacks.\n- Skill cooldowns on the bar are easy to read again: the shade is dark with a bright edge, so it also shows on pale icons.\n- Fixed Artificers guns that could not make a normal attack: with Rifle Blast left out of the skill loadout, the attack key did nothing. A gun in hand can always shoot now.\n- A gun's normal shot costs no mana and no fire rune any more, like a bow's.\n- Dungeon rewards are identified before auto-sell looks at them. They used to be judged by the item's vanilla rarity, so a high quality piece could be sold as a common one. Now only the qualities and potentials picked in the auto-sell settings are sold.\n- Talent tree texts now match what a node gives:\n  - The real value is no longer rounded (+1.25 melee damage read as +1, +0.35 as +0).\n  - Evasion nodes read +100% for a real +1%, and skill crit, duration and range nodes read +0%.\n  - 74 nodes now list their real bonuses and tell critical strikes from weakpoint hits.\n  - A percentage of an attribute that starts at 0 (weakpoint damage, vulnerability damage) says it is based on your current value.\n- The 36 vulnerability chance talents add their percentage directly (+5% is 5 points) instead of multiplying the chance from gear.\n- Talent nodes that did nothing work now:\n  - Vulnerability Spell Crit gives +35% spell damage against vulnerable enemies.\n  - Some weakpoint chance, true damage and dissolution nodes add their value directly, so they work without matching gear.\n  - Mind over Matter became +15% damage absorbed by mana; Arcane Conversion converts 35% frost, 35% fire and 25% healing.\n  - The second rank of Spell Power, Thorns and Critical Mastery gives the same bonus again instead of nothing.\n- Server: leftover fire in the overworld is removed, and new fire goes out by itself after about 2 seconds. Campfires and soul fire stay.\n- The Novice Wand from the starter kit casts its own basic spell without using mana.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.7\n\n## 新增\n\n- 新增獨一無二武器「破魔」（長弓）：35 遠端傷害、1.7 秒上弦。\n  - 被動「破魔矢」：每過 15 秒，下一次射擊獲得強化，對命中目標造成（5% 爆擊傷害加成 + 15% 弱點傷害加成）× 目標護甲值的真實傷害。強化射擊與其後 5 秒內上弦時間變為 0.5 秒，命中目標額外造成（1% 目標當前生命 × 5% 目標護甲值）魔法傷害，同一目標每 0.5 秒最多觸發一次。\n  - 主動「淨化」（潛行＋使用鍵）：驅逐自身所有負面效果，移動速度 +30%，持續 10 秒，期間上弦時間變為 0.7 秒；命中目標獲得（10% 目標受到傷害 + 12% 目標護甲值）點護盾，持續 30 秒。冷卻 150 秒。\n  - 詞綴：弱點傷害 1250%、弱點命中率 50%、穿雲 100%、回復 5、追擊 450%、易傷機率 35%、易傷傷害 560%。\n  - 取得方式：在獻祭壇以「破魔符」為主祭品。擊敗製弓峽谷（魔王或煉獄難度）的首領時有 0.05% 機率取得破魔符，世界上已有破魔時不會掉落。\n- 新增「地城入庫」：在儲物箱清單（預設 F4）可以指定一個儲物箱，讓地城獎勵自動存入。可選擇只存裝備、只存材料或全部，也可以開啟「地城撿取也入庫」，讓地城裡撿到的掉落物直接進入儲物箱。已設定的自動販賣會先執行，再入庫。\n- 法杖的添翼效果新增「次方」：依照法杖自身的法術強度給予倍率加成（每 10 點為 1 倍，最低 1 倍）。取最高的一系計算，並計入品質、強化、精通、寶石與詞綴的法術加成，只對法術傷害生效。\n\n## 平衡\n\n- 強化獨一無二武器「黑金鋼石大劍」：\n  - 愈戰愈勇：持續時間由 10 秒延長為 15 秒，每次命中的攻速由 +0.2 提高為 +0.35。\n  - 黑金鋼打擊：下一次攻擊的傷害由 6 倍提高為 70 倍。\n  - 三連斬：每段由 2.5 倍提高為 5.6 倍，收尾由 8.5 倍提高為 12.7 倍。\n  - 蓄力斬：由 1.5 倍提高為 6.3 倍，收尾由 6 倍提高為 15.5 倍。\n  - 沖天斬：由 20 倍提高為 50 倍。\n  - 旋風斬：每段由 2.5 倍提高為 4.7 倍。\n- 強化獨一無二武器「嗜魂者」：\n  - 斬魄：追加的魔法傷害由 100% 提高為 120%，回復量由該傷害的 50% 提高為 70%。並修正追加傷害大半被目標受傷後的無敵時間抵銷的問題。\n  - 食魂：結束時的引爆傷害由固定 1,500 點改為每 1% 吸血 150 點。\n  - 詞綴：真實傷害 50% → 70%、斬殺 20% → 35%、吸血 10% → 25%、弱點命中率 50% → 65%、弱點傷害 500% → 760%。\n\n## 改善\n\n- 改善使用工具方塊時掉幀的情況：\n  - 鐵砧、儲物箱等所有物品欄畫面：不再每一幀都複製每件裝備的完整資料，物品外框改為合併繪製。\n  - 灌注台：放入裝備後，可選項目不再每一幀重新計算。\n  - 超越改裝台：技能清單只在武器變更時重新整理，不再每一幀整理兩次。\n  - 建構魔方與超越改裝台的畫布：畫布、調色盤與武器庫縮圖改為合併繪製。\n  - 獻祭壇與構造解析台：格子外框改為合併繪製，說明文字不再每一幀重新排版。\n\n- 儲存學終端機支援切換配方：多種物品共用同一種擺法時（例如鐵太刀、鐵製長劍、鐵細劍），合成結果旁會出現切換按鈕，可以選擇要做哪一種。\n- 任務書現在會一直顯示「神域」章節的「境界突破」任務，並列出接取條件與所有目標。\n- 儲存學終端機：按住 Shift 大量合成時，不再造成伺服器停頓數秒。\n- 降低伺服器負擔：檢查未鑑定裝備時，不再反覆複製每件裝備的完整資料。\n- 伺服器模擬距離由 6 區塊調整為 5 區塊，減輕多人同時遊玩時的負擔。距離玩家約 80 格以外的作物、機器與怪物會暫停運作。\n- 主城不再聚集玩家僱用的同伴（傭兵、火焰法師、聖殿騎士等）：沒有設定重生點的玩家，同伴會改在主城東南方的草地 (-672, 66, -198) 等候；主人離線時留在主城的同伴也會前往該處。同伴與其裝備都會保留；在主城以外設定床鋪後，同伴會改回床鋪旁。\n\n## 修正\n\n- 修正冰風暴被誤判為普通攻擊、傷害只剩 5% 的問題。法術說明現在會標明哪些法術屬於法師的普通攻擊。\n- 修正戰鬥列的技能冷卻進度看不清楚的問題：冷卻遮罩改為深色，並加上亮色進度線，淺色圖示也能清楚看到剩餘冷卻。\n- 修正手炮與步槍無法普通攻擊的問題：先前技能配置沒有選用「步槍衝擊」時，按攻擊鍵不會有反應。現在只要手持槍械就能直接射擊。\n- 手炮與步槍的普通攻擊不再消耗魔力，也不需要火焰符文，與弓箭的普通攻擊相同。\n- 修正副本獎勵在鑑定前就被自動販賣的問題：先前會以物品原本的稀有度判斷，高品質裝備可能被當成普通裝備賣掉。現在會先鑑定，再依「自動販賣設定」勾選的品質與潛力出售。\n- 修正成長學天賦樹的說明與實際加成不一致：\n  - 節點的實際數值不再捨入成整數（例如 +1.25 近戰攻擊傷害先前顯示為 +1，+0.35 顯示為 +0）。\n  - 閃避機率節點的實際數值先前顯示為 +100%，實際為 +1%；技能暴擊、效果時間與距離節點先前顯示為 +0%。\n  - 74 個節點的說明改為列出實際加成，並區分「物理暴擊」與「弱點」。\n  - 以百分比提升、且基礎為 0 的屬性（例如弱點傷害、易傷傷害）會標明「依現有數值計算」。\n- 天賦樹的 36 個易傷機率節點改為直接增加易傷機率（例如 +5% 即增加 5%），不再乘以裝備現有的易傷機率。\n- 修正沒有作用的天賦節點：\n  - 「易傷法術暴擊」：改為 +35% 對易傷敵人的法術傷害。\n  - 弱點命中率、真實傷害與消融的部分節點：改為直接增加，沒有相關裝備也有效。\n  - 「心靈凌駕」：改為 +15% 由法力吸收的傷害。\n  - 「奧術轉化」：冰霜、火焰與治療轉換改為 35%、35%、25%。\n  - 法術強度、荊棘與暴擊專精三個可點兩階的節點：第二階先前沒有效果，現在會再給一次相同的加成。\n- 伺服器：主世界殘留的火焰會自動清除，新產生的火焰約 2 秒後自行熄滅；營火與靈魂火不受影響。\n- 新手禮包的新手魔杖，施放內建的基礎法術不再消耗魔力。\n",
+        "zh-Hans": "# Savaru IV v3.4.7\n\n## 新增\n\n- 新增独一无二武器“破魔”（长弓）：35 远程伤害、1.7 秒上弦。\n  - 被动“破魔矢”：每过 15 秒，下一次射击获得强化，对命中目标造成（5% 爆击伤害加成 + 15% 弱点伤害加成）× 目标护甲值的真实伤害。强化射击与其后 5 秒内上弦时间变为 0.5 秒，命中目标额外造成（1% 目标当前生命 × 5% 目标护甲值）魔法伤害，同一目标每 0.5 秒最多触发一次。\n  - 主动“净化”（潜行＋使用键）：驱逐自身所有负面效果，移动速度 +30%，持续 10 秒，期间上弦时间变为 0.7 秒；命中目标获得（10% 目标受到伤害 + 12% 目标护甲值）点护盾，持续 30 秒。冷却 150 秒。\n  - 词缀：弱点伤害 1250%、弱点命中率 50%、穿云 100%、回复 5、追击 450%、易伤几率 35%、易伤伤害 560%。\n  - 获取方式：在献祭坛以“破魔符”为主祭品。击败制弓峡谷（魔王或炼狱难度）的首领时有 0.05% 几率获得破魔符，世界上已有破魔时不会掉落。\n- 新增“地城入库”：在储物箱列表（默认 F4）可以指定一个储物箱，让地城奖励自动存入。可选择只存装备、只存材料或全部，也可以开启“地城拾取也入库”，让地城里捡到的掉落物直接进入储物箱。已设置的自动贩卖会先执行，再入库。\n- 法杖的添翼效果新增“次方”：依照法杖自身的法术强度给予倍率加成（每 10 点为 1 倍，最低 1 倍）。取最高的一系计算，并计入品质、强化、精通、宝石与词缀的法术加成，只对法术伤害生效。\n\n## 平衡\n\n- 强化独一无二武器“黑金钢石大剑”：\n  - 愈战愈勇：持续时间由 10 秒延长为 15 秒，每次命中的攻速由 +0.2 提高为 +0.35。\n  - 黑金钢打击：下一次攻击的伤害由 6 倍提高为 70 倍。\n  - 三连斩：每段由 2.5 倍提高为 5.6 倍，收尾由 8.5 倍提高为 12.7 倍。\n  - 蓄力斩：由 1.5 倍提高为 6.3 倍，收尾由 6 倍提高为 15.5 倍。\n  - 冲天斩：由 20 倍提高为 50 倍。\n  - 旋风斩：每段由 2.5 倍提高为 4.7 倍。\n- 强化独一无二武器“嗜魂者”：\n  - 斩魄：追加的魔法伤害由 100% 提高为 120%，回复量由该伤害的 50% 提高为 70%。并修正追加伤害大半被目标受伤后的无敌时间抵消的问题。\n  - 食魂：结束时的引爆伤害由固定 1,500 点改为每 1% 吸血 150 点。\n  - 词缀：真实伤害 50% → 70%、斩杀 20% → 35%、吸血 10% → 25%、弱点命中率 50% → 65%、弱点伤害 500% → 760%。\n\n## 改善\n\n- 改善使用工具方块时掉帧的情况：\n  - 铁砧、储物箱等所有物品栏画面：不再每一帧都复制每件装备的完整数据，物品外框改为合并绘制。\n  - 灌注台：放入装备后，可选项目不再每一帧重新计算。\n  - 超越改装台：技能清单只在武器变更时重新整理，不再每一帧整理两次。\n  - 建构魔方与超越改装台的画布：画布、调色盘与武器库缩略图改为合并绘制。\n  - 献祭坛与构造解析台：格子外框改为合并绘制，说明文字不再每一帧重新排版。\n\n- 储存学终端机支持切换配方：多种物品共用同一种摆法时（例如铁太刀、铁制长剑、铁细剑），合成结果旁会出现切换按钮，可以选择要做哪一种。\n- 任务书现在会一直显示“神域”章节的“境界突破”任务，并列出接取条件与所有目标。\n- 储存学终端机：按住 Shift 大量合成时，不再造成服务器停顿数秒。\n- 降低服务器负担：检查未鉴定装备时，不再反复复制每件装备的完整数据。\n- 服务器模拟距离由 6 区块调整为 5 区块，减轻多人同时游玩时的负担。距离玩家约 80 格以外的作物、机器与怪物会暂停运作。\n- 主城不再聚集玩家雇佣的同伴（佣兵、火焰法师、圣殿骑士等）：没有设置重生点的玩家，同伴会改在主城东南方的草地 (-672, 66, -198) 等候；主人离线时留在主城的同伴也会前往该处。同伴与其装备都会保留；在主城以外设置床后，同伴会改回床边。\n\n## 修正\n\n- 修正冰风暴被误判为普通攻击、伤害只剩 5% 的问题。法术说明现在会标明哪些法术属于法师的普通攻击。\n- 修正战斗栏的技能冷却进度看不清楚的问题：冷却遮罩改为深色，并加上亮色进度线，浅色图标也能清楚看到剩余冷却。\n- 修正手炮与步枪无法普通攻击的问题：先前技能配置没有选用“步枪冲击”时，按攻击键不会有反应。现在只要手持枪械就能直接射击。\n- 手炮与步枪的普通攻击不再消耗魔力，也不需要火焰符文，与弓箭的普通攻击相同。\n- 修正副本奖励在鉴定前就被自动贩卖的问题：先前会以物品原本的稀有度判断，高品质装备可能被当成普通装备卖掉。现在会先鉴定，再依“自动贩卖设定”勾选的品质与潜力出售。\n- 修正成长学天赋树的说明与实际加成不一致：\n  - 节点的实际数值不再舍入成整数（例如 +1.25 近战攻击伤害先前显示为 +1，+0.35 显示为 +0）。\n  - 闪避几率节点的实际数值先前显示为 +100%，实际为 +1%；技能暴击、效果时间与距离节点先前显示为 +0%。\n  - 74 个节点的说明改为列出实际加成，并区分「物理暴击」与「弱点」。\n  - 以百分比提升、且基础为 0 的属性（例如弱点伤害、易伤伤害）会标明「按现有数值计算」。\n- 天赋树的 36 个易伤几率节点改为直接增加易伤几率（例如 +5% 即增加 5%），不再乘以装备现有的易伤几率。\n- 修正没有作用的天赋节点：\n  - 「易伤法术暴击」：改为 +35% 对易伤敌人的法术伤害。\n  - 弱点命中率、真实伤害与消融的部分节点：改为直接增加，没有相关装备也有效。\n  - 「心灵凌驾」：改为 +15% 由法力吸收的伤害。\n  - 「奥术转化」：冰霜、火焰与治疗转换改为 35%、35%、25%。\n  - 法术强度、荆棘与暴击专精三个可点两阶的节点：第二阶先前没有效果，现在会再给一次相同的加成。\n- 服务器：主世界残留的火焰会自动清除，新产生的火焰约 2 秒后自行熄灭；营火与灵魂火不受影响。\n- 新手礼包的新手魔杖，施放内建的基础法术不再消耗魔力。\n"
+      }
+    },
     {
       "title": "v3.4.6",
       "date": "2026-12-25",
@@ -1205,12 +1214,12 @@
     }
   ],
   "launcher": {
-    "version": "0.8.9",
+    "version": "0.8.10",
     "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/latest",
     "download": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/v0.8.9/SavaruLauncher-0.8.9-win64.zip",
-      "sha1": "af689819ce7b4c041b0554a51fd38df9ace0df80",
-      "size": 208503791
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/v0.8.10/SavaruLauncher-0.8.10-win64.zip",
+      "sha1": "a52d7545af718fdf08a1c1be51994f52a3ae8a2a",
+      "size": 208504491
     },
     "comments": {
       "read": "https://docs.google.com/spreadsheets/d/1Fjxg5RM6XNIVARUZN8r3EmFxF-zgXFwymzGABihWdzE/gviz/tq?tqx=out:json&headers=1&gid=1829927269&tq=select%20A%2CB%20order%20by%20A%20desc%20limit%2060",
@@ -3427,11 +3436,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeon-hud-0.7.5.jar",
-      "sha1": "fa81d055e7004d32130afb92e97537db8f72cf0f",
-      "size": 144614,
+      "path": "mods/savaru-dungeon-hud-0.7.6.jar",
+      "sha1": "8f1b62bb2c443f27beb53f1a49600657966b3a28",
+      "size": 144669,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-dungeon-hud-0.7.5.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-dungeon-hud-0.7.6.jar"
       ]
     },
     {
@@ -3459,11 +3468,11 @@
       ]
     },
     {
-      "path": "mods/savaru-mana-fabric-1.21.1-1.5.6.jar",
-      "sha1": "4934958ebe278f39850dc061fd523c995295fa1e",
-      "size": 60401,
+      "path": "mods/savaru-mana-fabric-1.21.1-1.5.7.jar",
+      "sha1": "ee78a5d99406d46f57781c64fa083414ffccaf34",
+      "size": 60914,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.2/savaru-mana-fabric-1.21.1-1.5.6.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-mana-fabric-1.21.1-1.5.7.jar"
       ]
     },
     {
@@ -4437,19 +4446,19 @@
       ]
     },
     {
-      "path": "mods/savaru-storageology-1.4.0.jar",
-      "sha1": "e57ba46796bf5d8ce5c1f4ce53bb246d437ddbad",
-      "size": 116231,
+      "path": "mods/savaru-storageology-1.4.1.jar",
+      "sha1": "83564057ca2fa208f5c72102776b7d90c6c63bc6",
+      "size": 124492,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10432/582/savaru-storageology-1.4.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-storageology-1.4.1.jar"
       ]
     },
     {
-      "path": "mods/savaru-inv-fabric-1.21.1-2.2.8.jar",
-      "sha1": "8c9aaf0c418d47e3d07848ec5f67d8121fcc0b25",
-      "size": 86193,
+      "path": "mods/savaru-inv-fabric-1.21.1-2.2.9.jar",
+      "sha1": "174f216a989733e8163a6a085cc170398ce50ae1",
+      "size": 86785,
       "urls": [
-        "https://mediafilez.forgecdn.net/files/10508/289/savaru-inv-fabric-1.21.1-2.2.8.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-inv-fabric-1.21.1-2.2.9.jar"
       ]
     },
     {
@@ -4461,11 +4470,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.25.jar",
-      "sha1": "b734a4f6a6ef60a03fbcc6c08a52a9b339688f27",
-      "size": 544476,
+      "path": "mods/savaru-growthology-0.5.26.jar",
+      "sha1": "c6537e5e1d5ba33270542887b1142b6261ed5184",
+      "size": 551385,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.6/savaru-growthology-0.5.25.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-growthology-0.5.26.jar"
       ]
     },
     {
@@ -4477,11 +4486,11 @@
       ]
     },
     {
-      "path": "mods/savaru-seasonology-0.2.8.jar",
-      "sha1": "39488a6e1aff2fef6566c1355c7c3ed344890b1c",
-      "size": 150228,
+      "path": "mods/savaru-seasonology-0.2.9.jar",
+      "sha1": "8e3fbe9c7dd13a41477bd11ae26000399c6d0cc6",
+      "size": 150243,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.4/savaru-seasonology-0.2.8.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-seasonology-0.2.9.jar"
       ]
     },
     {
@@ -4501,19 +4510,19 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.3.jar",
-      "sha1": "99fe1d99d17f20faf32c5e26db68b5d9de89face",
-      "size": 1747910,
+      "path": "mods/savaru-affixes-3.18.4.jar",
+      "sha1": "4b9d4af1db0f64581919df5b58430266a2756392",
+      "size": 1776717,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.6/savaru-affixes-3.18.3.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-affixes-3.18.4.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.2.jar",
-      "sha1": "629cfb8191fe45b5b98cd132231e74e53e1bba04",
-      "size": 635388,
+      "path": "mods/savaru-dungeonology-1.15.3.jar",
+      "sha1": "4f4e456a26d3aca1eb1f7b21aa973dafe280cded",
+      "size": 637150,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.5/savaru-dungeonology-1.15.2.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-dungeonology-1.15.3.jar"
       ]
     },
     {
