@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-26T05:32:08.708Z",
+  "generated": "2026-12-26T17:28:39.352Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.8",
+    "version": "v3.4.9",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/Savaru-IV-v3.4.8.zip",
-      "size": 13904024,
-      "sha1": "67a370092b2cdf2884b13f680074cf950034b46b"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/Savaru-IV-v3.4.9.zip",
+      "size": 13902927,
+      "sha1": "9b8266d8a6e99904c351e3a5be29fb1c34343288"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.9",
+      "date": "2026-12-27",
+      "markdown": "# Savaru IV v3.4.9\n\n## New\n\n- Point the mouse at a status effect icon at the bottom of the screen to see its name, level, time left and description. Works in the isometric view, in the pickup cursor mode and while the chat is open.\n- Skill point items: one use now spends the whole stack.\n- If you are in a part of the map that is not open yet, the server offers a clickable \"teleport to respawn point\" in the chat.\n\n## Balance\n\n- Each weapon enhancement level now gives +0.25 attack damage (was +1), melee and ranged. Weapons that are already enhanced are recalculated.\n- Each staff enhancement level now gives +1.5% spell power (was 1%).\n- Deadeye: the damage of Bouncing Arrow, Venom Cask, Disabling Shot and Choking Gas is five times higher.\n- Tundra Hunter: each arrow of Arctic Volley now deals 1.2 times ranged damage (was 0.15).\n- Druid: Bramble Shot, Dart Shot, Bramble Volley and Mass Entanglement deal much more damage, and Vine Whip now deals direct damage.\n- Black Samurai: Issen, Tenko and Full Moon deal much more damage and now scale with weak point damage (factor 0.5). Noto goes from 1.5x to 2.5x, Bushido from 4 seconds and 7% each to 8 seconds and 20% each.\n- Witcher: sign damage power is now (1.5 x sign intensity) x (1.2 x all spell power) and no longer needs the matching element. Aard, Igni, Yrden and Quen signs also have higher coefficients.\n- Priest: healing skills heal 2.5 to 3 times as much.\n- Bard: higher coefficients for spell damage and song healing.\n- Gunslinger: the normal attack Rifle Blast deals 2.5 times the damage, other shots and bombs 1.5 times.\n- At the maximum level, every 50,000 overflow experience becomes 50 gold coins.\n- Unique gear can no longer be enchanted. Enchantments already on it stay.\n- The Staff and Ring of the Farmer work at the size they were designed for again. A bug made their area far too large and caused heavy lag.\n\n## Improvements\n\n- Less stutter with many players online:\n  - Gear affixes, gear categories and Growthology skills reuse what was already read.\n  - While the server is busy, natural spawning slows down further and the simulation distance can go down to 3 chunks. Both recover on their own.\n\n## Fixes\n\n- Lock-on, projectiles and melee attacks now hit the upper body of very large bosses such as the King of the Holy War.\n- A shield no longer breaks from a single heavy hit: one block costs at most 1% of its maximum durability.\n- Armor no longer stays at 0 after a duel until you log in again.\n- Training dummies no longer vanish.\n- Wandering Wizard armor was treated as a staff. Existing pieces are corrected to armor affixes.\n- Items handed out by the server as compensation no longer make a Legacyology save unreadable. Save your character again after the update.\n- The attribute panel now shows the real effect of spell resistance and evasion.\n- Monsters with their own name, such as the Yaksha, no longer show a different one.\n- The ore shop in single player now also sells Gobber, Nether Gobber and End Gobber Ingots.\n- Removed Yet Another Gravestone Mod: its gravestones kept dungeon chunks loaded and were one of the main causes of the recent server lag. Existing gravestones disappear. If you play single player without keepInventory, empty them before you update.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.9\n\n## 新增\n\n- 滑鼠移到畫面下方的狀態效果圖示時，會顯示效果名稱、等級、剩餘時間與說明。可在俯視視角、撿拾游標模式或聊天視窗開啟時使用。\n- 技能點數道具可以一次使用整疊。\n- 若您身處尚未開放的地圖區域，伺服器會在聊天欄提供「傳送回重生點」，點擊後即可返回。\n\n## 平衡\n\n- 武器每次強化提供的攻擊力由 1 調整為 0.25，近戰與遠程武器皆適用，已強化的武器也會重新計算。\n- 法杖每次強化提供的法術強度由 1% 提高為 1.5%。\n- 神射手：彈跳箭矢、毒液桶、殘廢射擊與窒息毒氣的傷害係數提高為 5 倍。\n- 凍原獵人：極寒齊射每支箭的傷害係數由 0.15 提高為 1.2。\n- 德魯伊：荊棘射擊、飛鏢射擊、荊棘凌空與品質糾纏的傷害係數大幅提高，藤鞭新增直接傷害。\n- 黑武士：一閃、天狐與滿月咆哮的傷害係數大幅提高，並開始受弱點傷害加成（係數 0.5）；納刀由 1.5 倍提高為 2.5 倍，武士道由 4 秒、各 7% 提高為 8 秒、各 20%。\n- 獵魔巫師：法印傷害的威力改為（1.5 × 法印強度）×（1.2 × 全法術強度），不再需要對應元素的法術強度；阿爾德、伊格尼、亞登與昆恩法印的傷害係數同時提高。\n- 牧師：治療技能的治療係數提高為 2.5 至 3 倍。\n- 吟遊詩人：法術傷害與樂曲治療的係數提高。\n- 神槍手：普通攻擊「步槍衝擊」的傷害提高為 2.5 倍，其他射擊與炸彈技能提高為 1.5 倍。\n- 滿等後每累積 50,000 溢出經驗，會自動換成 50 金幣。\n- 獨一無二裝備不能再附魔，現有的附魔會保留。\n- 農夫法杖與農夫之戒的作用範圍恢復為原本設計的大小（先前因程式錯誤而過大，造成嚴重卡頓）。\n\n## 改善\n\n- 減輕多人同時遊玩時的卡頓：\n  - 裝備詞綴、裝備分類與成長學技能改為重複利用讀取結果。\n  - 伺服器忙碌時，自然生怪的頻率再降低，運算範圍最低可降至 3 區塊；負載下降後會自動恢復。\n\n## 修正\n\n- 修正鎖定、投射物與近戰攻擊打不中巨型首領（例如聖戰之王）上半身的問題。\n- 修正盾牌擋下一次高傷害後直接損壞的問題：每次格擋消耗的耐久上限為最大耐久的 1%。\n- 修正玩家對戰結束後護甲值變成 0、需要重新登入才能恢復的問題。\n- 修正訓練假人會異常消失的問題。\n- 修正「流浪巫師」護甲被判定為法杖的問題，現有的護甲會自動修正為護甲詞綴。\n- 修正由伺服器發放的補償物品，會讓傳承學存檔無法讀取的問題。請在更新後重新保存一次。\n- 修正屬性面板的法術抗性與閃避顯示數值錯誤的問題，現在顯示的是實際效果。\n- 修正有專屬名稱的怪物（例如夜叉）顯示成其他名稱的問題。\n- 技能「劍雨」的名稱更正為「箭雨」。\n- 單人遊戲的礦物商店補上戈伯錠、地獄戈伯錠與終界戈伯錠。\n- 移除墓碑模組（Yet Another Gravestone Mod）：地城中的墓碑會持續載入區塊，是近期伺服器卡頓的主要原因之一。世界中現有的墓碑會消失；伺服器死亡不會掉落物品，因此不影響裝備。單人遊戲若未開啟死亡不掉落，請在更新前先取出墓碑內的物品。\n",
+        "zh-Hans": "# Savaru IV v3.4.9\n\n## 新增\n\n- 鼠标移到画面下方的状态效果图标时，会显示效果名称、等级、剩余时间与说明。可在俯视视角、捡拾光标模式或聊天窗口打开时使用。\n- 技能点数道具可以一次使用整叠。\n- 若您身处尚未开放的地图区域，服务器会在聊天栏提供“传送回重生点”，点击后即可返回。\n\n## 平衡\n\n- 武器每次强化提供的攻击力由 1 调整为 0.25，近战与远程武器皆适用，已强化的武器也会重新计算。\n- 法杖每次强化提供的法术强度由 1% 提高为 1.5%。\n- 神射手：弹跳箭矢、毒液桶、残废射击与窒息毒气的伤害系数提高为 5 倍。\n- 冻原猎人：极寒齐射每支箭的伤害系数由 0.15 提高为 1.2。\n- 德鲁伊：荆棘射击、飞镖射击、荆棘凌空与品质纠缠的伤害系数大幅提高，藤鞭新增直接伤害。\n- 黑武士：一闪、天狐与满月咆哮的伤害系数大幅提高，并开始受弱点伤害加成（系数 0.5）；纳刀由 1.5 倍提高为 2.5 倍，武士道由 4 秒、各 7% 提高为 8 秒、各 20%。\n- 猎魔巫师：法印伤害的威力改为（1.5 × 法印强度）×（1.2 × 全法术强度），不再需要对应元素的法术强度；阿尔德、伊格尼、亚登与昆恩法印的伤害系数同时提高。\n- 牧师：治疗技能的治疗系数提高为 2.5 至 3 倍。\n- 吟游诗人：法术伤害与乐曲治疗的系数提高。\n- 神枪手：普通攻击“步枪冲击”的伤害提高为 2.5 倍，其他射击与炸弹技能提高为 1.5 倍。\n- 满等后每累积 50,000 溢出经验，会自动换成 50 金币。\n- 独一无二装备不能再附魔，现有的附魔会保留。\n- 农夫法杖与农夫之戒的作用范围恢复为原本设计的大小（先前因程序错误而过大，造成严重卡顿）。\n\n## 改善\n\n- 减轻多人同时游玩时的卡顿：\n  - 装备词缀、装备分类与成长学技能改为重复利用读取结果。\n  - 服务器忙碌时，自然生怪的频率再降低，运算范围最低可降至 3 区块；负载下降后会自动恢复。\n\n## 修正\n\n- 修正锁定、投射物与近战攻击打不中巨型首领（例如圣战之王）上半身的问题。\n- 修正盾牌挡下一次高伤害后直接损坏的问题：每次格挡消耗的耐久上限为最大耐久的 1%。\n- 修正玩家对战结束后护甲值变成 0、需要重新登录才能恢复的问题。\n- 修正训练假人会异常消失的问题。\n- 修正“流浪巫师”护甲被判定为法杖的问题，现有的护甲会自动修正为护甲词缀。\n- 修正由服务器发放的补偿物品，会让传承学存盘无法读取的问题。请在更新后重新保存一次。\n- 修正属性面板的法术抗性与闪避显示数值错误的问题，现在显示的是实际效果。\n- 修正有专属名称的怪物（例如夜叉）显示成其他名称的问题。\n- 技能“剑雨”的名称更正为“箭雨”。\n- 单人游戏的矿物商店补上戈伯锭、地狱戈伯锭与终界戈伯锭。\n- 移除墓碑模组（Yet Another Gravestone Mod）：地城中的墓碑会持续加载区块，是近期服务器卡顿的主要原因之一。世界中现有的墓碑会消失；服务器死亡不会掉落物品，因此不影响装备。单人游戏若未开启死亡不掉落，请在更新前先取出墓碑内的物品。\n"
+      }
+    },
     {
       "title": "v3.4.8",
       "date": "2026-12-26",
@@ -3445,11 +3454,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeon-hud-0.7.6.jar",
-      "sha1": "8f1b62bb2c443f27beb53f1a49600657966b3a28",
-      "size": 144669,
+      "path": "mods/savaru-dungeon-hud-0.7.7.jar",
+      "sha1": "4a8f5c79df5b46072b751b07718c566eeb79abd1",
+      "size": 146239,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-dungeon-hud-0.7.6.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/savaru-dungeon-hud-0.7.7.jar"
       ]
     },
     {
@@ -3493,11 +3502,11 @@
       ]
     },
     {
-      "path": "mods/savaru_legacyology-0.5.2.jar",
-      "sha1": "f2a5f6e4aa31d61d309e0c3e313c9b71f93abbac",
-      "size": 142530,
+      "path": "mods/savaru_legacyology-0.5.3.jar",
+      "sha1": "9e417fb6767a579b884e989ed9a202a73991b6f5",
+      "size": 143318,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.1/savaru_legacyology-0.5.2.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/savaru_legacyology-0.5.3.jar"
       ]
     },
     {
@@ -4076,15 +4085,6 @@
       ]
     },
     {
-      "path": "mods/yagm-1.21.1-0.3.3-FABRIC.jar",
-      "sha1": "09b1dd6f75f66cdf0d2cde5dd6fe632d8999a9b1",
-      "size": 1007750,
-      "urls": [
-        "https://cdn.modrinth.com/data/lkwjObIy/versions/vQLWaah3/yagm-1.21.1-0.3.3-FABRIC.jar",
-        "https://mediafilez.forgecdn.net/files/9627/862/yagm-1.21.1-0.3.3-FABRIC.jar"
-      ]
-    },
-    {
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
       "sha1": "e075503382f70715ab9fc6f66d603397a86eb3e0",
       "size": 1131265,
@@ -4479,11 +4479,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.27.jar",
-      "sha1": "8f70766056e17f633cc5c54e7a81811524f67442",
-      "size": 556558,
+      "path": "mods/savaru-growthology-0.5.28.jar",
+      "sha1": "05cf61cf199d3d48b0bf592937890fcac8dfa097",
+      "size": 562547,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-growthology-0.5.27.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/savaru-growthology-0.5.28.jar"
       ]
     },
     {
@@ -4511,19 +4511,19 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.22.jar",
-      "sha1": "e64f809734b6166d6b9e23f6cc3e96c36bde79cb",
-      "size": 413474,
+      "path": "mods/savaru-worldology-1.3.23.jar",
+      "sha1": "9b7b7ccdc0f46e5b6ea29a01ce3a55b5fe8ad890",
+      "size": 414478,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-worldology-1.3.22.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/savaru-worldology-1.3.23.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.5.jar",
-      "sha1": "da0d1656e3c2e685cbdadf682b534e427502b466",
-      "size": 1777784,
+      "path": "mods/savaru-affixes-3.18.6.jar",
+      "sha1": "375c88d4da7222d2e3ebeb2b0d33c3e741be59db",
+      "size": 1787151,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-affixes-3.18.5.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/savaru-affixes-3.18.6.jar"
       ]
     },
     {
