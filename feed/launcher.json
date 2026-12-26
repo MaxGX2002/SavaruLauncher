@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-25T19:48:12.831Z",
+  "generated": "2026-12-26T05:32:08.708Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.7",
+    "version": "v3.4.8",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/Savaru-IV-v3.4.7.zip",
-      "size": 13901011,
-      "sha1": "2d1c5f71d39fc560469c047d4c8aaf29ed967255"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/Savaru-IV-v3.4.8.zip",
+      "size": 13904024,
+      "sha1": "67a370092b2cdf2884b13f680074cf950034b46b"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.8",
+      "date": "2026-12-26",
+      "markdown": "# Savaru IV v3.4.8\n\n## New\n\n- New staged dungeon, the Yaksha: cross the bamboo grove, the graveyard and the shrine, gather soul lanterns, open three torii gates and face the Yaksha.\n  - The Hama Talisman, the offering for Hama, now drops only here. Fletcher's Gorge no longer drops it.\n  - Condition: Demon King or Inferno, and the whole party takes no more than 100 hits before the Yaksha falls. The chance is 0.05%. Blocked hits do not count. It never drops while somebody owns Hama.\n- Spare skill points can be traded for Wish Tickets: 500 points each, with the \"Wish Ticket\" button on the Growthology skill page. Skill point items you carry go first, then unspent points. Traded points do not come back with a reset.\n- The ore shop now sells Gobber, Nether Gobber and End Gobber Ingots.\n\n## Balance\n\n- Staff enhancement was counted twice, once in spell power and once more in the final damage, which made highly enhanced staves far too strong. It now counts only in spell power. The higher the enhancement, the larger the drop in damage.\n- Each staff enhancement level now gives +1% spell power (was 5%).\n- The King of the Holy War can lose up to 4% of its maximum health per second (was 2%), and short bursts of damage now count in full.\n- Mind over Matter gives 0.2% per level (was 0.02%) and now works: that share of the damage you take is paid from mana.\n- Skill point items:\n  - They now drop only from super elite monsters, with a 2% chance (was 7%). Dungeon clears, the starter kit, quests and overflow experience no longer give them.\n  - They can no longer be traded, sold or wished for. Current marketplace listings go back to their sellers as parcels, and wishes for them are cancelled and refunded.\n  - Using one no longer consumes it when both skill points and talent points are full.\n\n## Improvements\n\n- Less stutter with many players online:\n  - Growth stats and quest progress now update at a different moment for each player instead of all at once.\n  - Used dungeons are cleared in sections.\n  - Gear affixes are checked less often.\n  - Natural spawning slows down further while the server is busy.\n\n## Fixes\n\n- Area spells such as Meteor and Blizzard now damage very large bosses such as the King of the Holy War.\n- The Hama Talisman was treated as an accessory and could come from Wish Tickets and dungeon accessory rewards.\n- Fixed a crash when some creatures were hit by a bleeding effect.\n- Added the missing names and descriptions of 12 skills on Soul Eater, Noname and the White Dragon Bone Claw Scythe.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.8\n\n## 新增\n\n- 新增流程型副本「夜叉」：穿過竹林、墓地與神社，收集魂燈、開啟三道鳥居，最後迎戰夜叉。\n  - 「破魔」的召喚素材「破魔符」改為只在夜叉掉落，製弓峽谷不再掉落。\n  - 掉落條件：魔王或煉獄難度，全隊受到傷害合計不超過 100 下並擊倒夜叉，有 0.05% 機率掉落。被盾牌擋下的攻擊不計入。世界上已有破魔時不會掉落。\n- 多餘的技能點數可以兌換許願券：在成長學技能頁按「兌換許願券」，每 500 點換 1 張。會先使用身上的技能點數道具，不足的部分再扣未使用的點數。兌換後的點數不會因重製而返還。\n- 礦物商店新增戈伯錠、地獄戈伯錠與終界戈伯錠。\n\n## 平衡\n\n- 修正法杖強化被重複計算的問題：先前法杖的強化等級會在法術強度與最終傷害各計算一次，高強化法杖的傷害因此過高。現在只計入法術強度，強化越高的法杖傷害下降越多。\n- 法杖每次強化提供的法術強度加成改為 1%（原為 5%）。\n- 聖戰之王每秒承受傷害的上限由最大生命的 2% 提高為 4%，短時間的爆發傷害也會完整計入。\n- 「心靈凌駕」每級由 0.02% 提高為 0.2%，並修正先前沒有作用的問題：受到的傷害會依比例改由魔力承受。\n- 技能點數道具：\n  - 現在只會由超級精英怪掉落，機率由 7% 調整為 2%。通關獎勵、新手禮包、任務與溢出經驗不再給予技能點數。\n  - 不能再交易、販售或許願。交易所現有的技能點數會以包裹退還給賣家，許願內容會取消並退款。\n  - 技能點數與天賦點數都達上限時，使用道具不再消耗。\n\n## 改善\n\n- 減輕多人同時遊玩時的卡頓：\n  - 成長數值與任務進度改為每位玩家錯開時間更新，不再全部集中在同一瞬間。\n  - 用完的副本改為分段清除。\n  - 減少裝備詞綴的重複檢查。\n  - 伺服器忙碌時進一步降低自然生怪的頻率。\n\n## 修正\n\n- 修正隕石、暴風雪等範圍法術對體型巨大的首領（例如聖戰之王）沒有傷害的問題。\n- 修正破魔符被判定為飾品，可能從許願券與副本飾品獎勵取得的問題。\n- 修正部分生物受到流血效果時造成遊戲崩潰的問題。\n- 補上嗜魂者、無名與白龍骨爪鐮刀共 12 個技能的名稱與說明。\n",
+        "zh-Hans": "# Savaru IV v3.4.8\n\n## 添加\n\n- 添加流程型副本“夜叉”：穿过竹林、墓地与神社，收集魂灯、打开三道鸟居，最后迎战夜叉。\n  - “破魔”的召唤素材“破魔符”改为只在夜叉掉落，制弓峡谷不再掉落。\n  - 掉落条件：魔王或炼狱难度，全队受到伤害合计不超过 100 下并击倒夜叉，有 0.05% 概率掉落。被盾牌挡下的攻击不计入。世界上已有破魔时不会掉落。\n- 多余的技能点数可以兑换许愿券：在成长学技能页按“兑换许愿券”，每 500 点换 1 张。会先使用身上的技能点数道具，不足的部分再扣未使用的点数。兑换后的点数不会因重制而返还。\n- 矿物商店添加戈伯锭、地狱戈伯锭与终界戈伯锭。\n\n## 平衡\n\n- 修正法杖强化被重复计算的问题：先前法杖的强化等级会在法术强度与最终伤害各计算一次，高强化法杖的伤害因此过高。现在只计入法术强度，强化越高的法杖伤害下降越多。\n- 法杖每次强化提供的法术强度加成改为 1%（原为 5%）。\n- 圣战之王每秒承受伤害的上限由最大生命的 2% 提高为 4%，短时间的爆发伤害也会完整计入。\n- “心灵凌驾”每级由 0.02% 提高为 0.2%，并修正先前没有作用的问题：受到的伤害会依比例改由魔力承受。\n- 技能点数道具：\n  - 现在只会由超级精英怪掉落，概率由 7% 调整为 2%。通关奖励、新手礼包、任务与溢出经验不再给予技能点数。\n  - 不能再交易、贩售或许愿。交易所现有的技能点数会以包裹退还给卖家，许愿内容会取消并退款。\n  - 技能点数与天赋点数都达上限时，使用道具不再消耗。\n\n## 改善\n\n- 减轻多人同时游玩时的卡顿：\n  - 成长数值与任务进度改为每位玩家错开时间更新，不再全部集中在同一瞬间。\n  - 用完的副本改为分段清除。\n  - 减少装备词缀的重复检查。\n  - 服务器忙碌时进一步降低自然生怪的频率。\n\n## 修正\n\n- 修正陨石、暴风雪等范围法术对体型巨大的首领（例如圣战之王）没有伤害的问题。\n- 修正破魔符被判定为饰品，可能从许愿券与副本饰品奖励取得的问题。\n- 修正部分生物受到流血效果时造成游戏崩溃的问题。\n- 补上嗜魂者、无名与白龙骨爪镰刀共 12 个技能的名称与说明。\n"
+      }
+    },
     {
       "title": "v3.4.7",
       "date": "2026-12-26",
@@ -3468,11 +3477,11 @@
       ]
     },
     {
-      "path": "mods/savaru-mana-fabric-1.21.1-1.5.7.jar",
-      "sha1": "ee78a5d99406d46f57781c64fa083414ffccaf34",
-      "size": 60914,
+      "path": "mods/savaru-mana-fabric-1.21.1-1.5.8.jar",
+      "sha1": "9047d28c0f027f10669cec16285732750c613946",
+      "size": 61136,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-mana-fabric-1.21.1-1.5.7.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-mana-fabric-1.21.1-1.5.8.jar"
       ]
     },
     {
@@ -4470,11 +4479,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.26.jar",
-      "sha1": "c6537e5e1d5ba33270542887b1142b6261ed5184",
-      "size": 551385,
+      "path": "mods/savaru-growthology-0.5.27.jar",
+      "sha1": "8f70766056e17f633cc5c54e7a81811524f67442",
+      "size": 556558,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-growthology-0.5.26.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-growthology-0.5.27.jar"
       ]
     },
     {
@@ -4494,35 +4503,35 @@
       ]
     },
     {
-      "path": "mods/svr-quests-0.7.16.jar",
-      "sha1": "fb3ed31f4af7f9e3e08376320fc0ac290018b6f2",
-      "size": 920667,
+      "path": "mods/svr-quests-0.7.17.jar",
+      "sha1": "b50278b90f91294f431e39f5bc3489be72d0b68a",
+      "size": 920696,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.5/svr-quests-0.7.16.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/svr-quests-0.7.17.jar"
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.21.jar",
-      "sha1": "b9f84959e40ddb728d0cbedf67197ed2e43be6f0",
-      "size": 414027,
+      "path": "mods/savaru-worldology-1.3.22.jar",
+      "sha1": "e64f809734b6166d6b9e23f6cc3e96c36bde79cb",
+      "size": 413474,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.6/savaru-worldology-1.3.21.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-worldology-1.3.22.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.4.jar",
-      "sha1": "4b9d4af1db0f64581919df5b58430266a2756392",
-      "size": 1776717,
+      "path": "mods/savaru-affixes-3.18.5.jar",
+      "sha1": "da0d1656e3c2e685cbdadf682b534e427502b466",
+      "size": 1777784,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-affixes-3.18.4.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-affixes-3.18.5.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.3.jar",
-      "sha1": "4f4e456a26d3aca1eb1f7b21aa973dafe280cded",
-      "size": 637150,
+      "path": "mods/savaru-dungeonology-1.15.4.jar",
+      "sha1": "f2baa7b8f02672fa75a549200c0db8d0e26b606b",
+      "size": 640822,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-dungeonology-1.15.3.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-dungeonology-1.15.4.jar"
       ]
     },
     {
@@ -4542,11 +4551,11 @@
       ]
     },
     {
-      "path": "mods/savaru-trading-1.13.0.jar",
-      "sha1": "6942c58a5df8d957c8dfde57ac43e5925e1dfbe1",
-      "size": 200812,
+      "path": "mods/savaru-trading-1.13.1.jar",
+      "sha1": "a4964e869e17ef4596713d492a34971192cf9957",
+      "size": 201438,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.3/savaru-trading-1.13.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-trading-1.13.1.jar"
       ]
     }
   ]
