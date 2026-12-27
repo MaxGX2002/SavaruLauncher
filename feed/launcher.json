@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-26T17:28:39.352Z",
+  "generated": "2026-12-27T03:04:32.715Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.9",
+    "version": "v3.4.10",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/Savaru-IV-v3.4.9.zip",
-      "size": 13902927,
-      "sha1": "9b8266d8a6e99904c351e3a5be29fb1c34343288"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/Savaru-IV-v3.4.10.zip",
+      "size": 13906177,
+      "sha1": "80b081396d01e49b9487766c5c505d3464f5fb82"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.10",
+      "date": "2026-12-27",
+      "markdown": "# Savaru IV v3.4.10\n\n## Added\n\n- Unique staff \"Cold Thunder, the Funeral\": five spells of its own (Cold Thunder Lance, Frost Bloom, Lightning Prison, Crystal Storm, Funeral Thunder), the passive King's Law and the active Frost and Thunder.\n- Stage dungeon \"Thundersnow\": six areas across an ice field under constant lightning, then the Funeral Priest. Demon King and Inferno have a 0.05% chance to drop the Thundersnow Bloom, the main offering for the staff.\n- The Legacyology save screen (F12) can start a new character. Your current character is saved to a free slot first, and nothing is reset until that save is confirmed. Quests, titles and advancements stay.\n- New affix \"Spell Vulnerability Chance\": spell damage has a 5-25% chance to make the target vulnerable, rolled separately from Vulnerability Chance. Weapons, staves, armor and accessories can roll it.\n- Entering a dungeon takes missing entry tickets from your own Storageology chests.\n- The marketplace shows the total price for more than one item, and while you type an amount to buy.\n- The wish ticket has class gear pages for Black Samurai, Battlemage, Bard, Soul Warden, Gunslinger, Kung Fu Master and Druid.\n\n## Balance\n\n- Bows and crossbows are back to their limits from before v3.0.21:\n  - Finisher Shot is 200-400% again, Draw Speed goes up to 2 seconds, and the Hunter Mark is +150% again.\n  - The bow-only caps on weak point damage, vulnerability damage and extra spell damage vs vulnerable are gone, and so is the 140% cap on the vulnerability bonus of arrows.\n  - Strange quality gives +15 ranged damage (was +10).\n  - Bows rolled with the lower ranges keep their numbers. New rolls use the new range.\n- Unique gear always has SS potential, so it can be enhanced up to +50. Gear already above +50 keeps its level.\n- Black Samurai armor is class gear now. Other classes keep only 20% of it.\n- Weak point damage and spell critical damage now count as labelled. Built-in multipliers used to enlarge every bonus, so actual damage goes down.\n- The melee wing effects Power, First Strike and Perfect Number now work.\n- The Totem of Undying, Totem of Freezing and Totem of Illusion are no longer used up. They go on cooldown instead: 300 seconds for Undying, 120 seconds for the other two. A gem's revive goes first.\n- At the maximum level, every 123,500 overflow EXP becomes 50 silver (was 50 gold per 50,000 EXP).\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.10\n\n## 新增\n\n- 獨一無二法杖「冷雷送葬」：附五個專屬技能（冷雷槍、霜華綻放、連鎖雷獄、冰晶雷暴、送葬天雷）、被動「王法」與主動「冰雷」。\n- 流程副本「雷雪」：雷電不斷落下的冰原，依序通過六個區域後挑戰送葬祭司。魔王與煉獄難度有 0.05% 機率掉落冷雷送葬的主祭品「雷雪之花」。\n- 傳承學存檔畫面（F12）可以建立新角色。系統會先把目前角色存到空的存檔欄位，確認存好後才重新開始；任務、稱號與進度會保留。\n- 詞綴「法術易傷機率」：法術傷害有 5～25% 機率使敵人陷入易傷，與一般易傷機率分開判定。武器、法杖、盔甲與飾品皆可抽到。\n- 進入地城時，身上的地城入場券不足會自動從自己的儲存學儲物箱扣除。\n- 交易所的物品超過 1 個時會顯示總價，輸入購買數量時也會顯示。\n- 許願券新增黑武士、戰鬥法師、吟遊詩人、靈魂守護、神槍、功夫宗師與德魯伊的職業裝備分頁。\n\n## 平衡\n\n- 弓與弩恢復 v3.0.21 之前的上限：\n  - 追擊恢復為 200～400%，蓄力加速最多 2 秒，獵人感知標記恢復為 +150%。\n  - 移除弓專用的弱點傷害、易傷傷害與易傷下法術額外傷害上限，也移除箭矢易傷加成的 140% 上限。\n  - 奇異品質的遠程傷害由 +10 提高為 +15。\n  - 這段期間抽到較低數值的弓不會自動提高，重新抽取才會使用新的範圍。\n- 獨一無二裝備的潛力固定為 SS，強化上限為 +50。已超過 +50 的裝備會保留等級。\n- 黑武士的盔甲改為職業裝備，其他職業穿戴時只保留 20% 效果。\n- 弱點傷害與法術爆擊傷害改為依標示數值計算。先前每一條加成都會再被內建倍率放大，因此實際傷害會降低。\n- 近戰武器的添翼「次方」、「先發制人」與「完美數字」開始生效。\n- 不死圖騰、結霜圖騰與幻象圖騰觸發後不再消失，改為進入冷卻：不死圖騰 300 秒，結霜與幻象圖騰 120 秒。寶石的復活效果會優先觸發。\n- 滿等後每累積 123,500 溢出經驗，會自動換成 50 銀幣（原為 50,000 經驗換 50 金幣）。\n",
+        "zh-Hans": "# Savaru IV v3.4.10\n\n## 新增\n\n- 独一无二法杖“冷雷送葬”：附五个专属技能（冷雷枪、霜华绽放、连锁雷狱、冰晶雷暴、送葬天雷）、被动“王法”与主动“冰雷”。\n- 流程副本“雷雪”：雷电不断落下的冰原，依序通过六个区域后挑战送葬祭司。魔王与炼狱难度有 0.05% 概率掉落冷雷送葬的主祭品“雷雪之花”。\n- 传承学存盘画面（F12）可以创建新角色。系统会先把目前角色存到空的存盘字段，确认存好后才重新开始；任务、称号与进度会保留。\n- 词缀“法术易伤概率”：法术伤害有 5～25% 概率使敌人陷入易伤，与一般易伤概率分开判定。武器、法杖、盔甲与饰品皆可抽到。\n- 进入地城时，身上的地城入场券不足会自动从自己的保存学储物箱扣除。\n- 交易所的物品超过 1 个时会显示总价，输入购买数量时也会显示。\n- 许愿券添加黑武士、战斗法师、吟游诗人、灵魂守护、神枪、功夫宗师与德鲁伊的职业装备分页。\n\n## 平衡\n\n- 弓与弩恢复 v3.0.21 之前的上限：\n  - 追击恢复为 200～400%，蓄力加速最多 2 秒，猎人感知标记恢复为 +150%。\n  - 移除弓专用的弱点伤害、易伤伤害与易伤下法术额外伤害上限，也移除箭矢易伤加成的 140% 上限。\n  - 奇异品质的远程伤害由 +10 提高为 +15。\n  - 这段期间抽到较低数值的弓不会自动提高，重新抽取才会使用新的范围。\n- 独一无二装备的潜力固定为 SS，强化上限为 +50。已超过 +50 的装备会保留等级。\n- 黑武士的盔甲改为职业装备，其他职业穿戴时只保留 20% 效果。\n- 弱点伤害与法术爆击伤害改为依标示数值计算。先前每一条加成都会再被内置倍率放大，因此实际伤害会降低。\n- 近战武器的添翼“次方”、“先发制人”与“完美数字”开始生效。\n- 不死图腾、结霜图腾与幻象图腾触发后不再消失，改为进入冷却：不死图腾 300 秒，结霜与幻象图腾 120 秒。宝石的复活效果会优先触发。\n- 满等后每累积 123,500 溢出经验，会自动换成 50 银币（原为 50,000 经验换 50 金币）。\n"
+      }
+    },
     {
       "title": "v3.4.9",
       "date": "2026-12-27",
@@ -3502,11 +3511,11 @@
       ]
     },
     {
-      "path": "mods/savaru_legacyology-0.5.3.jar",
-      "sha1": "9e417fb6767a579b884e989ed9a202a73991b6f5",
-      "size": 143318,
+      "path": "mods/savaru_legacyology-0.5.4.jar",
+      "sha1": "97a54cf4da277264723fe121715a4550109d6a56",
+      "size": 150867,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/savaru_legacyology-0.5.3.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru_legacyology-0.5.4.jar"
       ]
     },
     {
@@ -4455,11 +4464,11 @@
       ]
     },
     {
-      "path": "mods/savaru-storageology-1.4.1.jar",
-      "sha1": "83564057ca2fa208f5c72102776b7d90c6c63bc6",
-      "size": 124492,
+      "path": "mods/savaru-storageology-1.4.2.jar",
+      "sha1": "0980b94fc9c6a84e3674cf653847a43d8799ec66",
+      "size": 125174,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-storageology-1.4.1.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-storageology-1.4.2.jar"
       ]
     },
     {
@@ -4495,11 +4504,11 @@
       ]
     },
     {
-      "path": "mods/savaru-seasonology-0.2.9.jar",
-      "sha1": "8e3fbe9c7dd13a41477bd11ae26000399c6d0cc6",
-      "size": 150243,
+      "path": "mods/savaru-seasonology-0.2.10.jar",
+      "sha1": "10211512f1770c6a2158170ae69b05d4ffbc4d04",
+      "size": 150377,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-seasonology-0.2.9.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-seasonology-0.2.10.jar"
       ]
     },
     {
@@ -4511,27 +4520,27 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.23.jar",
-      "sha1": "9b7b7ccdc0f46e5b6ea29a01ce3a55b5fe8ad890",
-      "size": 414478,
+      "path": "mods/savaru-worldology-1.3.24.jar",
+      "sha1": "0e6e0181b9e36d0afb9ff0d07e607e15981a97d6",
+      "size": 414482,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/savaru-worldology-1.3.23.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-worldology-1.3.24.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.6.jar",
-      "sha1": "375c88d4da7222d2e3ebeb2b0d33c3e741be59db",
-      "size": 1787151,
+      "path": "mods/savaru-affixes-3.18.7.jar",
+      "sha1": "e88b06adeec90b109d229f15e23322dcf76e66dd",
+      "size": 1835793,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/savaru-affixes-3.18.6.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-affixes-3.18.7.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.4.jar",
-      "sha1": "f2baa7b8f02672fa75a549200c0db8d0e26b606b",
-      "size": 640822,
+      "path": "mods/savaru-dungeonology-1.15.5.jar",
+      "sha1": "4285d74da0a4f9d3b0da55ede8eeb9561d6794ce",
+      "size": 655174,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-dungeonology-1.15.4.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-dungeonology-1.15.5.jar"
       ]
     },
     {
@@ -4551,11 +4560,11 @@
       ]
     },
     {
-      "path": "mods/savaru-trading-1.13.1.jar",
-      "sha1": "a4964e869e17ef4596713d492a34971192cf9957",
-      "size": 201438,
+      "path": "mods/savaru-trading-1.13.2.jar",
+      "sha1": "74c7bc802d5bc6c06aa54d29cc3c3d4e675784bc",
+      "size": 201996,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-trading-1.13.1.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-trading-1.13.2.jar"
       ]
     }
   ]
