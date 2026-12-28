@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-27T03:04:32.715Z",
+  "generated": "2026-12-28T05:19:02.750Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.10",
+    "version": "v3.4.11",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/Savaru-IV-v3.4.10.zip",
-      "size": 13906177,
-      "sha1": "80b081396d01e49b9487766c5c505d3464f5fb82"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.11/Savaru-IV-v3.4.11.zip",
+      "size": 13926373,
+      "sha1": "e565356f09920cc99cd8fad7f77668a1cd2e9179"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.4.11",
+      "date": "2026-12-28",
+      "markdown": "# Savaru IV v3.4.11\n\n## Battle records\n\n- Open Records on the character screen or type `/battle` to see kills by monster, dungeon clears by difficulty and your personal DPS records.\n- Compare the top 10 players overall or by class. Select a player or class leader to see the equipment, affixes, gems, skills and talents recorded at their peak.\n- DPS counts actual damage to hostile mobs over a rolling 10 seconds. Overkill, invulnerable targets, training dummies, creative mode and operator testing are excluded. Records start with this update.\n\n## Wuji and four new dungeons\n\n- Classless players can switch Wuji between spear, staff, bow, sword, scythe and axe. Each form has four instant skills. Hold it for 10 seconds to borrow a random Unique passive. Use it to trigger a random Unique active with a 300-second cooldown.\n- Rust Foundry, Gear Citadel, Crystal Remains and Thread Workshop each have a 0.05% chance per Demon King or Inferno clear to drop their own material while Wuji is unclaimed. Combine all four and offer the result at the altar.\n- The Construction Cube can now import one of the nine earlier Uniques. Export consumes it and frees its world slot. Your weapon keeps the passive and active at 30% power with the original cooldown. Exclusive skills stay behind.\n\n## Tutorial\n\n- The tutorial can no longer be skipped by new players. Esc still opens the menu, and the controls tour picks up at the same step. If a step cannot be done, a click continues after 20 seconds.\n- Tutorial quests start and pay out by themselves. The 30 kills no longer block the way, nothing has to be ticked by hand, and key lessons finish when you press the key.\n- Nine hands-on quests: enhance, deconstruct, transfer an affix, socket a gem, repair with ash, remove a gem, break a curse, infuse and bind. The materials and a practice iron sword are given to you, with waypoints to the anvil and Infusion Station in the spawn camp.\n- A lesson on locking gear: in your inventory, move the mouse over it and press `,` (comma) so it cannot be sold by mistake.\n- The quest tracker shows tutorial quests first. Quests of other chapters no longer cover them.\n- Tip cards close with their button, and the step lists at the anvil and Infusion Station only fold away until you open the station again.\n- Players who already finished the later lessons do not have to do them again.\n\n## Changes\n\n- The Draw Speed affix gives 1 second at most, for every quality and for bows you already have.\n- The fifth area of \"Thundersnow\" no longer makes you hold out for 30 seconds. Open three ice tombs and defeat what wakes up; you may open all three at once.\n- Skill point items drop from every hostile monster again, not only from super monsters, at a 2% chance. They still cannot be traded, sold or wished for.\n- Fixed the arrow speed talent. Arrows now fly faster without a direct bonus to bow damage.\n- Server: damage numbers of summons and pets are shown to their owner.\n- Server: training dummies no longer fall to combat skills. Sneak and hit with an empty hand to pick one up.\n- Season quests: the goals for specific monsters are now one goal, 300 monsters of any kind. Kills made so far are added up, finished goals stay finished, and kills by summons and pets count.\n\n## Controls\n\n- Joining your first world after launching the game no longer reloads a key preset. Switching control modes still switches presets.\n\n## Shops\n\n- The Life Shop now sells rabbit spawn eggs for 300 each. The Combat Shop sells target dummies for 5,000 each.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.4.11\n\n## 戰績統計\n\n- 從角色介面點選「戰績」或輸入 `/battle`，按怪物種類查看擊殺數、按副本難度查看通關次數，並追蹤個人各職業最高 DPS。\n- 可切換全服與各職業前十名。點選玩家或職業榜首，查看破紀錄當下的裝備、詞綴、寶石、技能與天賦。\n- DPS 以最近 10 秒對敵對怪物造成的實際傷害計算。溢出傷害、無敵目標、試驗人偶、創造模式及管理員測試不列入。紀錄從更新後開始累計。\n\n## 第十把獨一無二武器「無機」\n\n- 未選定職業的冒險者可在槍、杖、弓、劍、鐮、斧之間切換。每種形態各有四招專屬瞬發技能。\n- **千機**　主手持有 10 秒後，隨機獲得另一把獨一無二武器的被動。變形可保留，收起就會消失。\n- **七十二變**　按使用鍵隨機發動一招獨一無二主動技能。弓形態需潛行使用。冷卻 300 秒期間，被動改為隨機銘刻，切換武器類別會重新抽取。\n- 將無機單獨放入構造解析臺，按「技能」即可編輯第五個技能槽。\n- 無機可以強化、鑲嵌寶石及使用構造解析臺，無法轉移詞綴。\n\n## 四件素材，一次獻祭\n\n世界中尚未有人取得無機時，以下副本在**魔王、煉獄**難度每次通關各有 **0.05%** 機率掉落對應素材。\n\n- **鏽海鑄場**　奪回模具、依序傾倒熔鍋，挑戰鑄場之主，取得無機之鋒。\n- **千鋸機關城**　破解拉桿機關、穿越交錯閘門，挑戰機關城守，取得無機之樞。\n- **晶骸礦脈**　擊碎相連的晶簇、引導光束，挑戰晶骸巨像，取得無機之晶。\n- **懸絲工坊**　割斷吊絲、辨認真傀儡，挑戰懸絲傀儡師，取得無機之弦。\n\n四件素材可不限排列合成**無機原胚**，再將原胚放入獻祭祭壇的主祭品欄。\n\n## 建構魔方｜承襲獨一無二\n\n每把自製武器可匯入一件獨一無二（無機除外）。導出會消耗原件並釋放祭壇名額，永久承襲原本 **30%** 強度的被動與主動，不含專屬技能。冷卻與發動條件不變，遠程形態須蹲下使用。刪除圖層不會退還原件。\n\n## 新手教學\n\n- 教學流程改為必經：第一次進入世界的按鍵教學不能再直接跳過，按 Esc 開啟選單後會從同一步繼續。某個步驟完成不了時，20 秒後可以點擊繼續。\n- 教學任務會自動接續並自動領獎，不再需要先擊殺 30 隻怪物，也不再需要手動勾選。按鍵相關的教學實際按下按鍵就會完成。\n- 新增 9 個實作任務：強化、解構、刻入詞綴、鑲嵌寶石、灰燼修復、解除鑲嵌、破咒、灌注與束縛。材料與練習用鐵劍會直接發放，並標示出生營地的鐵砧與灌注台位置。\n- 新增裝備鎖定教學：在背包把滑鼠移到裝備上按 `,`（逗號鍵）即可鎖定，避免誤賣。\n- 任務追蹤會優先顯示教學任務，不會被其他章節的任務蓋過。\n- 提示卡改為按「我知道了」才會關閉；鐵砧與灌注台的步驟清單點擊後只會收合，再次開啟時會重新顯示。\n- 已完成後段教學的玩家不會被要求重做。\n\n## 調整\n\n- 詞綴「蓄力加速」的效果上限改為 1 秒，所有品質與已經抽到的弓都適用。\n- 流程副本「雷雪」的第五區不再需要原地堅守 30 秒，改為打開三座冰墓並擊倒甦醒的亡者。三座可以一次全部打開。\n- 技能點數道具恢復由所有敵對怪物掉落，不再限定超級精英怪，機率為 2%。仍不能交易、販售或許願。\n- 修正箭矢速度天賦未生效的問題。現在能加快箭矢飛行速度，不會直接提高弓的傷害。\n- 召喚物與寵物造成的傷害，現在會對主人顯示傷害數字。\n- 訓練假人不會再被戰鬥技能打掉。空手蹲下攻擊仍可收回。\n- 賽季任務的指定怪物擊殺改為「擊殺任意怪物 300 隻」。兩個擊殺任務合併為一個，已累積的數量會保留並加總，已完成的維持完成。召喚物與寵物的擊殺也會計入。\n\n## 操作設定\n\n- 遊戲啟動後首次進入世界時不再自動載入按鍵預設。切換操作模式時仍會切換預設。\n\n## 商店\n\n- 生活商店新增兔子生怪蛋（300），戰鬥商店新增試驗人偶（5,000）。\n",
+        "zh-Hans": "# Savaru IV v3.4.11\n\n## 战绩统计\n\n- 在角色界面点击“战绩”或输入 `/battle`，按怪物种类查看击杀数、按副本难度查看通关次数，并追踪个人各职业最高 DPS。\n- 可切换全服与各职业前十名。点击玩家或职业榜首，查看破纪录时的装备、词缀、宝石、技能与天赋。\n- DPS 按最近 10 秒对敌对怪物造成的实际伤害计算。溢出伤害、无敌目标、试验人偶、创造模式和管理员测试不计入。纪录从更新后开始累计。\n\n## 无机与四座新副本\n\n- 未选职业的玩家可以在枪、杖、弓、剑、镰、斧之间切换，每种形态有四个瞬发技能。主手持有 10 秒后随机获得一把独一无二武器的被动。使用时随机发动一个主动技能，冷却 300 秒。\n- 无机尚未被领取时，通关魔王或炼狱难度的锈海铸场、千锯机关城、晶骸矿脉、悬丝工坊，各有 0.05% 概率掉落对应材料。集齐四件即可合成无机原胚并献祭。\n- 建构魔方可导入无机以外的一件独一无二武器。导出会消耗原件并释放名额，成品永久承袭 30% 强度的被动与主动，冷却不变，不含专属技能。\n\n## 新手教学\n\n- 教学流程改为必经：第一次进入世界的按键教学不能再直接跳过，按 Esc 打开菜单后会从同一步继续。某个步骤完成不了时，20 秒后可以点击继续。\n- 教学任务会自动接续并自动领奖，不再需要先击杀 30 只怪物，也不再需要手动勾选。按键相关的教学实际按下按键就会完成。\n- 添加 9 个实作任务：强化、解构、刻入词缀、镶嵌宝石、灰烬修复、解除镶嵌、破咒、灌注与束缚。材料与练习用铁剑会直接发放，并标示出生营地的铁砧与灌注台位置。\n- 添加装备锁定教学：在背包把鼠标移到装备上按 `,`（逗号键）即可锁定，避免误卖。\n- 任务追踪会优先显示教学任务，不会被其他章节的任务盖过。\n- 提示卡改为按“我知道了”才会关闭；铁砧与灌注台的步骤清单点击后只会收合，再次打开时会重新显示。\n- 已完成后段教学的玩家不会被要求重做。\n\n## 调整\n\n- 词缀“蓄力加速”的效果上限改为 1 秒，所有品质与已经抽到的弓都适用。\n- 流程副本“雷雪”的第五区不再需要原地坚守 30 秒，改为打开三座冰墓并击倒苏醒的亡者。三座可以一次全部打开。\n- 技能点数道具恢复由所有敌对怪物掉落，不再限定超级精英怪，概率为 2%。仍不能交易、出售或许愿。\n- 修复箭矢速度天赋未生效的问题。现在能加快箭矢飞行速度，不会直接提高弓的伤害。\n- 召唤物与宠物造成的伤害，现在会对主人显示伤害数字。\n- 训练假人不会再被战斗技能打掉。空手蹲下攻击仍可收回。\n- 赛季任务的指定怪物击杀改为“击杀任意怪物 300 只”。两个击杀任务合并为一个，已累积的数量会保留并加总，已完成的维持完成。召唤物与宠物的击杀也会计入。\n\n## 操作设置\n\n- 游戏启动后首次进入世界时不再自动加载按键预设。切换操作模式时仍会切换预设。\n\n## 商店\n\n- 生活商店新增兔子刷怪蛋（300），战斗商店新增试验人偶（5,000）。\n"
+      }
+    },
     {
       "title": "v3.4.10",
       "date": "2026-12-27",
@@ -4488,11 +4497,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.28.jar",
-      "sha1": "05cf61cf199d3d48b0bf592937890fcac8dfa097",
-      "size": 562547,
+      "path": "mods/savaru-growthology-0.5.29.jar",
+      "sha1": "176f6ff7f50a684aea8e67163f8d1a6375c27e1d",
+      "size": 585777,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.9/savaru-growthology-0.5.28.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.11/savaru-growthology-0.5.29.jar"
       ]
     },
     {
@@ -4504,19 +4513,19 @@
       ]
     },
     {
-      "path": "mods/savaru-seasonology-0.2.10.jar",
-      "sha1": "10211512f1770c6a2158170ae69b05d4ffbc4d04",
-      "size": 150377,
+      "path": "mods/savaru-seasonology-0.2.11.jar",
+      "sha1": "fcab4078f7e45059a404b3b953ef07e99c6085db",
+      "size": 150555,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-seasonology-0.2.10.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.11/savaru-seasonology-0.2.11.jar"
       ]
     },
     {
-      "path": "mods/svr-quests-0.7.17.jar",
-      "sha1": "b50278b90f91294f431e39f5bc3489be72d0b68a",
-      "size": 920696,
+      "path": "mods/svr-quests-0.7.18.jar",
+      "sha1": "5ec43a9424118362e24d1aeb8b8d9841a2097a0e",
+      "size": 921995,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/svr-quests-0.7.17.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.11/svr-quests-0.7.18.jar"
       ]
     },
     {
@@ -4528,27 +4537,27 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.7.jar",
-      "sha1": "e88b06adeec90b109d229f15e23322dcf76e66dd",
-      "size": 1835793,
+      "path": "mods/savaru-affixes-3.18.9.jar",
+      "sha1": "110fc8659603952c623a96ecc0a42063f94f0725",
+      "size": 1922720,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-affixes-3.18.7.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.11/savaru-affixes-3.18.9.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.5.jar",
-      "sha1": "4285d74da0a4f9d3b0da55ede8eeb9561d6794ce",
-      "size": 655174,
+      "path": "mods/savaru-dungeonology-1.15.7.jar",
+      "sha1": "15554029d1f53e9ce39de897965a99058e748c9f",
+      "size": 668197,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-dungeonology-1.15.5.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.11/savaru-dungeonology-1.15.7.jar"
       ]
     },
     {
-      "path": "mods/svr-keyhints-0.2.2.jar",
-      "sha1": "29deaf2d24a6ffc28b22b50d6bd870480724af57",
-      "size": 79529,
+      "path": "mods/svr-keyhints-0.3.0.jar",
+      "sha1": "a4cdf9b7d0965a2c1e85141e361c3e5933907788",
+      "size": 82797,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4/svr-keyhints-0.2.2.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.11/svr-keyhints-0.3.0.jar"
       ]
     },
     {
