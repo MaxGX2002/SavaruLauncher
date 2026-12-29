@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-28T19:51:18.115Z",
+  "generated": "2026-12-29T19:45:09.939Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.4.12",
+    "version": "v3.5",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.12/Savaru-IV-v3.4.12.zip",
-      "size": 13922954,
-      "sha1": "6f60834727d1ca2f0690fe3304eecdf7f686c51a"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/Savaru-IV-v3.5.zip",
+      "size": 13675706,
+      "sha1": "a10419391d00a8253773da00e065fdaaf02bb1b5"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5",
+      "date": "2026-12-30",
+      "markdown": "# Savaru IV v3.5\n\n## Update gift\n\n- Log in to the server after the update to receive 10 Transcendent Enhancement Stones, 1 wish ticket and 1 class reset ticket. Once per account.\n\n## Ten co-op staged dungeons\n\n- Ten new staged dungeons built around teamwork and fighting: Bandit Stronghold, Drowned Harbor, Plague Village, Scorched Outpost, Sandburied Legion, Moonlit Orchard, Frostguard Pass, Mushroom Barrens, Sky Garrison and Forgotten Archive. They can be done alone too.\n- Every map has eight areas and a boss, on a wider and longer route than the older staged dungeons.\n- Each area has one simple goal: kill monsters together, hold three waves, gather items, light beacons, clear nests, stand on plates at the same time, beat an ambush or an elite guard, or bring the whole party to the light. Monster numbers grow with the party.\n- They give more than ordinary dungeons: 2 extra pieces of gear (3 with three or more players), two rolls of materials and 1 Transcendent Enhancement Stone (2 on Hard and Boss, 3 on Inferno). Clear XP is doubled.\n\n## Class changes\n\n- Every active class skill that used up arrows, traps, runes or hunger now costs mana instead. Skills that had no cost stay free. The Reserve affix is now a chance for a skill to spend no mana.\n- Ninja, Sneak Attack: 4.6x damage (was 1.5x).\n- Ninja, Slice & Dice: each hit adds 15% damage (was 10%).\n- Ninja, Shadow Step: 5 s cooldown (was 12 s).\n- Ninja, Mutilate: 13.5x weapon damage.\n- Ninja, Dancing Dagger: damage coefficient 3.7 (was 1.2).\n\n## Classes and Freelancers\n\n- Self-made weapons can only use basic skills and the skills found on real weapons of the same type. They also follow class restrictions by type; a weapon outside your class works at reduced strength. Wuji is exempt.\n- Above Growthology level 50, Freelancer skills deal 30% damage and gear of other classes works at reduced strength. Levels up to 50 are not affected, and Wuji's own skills keep their full damage.\n- Freelancers now need 30,000 combat power to enter the Divine Realm.\n- Skills that come from accessories and armor now sit last on the skill bar, so they no longer push back the skills picked in your skill loadout.\n- Fixed the Kung Fu Master's usable weapons being listed as swords. They are gauntlets.\n\n## Gear quality levels\n\n- Quality now follows your Growthology level: up to Legendary before level 100, Mythic from 100, Beyond Imagination from 200, Unrivaled and Strange at 300.\n- This covers weapons, armor, off-hand items and accessories. Gear above your level cannot be worn; pieces already worn go back to your inventory, or stay on without any effect when there is no room. A weapon can be held but not used, and gives no stats.\n- Unique and self-made weapons are not affected. The tooltip shows the level an item needs.\n\n## Overflow and gems\n\n- Crit overflow: each 1% of physical crit chance above 100% now becomes 1 attack damage, 0.25 ranged damage or 0.1% physical crit damage. The max health version is unchanged.\n- Spell crit overflow: each 1% now becomes 0.1% spell crit damage or 0.1% school spell power. The generic spell power and max health versions are unchanged.\n- \"CS Crit\" is now called \"Physical Crit\" everywhere.\n- Hex Radiance: +2% of your ranged damage per hit on ranged weapons, +5% spell power on staves.\n- Welt Wrath: +2.5% spell crit chance on staves.\n- Azka Remnant: +2.5% spell cooldown reduction on staves.\n- Eternity: the item's affixes +20%, base stats +50%, max health -70%, and only one counts however many you wear. The affix bonus, and the base bonus on staves and ranged weapons, did nothing before and now work.\n- Meri Blade Shard: on staves it always deals 2% of the target's current health, whatever the gem's quality.\n\n## Self-made weapons and enhancement\n\n- Fixed normal attacks of self-made weapons ignoring weakpoint damage, Power, First Strike, Perfect Number, armor penetration, lifesteal and true damage, which left them far behind Strange weapons.\n- The Construction Cube has a shape tool: line, curve, rectangle and circle. The grip can be turned. 3D parts can be saved as a group and moved, turned and scaled together.\n- Importing an affix the weapon already has now merges the two: (own + imported) x 0.5.\n- The Supreme Enhancement Stone no longer guarantees success. It adds 60 percentage points to the current success rate, up to 100%.\n\n## Spell affix changes\n\n- Spell Cooldown: 40% at most from all sources together (gear, accessories, skills, food).\n- Mana cost reduction: 100% at most from all sources together.\n- Mana Regen affix: top value 20% (was 200%).\n- Spell Crit Chance affix: top value 15% (was 40%).\n- Elemental spell damage affixes: top value 45% (was 30%).\n- Extra spell damage on vulnerable targets: top value 230% (was 480%).\n- Burst now deals 10 + 1% of Spell Power, still once every 2 seconds.\n- Magic Overflow and Spell Precision (Flat) are removed. Spell Precision (%) is unchanged.\n- Existing gear is converted by the same ratio. The built-in affixes of unique items do not change.\n\n## Weapon affix changes\n\n- Fixed Mana Haste, Spell Cooldown and Non-Equivalent showing as negative on Deconstruction Stones and on infused or transferred affixes. Display only; the effect was always correct.\n- Execute (Flat) is removed, also from existing gear. Execute (%) is unchanged.\n- Thorn Cleaver: true damage on hit raised from 50% to 75% of the target's armor.\n- Fixed the ninja's Homing transformation: a shuriken that pierced an enemy kept circling the same target. It now turns to the next enemy.\n\n## Dungeons and Holy War\n\n- Boss difficulty now drops gear up to Beyond Imagination, and its pity reward is Beyond Imagination too. In the Crevice, only Inferno drops Unrivaled gear.\n- Inferno difficulty now costs 50 entry tickets.\n- Crevice passes no longer ignore levels. The opener needs the Worldology level of that difficulty; Inferno requires it of the whole party.\n- Skill Point items now drop more often in harder dungeons: Easy 5%, Normal 7%, Hard 10%, Boss 12%, Inferno 15%, the Crevice included. The overworld stays at 2%.\n- Luck now raises the drop chance of high-quality gear and Skill Points: every 10 luck adds 1% to the chance that gear from monsters and dungeon rewards is one quality higher, and 1% to the chance of a Skill Point per kill. Dungeon gear still never exceeds the difficulty's best quality.\n- Holy War rewards can be claimed once per player per day. Joining has no limit: every call at 10:00, 14:00, 18:00 and 22:00 is open to you, but later runs that day give no reward.\n- Holy War damage is scaled down by the size of each hit: 100% up to 100, 90% up to 1K, 80% up to 10K, 40% up to 100K, 7% up to 1M, 5% up to 10M, 1% up to 1B, and 0.1% above that.\n- Thundersnow no longer chills or slows you: its lightning adds no Slowness, and Slowness and freezing from its mobs have no effect there. Damage is unchanged.\n- The DPS dummy room is now a wide open floor without walls or a roof.\n- Fixed blank self-made weapons dropping as loot.\n\n## Food\n\n- Food can raise attack damage and monster drop rates. Every meal also grants one random bonus and one random affix effect.\n\n## Player view and interaction\n\n- Redesigned the player view: gear, held items and accessories are laid out like an inventory with full tooltips, next to attributes, skills and talents. It opens from your own battle records too.\n- Right-click a player to trade, view gear, add a friend, duel in the arena or invite to your party. Sneak first when hostile mobs are nearby.\n- The scoreboard now shows every player's ping (refreshed automatically every 5 seconds): green under 100 ms, yellow under 200 ms, red above.\n\n## Auctions and Legacyology\n\n- Skill Point items can now be gifted to other players and wished for in the wish pool. They still cannot be listed, auctioned, sold or traded face to face.\n- Up to 20 items can be auctioned at the same time across the server. Waiting time is 1 day and bidding lasts 5 minutes. Sellers can withdraw an item until someone bids.\n- A wish can carry a note (up to 40 characters), shown in the wish list, the item tooltip and the announcement. Handing in still only checks the item, amount and quality.\n- Fixed wishes for gems not being able to ask for a gem grade. With a gem chosen, the lowest and highest quality now use the 12 gem grades (Lifeless to Corrupted).\n- Deconstruction stones, enhancement stones, infusion molds, skill points, wish tickets, class reset tickets and similar materials are now kept in Legacyology saves made on the server.\n- Loading a single-player save on the server now brings its full level, experience and breakthroughs. The limit of 10 levels per day is gone. The save must still come from a world without cheats, and items of the Savaru mods (stones, molds, tickets, skill points, unique and self-made weapons) cannot be brought from single-player to the server; they stay in the save file. Extra points gained from point items are left out too.\n\n## Server performance\n\n- Attacking training dummies and hitting many targets at once now costs the server less, and so do talent calculations. At most 4 attack packets per player are counted each tick.\n- The server simulation distance is now 4 chunks instead of 5: mobs and crops farther from any player pause.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5\n\n## 更新贈禮\n\n- 更新後登入伺服器即可獲得超越的強化石 ×10、許願券 ×1、職業重製券 ×1，每個帳號限領一次。\n\n## 十個多人流程副本\n\n- 新增十張以合作與刷怪為主的流程型地城：山賊大寨、沉船港灣、瘟疫村落、焦土前哨、沙埋軍團、月下果林、霜衛關隘、蕈菇荒野、天空要塞、遺忘書庫。單人也能挑戰。\n- 每張地圖有八個區域與一名首領，路線比原本的流程型地城更寬、更長。\n- 每個區域的目標都很簡單：合力擊殺怪物、守住三波進攻、分頭收集物品、點燃烽火、清理怪物巢穴、同時站上踏板、殲滅伏兵、擊敗精英守衛，或全隊抵達光柱。怪物數量依隊伍人數增加。\n- 獎勵比一般地城多：額外 2 件裝備（三人以上通關為 3 件）、兩份素材，以及超越的強化石 ×1（困難與魔王 ×2，煉獄 ×3）。通關經驗為兩倍。\n\n## 職業修正\n\n- 所有職業的主動技能，原本消耗的箭矢、陷阱、符文與飽食度全部改為消耗魔力。原本沒有消耗的技能維持不變。詞綴「儲備」改為技能有機率不消耗魔力。\n- 忍者「偷襲」：傷害由 1.5 倍提高為 4.6 倍。\n- 忍者「切割」：每次攻擊的傷害加成由 10% 提高為 15%。\n- 忍者「暗影步」：冷卻由 12 秒縮短為 5 秒。\n- 忍者「殘害」：傷害提高為武器傷害的 13.5 倍。\n- 忍者「舞動匕首」：傷害係數由 1.2 提高為 3.7。\n\n## 職業與散人\n\n- 自製武器只能使用基礎技能，以及該類型武器原本可用的技能。自製武器也依類型受職業限制，非本職武器只能發揮部分能力。無機不受此限。\n- 成長學超過 50 級後，散人的技能只能發揮 30% 傷害，非本職裝備也只能發揮部分能力。50 級以前不受影響，無機的專屬技能不降低。\n- 散人進入神域所需的戰力提高為 30,000。\n- 飾品與防具附帶的技能改為排在快捷欄最後面，不再把技能組合選好的技能往後推。\n- 修正功夫宗師的「可使用武器」誤標為劍的問題，現在正確顯示為拳套。\n\n## 裝備等級門檻\n\n- 等級決定能使用的裝備品質：100 級以前最高傳說，100 級起可用神話，200 級起可用超乎想像，300 級才能使用無與倫比與奇異。\n- 門檻適用於武器、盔甲、副手與飾品。等級不足時無法穿戴，已經穿在身上的會自動退回背包；背包放不下時會留在身上，但不發揮任何效果。武器可以拿在手上，但無法使用，也不提供任何數值。\n- 獨一無二與自製武器不受此門檻限制。裝備說明會顯示需求等級。\n\n## 溢流與寶石\n\n- 爆擊溢流：物理爆擊率超過 100% 後，每多 1% 改為轉換 1 攻擊傷害、0.25 遠程傷害或 0.1% 物理爆擊傷害。轉換生命值的不變。\n- 法術爆擊溢流：每多 1% 改為轉換 0.1% 法術爆擊傷害或 0.1% 屬性法術強度。轉換全法術強度與生命值的不變。\n- 「CS 爆擊」統一改稱「物理爆擊」。\n- 海克光輝：遠程武器的擊中額外傷害改為遠程傷害的 2%，法杖的全法術強度改為 +5%。\n- 韋爾特之怒：法杖的法術爆擊率改為 +2.5%。\n- 阿茲卡遺骸：法杖的法術冷卻縮減改為 +2.5%。\n- 永恆：改為該裝備的詞綴效果 +20%、基礎數值 +50%、最大生命 -70%，穿戴多顆時只生效一顆。同時修正詞綴加成與法杖、遠程武器的基礎數值加成原本沒有作用的問題。\n- 梅里斷刃碎片：法杖附帶的傷害固定為目標當前生命值的 2%，不再受寶石品質影響。\n\n## 自製武器與強化\n\n- 修正自製武器的普通攻擊沒有套用弱點傷害、次方、先發制人、完美數字、護甲穿透、生命偷取與真實傷害，導致傷害遠低於奇異武器的問題。\n- 建構魔方新增形狀工具：直線、曲線、方框、圓形。握把可以調整角度。3D 零件可存成群組，一起移動、旋轉與縮放。\n- 匯入武器時，若選到自製武器已有的詞綴，兩者會合併：（原有數值＋匯入數值）× 0.5。\n- 超越的強化石不再保證成功，改為將當前強化等級的成功率再加 60 個百分點，最高 100%。\n\n## 法術詞綴調整\n\n- 法術冷卻：所有來源（裝備、飾品、技能、食物等）合計最高 40%。\n- 法力急速：所有來源合計最高 100%。\n- 法術充能：詞綴上限由 200% 改為 20%。\n- 法術爆擊機率：詞綴上限由 40% 改為 15%。\n- 各元素法術傷害（自然、奧秘、火焰、冰霜、閃電、靈魂、大地、空氣）：詞綴上限由 30% 提高為 45%。\n- 易傷下法術額外傷害：詞綴上限由 480% 改為 230%。\n- 爆裂：傷害改為 10 +（1% 法術強度），冷卻仍為 2 秒。\n- 移除「魔法溢出」與「法術精準（數值）」。「法術精準（%）」維持不變。\n- 既有裝備會依相同比例自動換算，不需要重新鑑定。獨一無二裝備的固有詞綴不變。\n\n## 武器詞綴調整\n\n- 修正「法力急速」、「法術冷卻」與「不等價」在解構石、灌注與轉移詞綴上顯示成負數的問題。只有顯示錯誤，實際效果一直正常。\n- 移除「斬殺（數值）」，既有裝備上的也會消失。「斬殺（%）」維持不變。\n- 「斬棘」命中時造成的真實傷害由目標護甲值的 50% 提高為 75%。\n- 修正忍者選用追蹤幻化後，手裡劍穿透敵人後會一直繞著同一個目標打轉的問題。現在會轉向下一個敵人。\n\n## 地城與聖戰\n\n- 魔王難度的裝備掉落最高改為超乎想像，保底獎勵也改為超乎想像。夾縫只有煉獄難度會掉落無與倫比。\n- 煉獄難度的入場券需求提高為 50 張。\n- 夾縫的專屬地城券不再無視等級。開啟者需達到該難度的世界學等級，煉獄則要求全隊達標。\n- 技能點數道具的掉落率改為依地城難度提高：簡單 5%、普通 7%、困難 10%、魔王 12%、煉獄 15%，夾縫適用相同比例。野外維持 2%。\n- 幸運現在會提高高品質裝備與技能點數的掉落機率：每 10 點幸運，怪物掉落與地城獎勵的裝備提升一階品質的機率 +1%，擊殺怪物掉落技能點數的機率 +1%。地城裝備仍不會超過該難度的最高品質。\n- 聖戰改為每人每天限領一次獎勵，參加次數不限：10:00、14:00、18:00、22:00 每一場都能參加，領過獎勵後的場次不再發獎勵。\n- 聖戰傷害依每一擊的數字分級下調：100 以內 100%、1 千以內 90%、1 萬以內 80%、10 萬以內 40%、100 萬以內 7%、1,000 萬以內 5%、10 億以內 1%，超過 10 億為 0.1%。\n- 雷雪不再有寒冷與減速：落雷不再附帶緩速，場內怪物的緩速與冰凍也不會生效。傷害不變。\n- DPS 木樁房擴大為開闊場地，移除屋頂與牆壁。\n- 修正空白的自製武器會成為戰利品掉落的問題。\n\n## 食物\n\n- 食物新增提升攻擊傷害與怪物掉落率的效果。每次進食還會隨機獲得一種額外加成與一種詞綴效果。\n\n## 戰績與互動\n\n- 重新設計查看玩家的介面，以物品欄形式顯示裝備、手持與飾品，滑鼠移上去可看完整說明，並列出屬性、技能與天賦。自己的戰績頁也能開啟。\n- 對玩家按右鍵會出現互動選單：交易、查看裝備、添加好友、競技場切磋、組隊邀請。附近有敵對生物時需要先蹲下。\n- 記分板新增「延遲」欄，顯示每位玩家的延遲（每 5 秒自動刷新）：100 毫秒以下為綠色，200 毫秒以下為黃色，以上為紅色。\n\n## 競標與傳承學\n\n- 技能點數道具現在可以贈送給其他玩家，也可以在許願池許願。仍然不能上架、競標、販售或面對面交易。\n- 發布許願時可以填寫備註（最多 40 字），會顯示在許願池列表、物品說明與許願公告。收貨仍只看物品、數量與品質。\n- 修正許願寶石時無法指定寶石品質的問題。現在選擇寶石後，最低與最高品質會改用寶石的 12 階品質（毫無生機～污染）。\n- 全伺服器最多可同時競標 20 件物品。等待時間改為 1 天，競標時間改為 5 分鐘。無人出價前，賣家可以撤回。\n- 解構石、強化石、灌注模具、技能點數、許願券、職業重製券等素材，現在都能隨伺服器上的傳承學存檔保存與讀取。\n- 單人世界的存檔讀進伺服器時，等級、經驗與等階突破會完整帶入，不再限制每天 10 等。存檔仍須來自未開作弊的世界。Savaru 模組的物品（強化石、灌注模具、各種券、技能點數、獨一無二與自製武器等）不能從單人世界帶進伺服器，仍會留在原本的存檔裡；使用點數物品取得的額外點數也不會帶入。\n\n## 伺服器順暢度\n\n- 降低攻擊練習假人、範圍攻擊與天賦計算的伺服器負擔。單一玩家每 1/20 秒最多計算 4 次攻擊封包。\n- 伺服器模擬距離由 5 改為 4 個區塊：離玩家更遠的怪物與農作物會暫停活動。\n",
+        "zh-Hans": "# Savaru IV v3.5\n\n## 更新赠礼\n\n- 更新后登录服务器即可获得超越的强化石 ×10、许愿券 ×1、职业重制券 ×1，每个帐号限领一次。\n\n## 十个多人流程副本\n\n- 添加十张以合作与刷怪为主的流程型地城：山贼大寨、沉船港湾、瘟疫村落、焦土前哨、沙埋军团、月下果林、霜卫关隘、蕈菇荒野、天空要塞、遗忘书库。单人也能挑战。\n- 每张地图有八个区域与一名首领，路线比原本的流程型地城更宽、更长。\n- 每个区域的目标都很简单：合力击杀怪物、守住三波进攻、分头收集物品、点燃烽火、清理怪物巢穴、同时站上踏板、歼灭伏兵、击败精英守卫，或全队抵达光柱。怪物数量依队伍人数增加。\n- 奖励比一般地城多：额外 2 件装备（三人以上通关为 3 件）、两份素材，以及超越的强化石 ×1（困难与魔王 ×2，炼狱 ×3）。通关经验为两倍。\n\n## 职业修正\n\n- 所有职业的主动技能，原本消耗的箭矢、陷阱、符文与饱食度全部改为消耗魔力。原本没有消耗的技能维持不变。词缀“储备”改为技能有概率不消耗魔力。\n- 忍者“偷袭”：伤害由 1.5 倍提高为 4.6 倍。\n- 忍者“切割”：每次攻击的伤害加成由 10% 提高为 15%。\n- 忍者“暗影步”：冷却由 12 秒缩短为 5 秒。\n- 忍者“残害”：伤害提高为武器伤害的 13.5 倍。\n- 忍者“舞动匕首”：伤害系数由 1.2 提高为 3.7。\n\n## 职业与散人\n\n- 自制武器只能使用基础技能，以及该类型武器原本可用的技能。自制武器也依类型受职业限制，非本职武器只能发挥部分能力。无机不受此限。\n- 成长学超过 50 级后，散人的技能只能发挥 30% 伤害，非本职装备也只能发挥部分能力。50 级以前不受影响，无机的专属技能不降低。\n- 散人进入神域所需的战力提高为 30,000。\n- 饰品与防具附带的技能改为排在快捷栏最后面，不再把技能组合选好的技能往后推。\n- 修正功夫宗师的“可使用武器”误标为剑的问题，现在正确显示为拳套。\n\n## 装备等级门槛\n\n- 等级决定能使用的装备品质：100 级以前最高传说，100 级起可用神话，200 级起可用超乎想像，300 级才能使用无与伦比与奇异。\n- 门槛适用于武器、盔甲、副手与饰品。等级不足时无法穿戴，已经穿在身上的会自动退回背包；背包放不下时会留在身上，但不发挥任何效果。武器可以拿在手上，但无法使用，也不提供任何数值。\n- 独一无二与自制武器不受此门槛限制。装备说明会显示需求等级。\n\n## 溢流与宝石\n\n- 爆击溢流：物理爆击率超过 100% 后，每多 1% 改为转换 1 攻击伤害、0.25 远程伤害或 0.1% 物理爆击伤害。转换生命值的不变。\n- 法术爆击溢流：每多 1% 改为转换 0.1% 法术爆击伤害或 0.1% 属性法术强度。转换全法术强度与生命值的不变。\n- “CS 爆击”统一改称“物理爆击”。\n- 海克光辉：远程武器的击中额外伤害改为远程伤害的 2%，法杖的全法术强度改为 +5%。\n- 韦尔特之怒：法杖的法术爆击率改为 +2.5%。\n- 阿兹卡遗骸：法杖的法术冷却缩减改为 +2.5%。\n- 永恒：改为该装备的词缀效果 +20%、基础数值 +50%、最大生命 -70%，穿戴多颗时只生效一颗。同时修正词缀加成与法杖、远程武器的基础数值加成原本没有作用的问题。\n- 梅里断刃碎片：法杖附带的伤害固定为目标当前生命值的 2%，不再受宝石品质影响。\n\n## 自制武器与强化\n\n- 修正自制武器的普通攻击没有套用弱点伤害、次方、先发制人、完美数字、护甲穿透、生命偷取与真实伤害，导致伤害远低于奇异武器的问题。\n- 建构魔方新增形状工具：直线、曲线、方框、圆形。握把可以调整角度。3D 零件可存成群组，一起移动、旋转与缩放。\n- 导入武器时，若选到自制武器已有的词缀，两者会合并：（原有数值＋导入数值）× 0.5。\n- 超越的强化石不再保证成功，改为将当前强化等级的成功率再加 60 个百分点，最高 100%。\n\n## 法术词缀调整\n\n- 法术冷却：所有来源（装备、饰品、技能、食物等）合计最高 40%。\n- 法力急速：所有来源合计最高 100%。\n- 法术充能：词缀上限由 200% 改为 20%。\n- 法术爆击概率：词缀上限由 40% 改为 15%。\n- 各元素法术伤害（自然、奥秘、火焰、冰霜、闪电、灵魂、大地、空气）：词缀上限由 30% 提高为 45%。\n- 易伤下法术额外伤害：词缀上限由 480% 改为 230%。\n- 爆裂：伤害改为 10 +（1% 法术强度），冷却仍为 2 秒。\n- 移除“魔法溢出”与“法术精准（数值）”。“法术精准（%）”维持不变。\n- 既有装备会依相同比例自动换算，不需要重新鉴定。独一无二装备的固有词缀不变。\n\n## 武器词缀调整\n\n- 修正“法力急速”、“法术冷却”与“不等价”在解构石、灌注与转移词缀上显示成负数的问题。只有显示错误，实际效果一直正常。\n- 移除“斩杀（数值）”，既有装备上的也会消失。“斩杀（%）”维持不变。\n- “斩棘”命中时造成的真实伤害由目标护甲值的 50% 提高为 75%。\n- 修正忍者选用追踪幻化后，手里剑穿透敌人后会一直绕着同一个目标打转的问题。现在会转向下一个敌人。\n\n## 地城与圣战\n\n- 魔王难度的装备掉落最高改为超乎想像，保底奖励也改为超乎想像。夹缝只有炼狱难度会掉落无与伦比。\n- 炼狱难度的入场券需求提高为 50 张。\n- 夹缝的专属地城券不再无视等级。开启者需达到该难度的世界学等级，炼狱则要求全队达标。\n- 技能点数道具的掉落率改为依地城难度提高：简单 5%、普通 7%、困难 10%、魔王 12%、炼狱 15%，夹缝适用相同比例。野外维持 2%。\n- 幸运现在会提高高品质装备与技能点数的掉落概率：每 10 点幸运，怪物掉落与地城奖励的装备提升一阶品质的概率 +1%，击杀怪物掉落技能点数的概率 +1%。地城装备仍不会超过该难度的最高品质。\n- 圣战改为每人每天限领一次奖励，参加次数不限：10:00、14:00、18:00、22:00 每一场都能参加，领过奖励后的场次不再发奖励。\n- 圣战伤害依每一击的数字分级下调：100 以内 100%、1 千以内 90%、1 万以内 80%、10 万以内 40%、100 万以内 7%、1,000 万以内 5%、10 亿以内 1%，超过 10 亿为 0.1%。\n- 雷雪不再有寒冷与减速：落雷不再附带缓速，场内怪物的缓速与冰冻也不会生效。伤害不变。\n- DPS 木桩房扩大为开阔场地，移除屋顶与墙壁。\n- 修正空白的自制武器会成为战利品掉落的问题。\n\n## 食物\n\n- 食物新增提升攻击伤害与怪物掉落率的效果。每次进食还会随机获得一种额外加成与一种词缀效果。\n\n## 战绩与互动\n\n- 重新设计查看玩家的界面，以物品栏形式显示装备、手持与饰品，鼠标移上去可看完整说明，并列出属性、技能与天赋。自己的战绩页也能开启。\n- 对玩家按右键会出现互动菜单：交易、查看装备、添加好友、竞技场切磋、组队邀请。附近有敌对生物时需要先蹲下。\n- 记分板添加“延迟”栏，显示每位玩家的延迟（每 5 秒自动刷新）：100 毫秒以下为绿色，200 毫秒以下为黄色，以上为红色。\n\n## 竞标与传承学\n\n- 技能点数道具现在可以赠送给其他玩家，也可以在许愿池许愿。仍然不能上架、竞标、贩售或面对面交易。\n- 发布许愿时可以填写备注（最多 40 字），会显示在许愿池列表、物品说明与许愿公告。收货仍只看物品、数量与品质。\n- 修正许愿宝石时无法指定宝石品质的问题。现在选择宝石后，最低与最高品质会改用宝石的 12 阶品质（毫无生机～污染）。\n- 全服务器最多可同时竞标 20 件物品。等待时间改为 1 天，竞标时间改为 5 分钟。无人出价前，卖家可以撤回。\n- 解构石、强化石、灌注模具、技能点数、许愿券、职业重制券等素材，现在都能随服务器上的传承学存档保存与读取。\n- 单人世界的存档读进服务器时，等级、经验与等阶突破会完整带入，不再限制每天 10 等。存档仍须来自未开作弊的世界。Savaru 模组的物品（强化石、灌注模具、各种券、技能点数、独一无二与自制武器等）不能从单人世界带进服务器，仍会留在原本的存档里；使用点数物品取得的额外点数也不会带入。\n\n## 服务器顺畅度\n\n- 降低攻击练习假人、范围攻击与天赋计算的服务器负担。单一玩家每 1/20 秒最多计算 4 次攻击封包。\n- 服务器模拟距离由 5 改为 4 个区块：离玩家更远的怪物与农作物会暂停活动。\n"
+      }
+    },
     {
       "title": "v3.4.12",
       "date": "2026-12-29",
@@ -3522,11 +3531,11 @@
       ]
     },
     {
-      "path": "mods/savaru-mana-fabric-1.21.1-1.5.8.jar",
-      "sha1": "9047d28c0f027f10669cec16285732750c613946",
-      "size": 61136,
+      "path": "mods/savaru-mana-fabric-1.21.1-1.5.9.jar",
+      "sha1": "15927399c10b30bacef30cf4fa34e58a94b21d99",
+      "size": 61944,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.8/savaru-mana-fabric-1.21.1-1.5.8.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-mana-fabric-1.21.1-1.5.9.jar"
       ]
     },
     {
@@ -3538,11 +3547,11 @@
       ]
     },
     {
-      "path": "mods/savaru_legacyology-0.5.4.jar",
-      "sha1": "97a54cf4da277264723fe121715a4550109d6a56",
-      "size": 150867,
+      "path": "mods/savaru_legacyology-0.5.5.jar",
+      "sha1": "64089e0e6c54349bcb4396de8fc933d85ab70c31",
+      "size": 152991,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru_legacyology-0.5.4.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru_legacyology-0.5.5.jar"
       ]
     },
     {
@@ -4515,11 +4524,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.30.jar",
-      "sha1": "9dc2f1a71560f01276569ce8253f7de5ce110eb9",
-      "size": 589098,
+      "path": "mods/savaru-growthology-0.5.31.jar",
+      "sha1": "60f585ff4a083a9656f88fe4666af4146f17304b",
+      "size": 620124,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.12/savaru-growthology-0.5.30.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-growthology-0.5.31.jar"
       ]
     },
     {
@@ -4539,35 +4548,35 @@
       ]
     },
     {
-      "path": "mods/svr-quests-0.7.18.jar",
-      "sha1": "5ec43a9424118362e24d1aeb8b8d9841a2097a0e",
+      "path": "mods/svr-quests-0.7.19.jar",
+      "sha1": "530bd1b0db774c4a36336d9994d3db89f2cbc23b",
       "size": 921995,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.11/svr-quests-0.7.18.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/svr-quests-0.7.19.jar"
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.25.jar",
-      "sha1": "2ab74be232ebee225e851a729ca82a012c6297dc",
-      "size": 418275,
+      "path": "mods/savaru-worldology-1.3.26.jar",
+      "sha1": "33de8515692d19c5d8406e675574a45f5f15d0ab",
+      "size": 418372,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.12/savaru-worldology-1.3.25.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-worldology-1.3.26.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.10.jar",
-      "sha1": "7cf0fda1e783894f3a10ac1903b7bcc3987d0831",
-      "size": 1926420,
+      "path": "mods/savaru-affixes-3.18.11.jar",
+      "sha1": "8dc48f7d2cf0fa1e570a30644a16618ab6bca3d9",
+      "size": 1948096,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.12/savaru-affixes-3.18.10.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-affixes-3.18.11.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.8.jar",
-      "sha1": "471e41ebe76611415f1757ec54c283d6f27416c5",
-      "size": 686417,
+      "path": "mods/savaru-dungeonology-1.15.9.jar",
+      "sha1": "1bbf6cee2b180fb5061319cf548911072451a870",
+      "size": 701895,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.12/savaru-dungeonology-1.15.8.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-dungeonology-1.15.9.jar"
       ]
     },
     {
@@ -4587,11 +4596,11 @@
       ]
     },
     {
-      "path": "mods/savaru-trading-1.13.2.jar",
-      "sha1": "74c7bc802d5bc6c06aa54d29cc3c3d4e675784bc",
-      "size": 201996,
+      "path": "mods/savaru-trading-1.14.0.jar",
+      "sha1": "6e1a119424e301cb8c8c6195393f7eccf9be065f",
+      "size": 208902,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.10/savaru-trading-1.13.2.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-trading-1.14.0.jar"
       ]
     }
   ]
