@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-30T03:48:02.971Z",
+  "generated": "2026-12-30T15:34:33.159Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.5.1",
+    "version": "v3.5.2",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/Savaru-IV-v3.5.1.zip",
-      "size": 13676301,
-      "sha1": "c8786f42d5e6a3851bab5d583b88585fb91a47e5"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/Savaru-IV-v3.5.2.zip",
+      "size": 13692222,
+      "sha1": "a9c24c106e83e420b6a40c75631dd1077ec90018"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5.2",
+      "date": "2026-12-30",
+      "markdown": "# Savaru IV v3.5.2\n\n## Classes\n\n- Every swing of the nine melee classes (Warrior, Paladin, Barbarian, Ninja, Pugilist, Kung Fu Master, Black Samurai, Witcher, Bard) also deals half its damage to enemies within 3.5 blocks that it did not hit, up to 8. Hitting several targets with one swing no longer lowers the damage.\n- **Warrior**: every hit sends out a sword wave that pierces enemies up to 10 blocks ahead. Three new class skills: Spinning Cleave, Ground Slam and Whirlwind.\n- **Paladin**: Judgement, Consecrate and Immolation deal much more damage.\n- **Barbarian**: the lower your health, the higher your damage, up to 3x. Apprehend deals more damage.\n- **Barbarian**: lifesteal is now limited to 3% of maximum health per second below 30% health, and 0.5% above it. Food, potions, natural regeneration and healing from others are not affected.\n- **Ninja**: within 10 seconds after Shadowstep or Vanish, the next hit deals 4x damage with full splash. Fixed throwing knives failing to home in at close range.\n- **Pugilist**: each hit adds 10% damage, up to 10 stacks, lost after 5 seconds without a hit. Belial Smashing deals 5x damage.\n- **Kung Fu Master**: martial skills deal 4x damage. Uppercut, Slobberknocker and Dunk also hit enemies within 4.5 blocks.\n- **Witcher**: Aard and Igni have half the cooldown and twice the damage.\n- **Bard**: attack skills are stronger, and songs deal 15% more damage for each other player within 24 blocks, up to 5.\n- **Priest**: Holy Light and Penance deal much more damage to enemies. Healing is unchanged.\n- **Druid**: attack skills deal much more damage.\n- **Soul Warden**: Spirit Bolts, summons and the Ancestral Totem deal much more damage. Skill talents now also strengthen summons and totems, and totem damage counts as yours. A totem lasts at most 30 seconds.\n- Frost Shield no longer slows you down.\n\n## Growthology\n\n- New growth skills: Nature Power and Soul Power. Talent nodes for either one also give 40% of their effect to the other.\n- Skills that come with class gear are placed on that class's skill bar and use its talents. If you remove one, it stays removed.\n\n## Rankings\n\n- Four new rankings: overworld damage, training dummy, damage taken and reflected damage, each by day, week and season.\n- Prizes for the top three of each ranking:\n  - Day: Enhancement Stones, 12 for first place, 5 for second and third\n  - Week: 5 Enhancement Success Tickets and 3 Infusion Molds\n  - Season: 23 Transcendent Enhancement Stones, 1 Wish Ticket, 1 Respec Point and an exclusive title, given out when the season ends\n- If you place in several rankings of the same period, each further prize is halved.\n\n## Titles\n\n- New titles with moving colours.\n- The dungeon party panel and the clear summary show each player's title.\n\n## Dungeons\n\n- Dungeon entry tickets drop at 11.2% instead of 2.5%.\n- Clear gold from unique-weapon dungeons goes straight into your purse.\n- Kills finished by true damage, poison and similar effects now also drop skill points, dungeon passes and season gear.\n- Thundersnow: monsters no longer spawn outside the barrier, and nothing slows you there.\n- Darker sky in bright dungeons such as Thundersnow.\n- The Holy War boss has a third more health for every fighter after the first, and the shortest possible fight grows by the same share.\n- Holy War damage is shown as a share of the party's total.\n- The dungeon list shows the materials a clear can give behind each name, and can be searched by material.\n\n## World boss\n\n- The world boss no longer appears next to players whose X or Z is beyond 5000.\n\n## Equipment\n\n- The quality you can pick on a wish ticket is limited by your Growthology level, like the gear gate: Legendary below 100, Mythic below 200, Beyond below 300, Unrivaled from 300. A ticket set above the limit is kept until you pick again.\n- Self-made one-handed swords and polearms work at full strength for every class and for Freelancers. Other self-made weapons keep their class limits.\n- Locked equipment cannot be dropped.\n- Tutorial: the lock lesson shows its key clearly, and the Transcendent Enhancement Stone and Ash repair texts show the current numbers.\n- Fixed low FPS while holding a self-made weapon.\n\n## Convenience\n\n- Players who use the pack from the QQ group: the pack now has a built-in update check. It compares with the newest version when the game starts and applies the update after the game closes.\n- Search in JEI, the exchange and the storage terminal supports pinyin.\n\n## Character saves\n\n- When you load a save on a server, items, accessories, purse, ender chest and points from point items are the server's; the save only brings back levels and talents.\n- Loading the same character keeps what it has now. Switching to another character gives back what that one had when you left it.\n\n## Fixes\n\n- Talents and skills learned with points earned on the server are kept after loading a single-player save.\n- Fixed part of a reward falling on the ground when the inventory was nearly full.\n- Coins no longer show a quick-sell price.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5.2\n\n## 職業\n\n- 九個近戰職業（戰士、聖光騎士、野蠻人、忍者、拳王、功夫宗師、黑武士、獵魔巫師、吟遊詩人）的每一刀，會對周圍 3.5 格內沒打到的敵人造成一半傷害，最多 8 隻。一刀打中多個目標時，傷害也不再分散降低。\n- **戰士**：每次攻擊命中都會放出劍氣，貫穿前方 10 格內的敵人。新增三個專屬技能：切割、撼地重擊、旋風斬。\n- **聖光騎士**：審判、奉獻、焚燬的傷害大幅提高。\n- **野蠻人**：生命越低傷害越高，最多 3 倍。擒拿傷害提高。\n- **野蠻人**：吸血回復設有上限，生命低於 30% 時每秒最多回復 3% 最大生命，高於 30% 時每秒最多 0.5%。食物、藥水、自然恢復與隊友治療不受影響。\n- **忍者**：使用暗影步或消失後 10 秒內，下一刀傷害 4 倍，周圍敵人受到全額濺射。修正飛鏢在近距離無法追蹤命中的問題。\n- **拳王**：每次命中傷害 +10%，最多 10 層，5 秒沒有命中就消失。火龍拳傷害 5 倍。\n- **功夫宗師**：武術技能傷害 4 倍，升龍拳、重拳出擊、灌籃會震傷 4.5 格內的敵人。\n- **獵魔巫師**：阿爾德與伊格尼的冷卻減半，傷害加倍。\n- **吟遊詩人**：攻擊技能傷害提高，24 格內每有一名其他玩家，詩歌傷害 +15%，最多 5 人。\n- **牧師**：聖光術與懺悔對敵人的傷害大幅提高，治療量不變。\n- **德魯伊**：攻擊技能的傷害大幅提高。\n- **靈魂守護**：靈體之矢、召喚物與先祖圖騰的傷害大幅提高。技能天賦現在也會強化召喚物與圖騰，圖騰的傷害會算進自己的輸出。先祖圖騰最多存在 30 秒。\n- 寒冰護盾不再讓自己減速。\n\n## 成長學\n\n- 新增「自然強度」與「靈魂強度」兩個成長技能。天賦樹中這兩種強度的節點，會互相提供 40% 的效果。\n- 職業裝備附帶的技能，會自動放進該職業的技能欄並吃到職業天賦。自己移除後不會再被放回。\n\n## 排行榜\n\n- 新增四種排行榜：主世界輸出、DPS 木樁、承受傷害、反傷，各分為日、週、賽季。\n- 每個榜的前三名可獲得獎勵：\n  - 日榜：強化石，第一名 12 顆，第二與第三名 5 顆\n  - 週榜：強化成功券 ×5、灌注模具 ×3\n  - 賽季榜：超越的強化石 ×23、許願券 ×1、重製點數 ×1 與專屬稱號，賽季結算後發送\n- 同一期登上多個榜時，之後的每一份獎勵依序減半。\n\n## 稱號\n\n- 新增會流動變色的稱號。\n- 地城的隊伍面板與通關統計會顯示玩家的稱號。\n\n## 地城\n\n- 地城入場券的掉落率由 2.5% 提高為 11.2%。\n- 夜叉、雷雪等獨一無二地城的通關金幣直接存入錢包。\n- 真實傷害、中毒等效果收尾的擊殺，現在也會掉落技能點數、專屬地城券與賽季裝備。\n- 雷雪：怪物不再生成在空氣牆外，也不會再受到任何減速。\n- 雷雪等較亮的地城，背景天空調暗。\n- 聖戰王的血量隨參戰人數提高：每多一人增加三分之一，擊敗所需的最短時間也等比例變長。\n- 聖戰的傷害統計改為顯示佔全隊的百分比。\n- 地城選單在名稱後方列出通關可能獲得的素材，也可以用素材名稱搜尋地城。\n\n## 世界王\n\n- 世界王不再出現在 X 或 Z 座標超過 5000 的玩家身邊。\n\n## 裝備\n\n- 許願券能選擇的品質依成長學等級限制，與裝備門檻相同：100 級前最高傳說，200 級前最高神話，300 級前最高超乎想像，300 級起可選無與倫比。先前選好的品質若超過限制，許願券會保留，重新選擇後即可使用。\n- 自製的單手劍與長柄武器，所有職業與散人都能發揮完整效果。其他自製武器維持原本的職業限制。\n- 鎖定的裝備無法丟出。\n- 新手教學：「鎖定裝備」清楚標示要按的按鍵，超越的強化石與灰燼修復的說明更新為目前的數值。\n- 修正手持自製武器時掉幀的問題。\n\n## 便利\n\n- 使用 QQ 群整合包的玩家：整合包內建更新檢查，開遊戲時自動比對最新版本，關閉遊戲後套用。\n- JEI、交易所與儲存終端的搜尋支援拼音，例如輸入 fms 可以找到附魔書。\n\n## 角色存檔\n\n- 在伺服器讀檔時，物品、飾品、錢包、終界箱與點數物品取得的點數一律以伺服器為準，存檔只帶回等級與天賦。\n- 讀回同一個角色，會維持身上現有的東西；換成另一個角色，會拿回離開那個角色時的東西。\n\n## 修正\n\n- 讀取單人存檔後，用伺服器的點數學會的天賦與技能會保留，不需要重新點。\n- 修正背包快滿時，獎勵會有一部分掉在地上的問題。\n- 錢幣的說明欄不再顯示快速出售的價格。\n",
+        "zh-Hans": "# Savaru IV v3.5.2\n\n## 职业\n\n- 九个近战职业（战士、圣光骑士、野蛮人、忍者、拳王、功夫宗师、黑武士、猎魔巫师、吟游诗人）的每一刀，会对周围 3.5 格内没打到的敌人造成一半伤害，最多 8 只。一刀打中多个目标时，伤害也不再分散降低。\n- **战士**：每次攻击命中都会放出剑气，贯穿前方 10 格内的敌人。添加三个专属技能：切割、撼地重击、旋风斩。\n- **圣光骑士**：审判、奉献、焚毁的伤害大幅提高。\n- **野蛮人**：生命越低伤害越高，最多 3 倍。擒拿伤害提高。\n- **野蛮人**：吸血回复设有上限，生命低于 30% 时每秒最多回复 3% 最大生命，高于 30% 时每秒最多 0.5%。食物、药水、自然恢复与队友治疗不受影响。\n- **忍者**：使用暗影步或消失后 10 秒内，下一刀伤害 4 倍，周围敌人受到全额溅射。修正飞镖在近距离无法追踪命中的问题。\n- **拳王**：每次命中伤害 +10%，最多 10 层，5 秒没有命中就消失。火龙拳伤害 5 倍。\n- **功夫宗师**：武术技能伤害 4 倍，升龙拳、重拳出击、灌篮会震伤 4.5 格内的敌人。\n- **猎魔巫师**：阿尔德与伊格尼的冷却减半，伤害加倍。\n- **吟游诗人**：攻击技能伤害提高，24 格内每有一名其他玩家，诗歌伤害 +15%，最多 5 人。\n- **牧师**：圣光术与忏悔对敌人的伤害大幅提高，治疗量不变。\n- **德鲁伊**：攻击技能的伤害大幅提高。\n- **灵魂守护**：灵体之矢、召唤物与先祖图腾的伤害大幅提高。技能天赋现在也会强化召唤物与图腾，图腾的伤害会算进自己的输出。先祖图腾最多存在 30 秒。\n- 寒冰护盾不再让自己减速。\n\n## 成长学\n\n- 添加“自然强度”与“灵魂强度”两个成长技能。天赋树中这两种强度的节点，会互相提供 40% 的效果。\n- 职业装备附带的技能，会自动放进该职业的技能栏并吃到职业天赋。自己移除后不会再被放回。\n\n## 排行榜\n\n- 添加四种排行榜：主世界输出、DPS 木桩、承受伤害、反伤，各分为日、周、赛季。\n- 每个榜的前三名可获得奖励：\n  - 日榜：强化石，第一名 12 颗，第二与第三名 5 颗\n  - 周榜：强化成功券 ×5、灌注模具 ×3\n  - 赛季榜：超越的强化石 ×23、许愿券 ×1、重制点数 ×1 与专属称号，赛季结算后发送\n- 同一期登上多个榜时，之后的每一份奖励依序减半。\n\n## 称号\n\n- 添加会流动变色的称号。\n- 地城的队伍面板与通关统计会显示玩家的称号。\n\n## 地城\n\n- 地城入场券的掉落率由 2.5% 提高为 11.2%。\n- 夜叉、雷雪等独一无二地城的通关金币直接存入钱包。\n- 真实伤害、中毒等效果收尾的击杀，现在也会掉落技能点数、专属地城券与赛季装备。\n- 雷雪：怪物不再生成在空气墙外，也不会再受到任何减速。\n- 雷雪等较亮的地城，背景天空调暗。\n- 圣战王的血量随参战人数提高：每多一人增加三分之一，击败所需的最短时间也等比例变长。\n- 圣战的伤害统计改为显示占全队的百分比。\n- 地城菜单在名称后方列出通关可能获得的素材，也可以用素材名称搜索地城。\n\n## 世界王\n\n- 世界王不再出现在 X 或 Z 座标超过 5000 的玩家身边。\n\n## 装备\n\n- 许愿券能选择的品质依成长学等级限制，与装备门槛相同：100 级前最高传说，200 级前最高神话，300 级前最高超乎想像，300 级起可选无与伦比。先前选好的品质若超过限制，许愿券会保留，重新选择后即可使用。\n- 自制的单手剑与长柄武器，所有职业与散人都能发挥完整效果。其他自制武器维持原本的职业限制。\n- 锁定的装备无法丢出。\n- 新手教学：“锁定装备”清楚标示要按的按键，超越的强化石与灰烬修复的说明更新为目前的数值。\n- 修正手持自制武器时掉帧的问题。\n\n## 便利\n\n- 使用 QQ 群整合包的玩家：整合包内置更新检查，开游戏时自动比对最新版本，关闭游戏后应用。\n- JEI、交易所与保存终端的搜索支持拼音，例如输入 fms 可以找到附魔书。\n\n## 角色存档\n\n- 在服务器读档时，物品、饰品、钱包、终界箱与点数物品取得的点数一律以服务器为准，存档只带回等级与天赋。\n- 读回同一个角色，会维持身上现有的东西；换成另一个角色，会拿回离开那个角色时的东西。\n\n## 修正\n\n- 读取单人存档后，用服务器的点数学会的天赋与技能会保留，不需要重新点。\n- 修正背包快满时，奖励会有一部分掉在地上的问题。\n- 钱币的说明栏不再显示快速出售的价格。\n"
+      }
+    },
     {
       "title": "v3.5.1",
       "date": "2026-12-30",
@@ -3547,11 +3556,11 @@
       ]
     },
     {
-      "path": "mods/savaru_legacyology-0.5.6.jar",
-      "sha1": "8bd570e68a286a4f224116c352bd035d38b999f1",
-      "size": 153431,
+      "path": "mods/savaru_legacyology-0.5.7.jar",
+      "sha1": "673f769b2be7562be7aecc5ca4962bb2fda767ad",
+      "size": 157959,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru_legacyology-0.5.6.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru_legacyology-0.5.7.jar"
       ]
     },
     {
@@ -4500,19 +4509,19 @@
       ]
     },
     {
-      "path": "mods/savaru-storageology-1.4.3.jar",
-      "sha1": "a2f9cf1bd85d28336a701f49e1ea6f4e8a2e40e7",
-      "size": 136354,
+      "path": "mods/savaru-storageology-1.4.4.jar",
+      "sha1": "0e80897e15568999e7a5f47f305a9256da178a54",
+      "size": 137962,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.12/savaru-storageology-1.4.3.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-storageology-1.4.4.jar"
       ]
     },
     {
-      "path": "mods/savaru-inv-fabric-1.21.1-2.2.9.jar",
-      "sha1": "174f216a989733e8163a6a085cc170398ce50ae1",
-      "size": 86785,
+      "path": "mods/savaru-inv-fabric-1.21.1-2.2.10.jar",
+      "sha1": "c46c3db3c90b299e105baf4d8ef451126cc4cd8a",
+      "size": 86786,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.7/savaru-inv-fabric-1.21.1-2.2.9.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-inv-fabric-1.21.1-2.2.10.jar"
       ]
     },
     {
@@ -4524,11 +4533,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.33.jar",
-      "sha1": "95580de590dee4ea779e2cbd21f9d98d720e61cb",
-      "size": 620858,
+      "path": "mods/savaru-growthology-0.5.34.jar",
+      "sha1": "fafca2499a5944a480fc6d224825697f0b1f97ce",
+      "size": 657464,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-growthology-0.5.33.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-growthology-0.5.34.jar"
       ]
     },
     {
@@ -4540,43 +4549,43 @@
       ]
     },
     {
-      "path": "mods/savaru-seasonology-0.2.12.jar",
-      "sha1": "c47587820a4ce20a21abf39579a77150f77cf465",
-      "size": 151223,
+      "path": "mods/savaru-seasonology-0.2.13.jar",
+      "sha1": "a916b3d18e59cae2966c5a36b283ad8dc033cde8",
+      "size": 151307,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.12/savaru-seasonology-0.2.12.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-seasonology-0.2.13.jar"
       ]
     },
     {
-      "path": "mods/svr-quests-0.7.19.jar",
-      "sha1": "530bd1b0db774c4a36336d9994d3db89f2cbc23b",
-      "size": 921995,
+      "path": "mods/svr-quests-0.7.20.jar",
+      "sha1": "dc7235bd1bfaf29f680281f9dea15256d8ce4c78",
+      "size": 925051,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/svr-quests-0.7.19.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/svr-quests-0.7.20.jar"
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.27.jar",
-      "sha1": "0013facfa209b1a517269b4392c15be6ef29eabb",
-      "size": 418475,
+      "path": "mods/savaru-worldology-1.3.28.jar",
+      "sha1": "cc73118ce0a99707ba2f8daab58dedc40884d05e",
+      "size": 418675,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-worldology-1.3.27.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-worldology-1.3.28.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.14.jar",
-      "sha1": "057ef75ff8ff9d3f87d60b6c3809a4f9b023a156",
-      "size": 1959067,
+      "path": "mods/savaru-affixes-3.18.15.jar",
+      "sha1": "3a34024cfda839da082b9faa15c48cd4c72d022f",
+      "size": 1967797,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-affixes-3.18.14.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-affixes-3.18.15.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.11.jar",
-      "sha1": "0efc7a1bf61bf550ece0b289028b4777184b26d0",
-      "size": 706895,
+      "path": "mods/savaru-dungeonology-1.15.13.jar",
+      "sha1": "cc9b0a30d2af7d33efd07d75614aa030a7133001",
+      "size": 714251,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-dungeonology-1.15.11.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-dungeonology-1.15.13.jar"
       ]
     },
     {
@@ -4596,11 +4605,19 @@
       ]
     },
     {
-      "path": "mods/savaru-trading-1.15.0.jar",
-      "sha1": "92ed30a89b04d38244add7e3fa277692c58d2b15",
-      "size": 211378,
+      "path": "mods/savaru-trading-1.15.2.jar",
+      "sha1": "ffdf96f96761bf981520aefd9c4b89cbd558b784",
+      "size": 218655,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-trading-1.15.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-trading-1.15.2.jar"
+      ]
+    },
+    {
+      "path": "mods/jecharacters-fabric-4.5.19.jar",
+      "sha1": "139abf48524ea0c95e81cd07e85ec18962d9c5c3",
+      "size": 250221,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/6679/733/jecharacters-fabric-4.5.19.jar"
       ]
     }
   ]
