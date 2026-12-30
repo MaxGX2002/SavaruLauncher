@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-29T19:45:09.939Z",
+  "generated": "2026-12-30T03:48:02.971Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.5",
+    "version": "v3.5.1",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/Savaru-IV-v3.5.zip",
-      "size": 13675706,
-      "sha1": "a10419391d00a8253773da00e065fdaaf02bb1b5"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/Savaru-IV-v3.5.1.zip",
+      "size": 13676301,
+      "sha1": "c8786f42d5e6a3851bab5d583b88585fb91a47e5"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5.1",
+      "date": "2026-12-30",
+      "markdown": "# Savaru IV v3.5.1\n\n## Compensation\n\n- Every account gets this once when it joins after the update: 1 Respec Point, 15 Transcendent Enhancement Stones, 5 Infusion Molds and 3 Dungeon Passes for the Crevice (Boss).\n\n## Enhancement\n\n- The Transcendent Enhancement Stone now has a fixed 80% success rate (100% for +1). A failure only uses up the stone: the item keeps its enhancement level and never becomes a Failed item.\n\n## Durability\n\n- Ash now repairs 20% of the maximum durability each (was 5%) for 1 level each (was 5).\n- With a stack of ash in the anvil, one take uses as many as the damage needs: one Shift-click repairs the item and the rest of the ash stays.\n- A weapon now loses 1 durability per 5 monsters killed (was 1 per monster).\n- Dying now takes 45% of the maximum durability from held and worn equipment (was 15%). Deaths in the arena still cost nothing, and unique equipment, self-made equipment and equipment with an Eternity gem are not affected. Repair in time: equipment that has run out of durability can break.\n\n## Enchanting tables\n\n- Removed the Enchanting Infuser and the Advanced Enchanting Infuser. Those already placed in the world or kept in bags and chests turn into vanilla enchanting tables. Enchantments already on your equipment stay.\n\n## Announcements and notices\n\n- Announcements now have their own place at the top of the screen and are shown one after another, so other system messages no longer push them away.\n- The chat page has a new Notices channel for ordinary messages such as monster invasions and clean-up warnings. The Announcements channel keeps server announcements, Holy War and world boss calls, PvP challenges and new wishes only.\n- The monster invasion message in a safe zone shows at most once every 5 minutes.\n\n## Holy War\n\n- The chat gives a reminder 10 minutes before the Holy War opens, and a countdown is shown at the top of the screen for the last 5 minutes.\n\n## Equipment requirements\n\n- Strange equipment now needs Worldology level 750 (was 300). The others stay: Mythic 100, Beyond 200, Unrivaled 300.\n- Below that level, worn Strange equipment is taken off into your bags, and a weapon in the hand has no effect.\n\n## Sacrifice Altar\n\n- Equipment rarity can now only be rerolled at the Sacrifice Altar. The anvil no longer takes emeralds or echo shards for it. Changing one affix with a Nether Star works as before.\n- Put identified equipment in the centre of the altar together with meat, a gem and a material. Results: Epic 74%, Legendary 25%, Beyond 0.99%, Unrivaled 0.01%, the same as the echo shard had.\n- All affixes are rolled anew for the type of equipment. Enhancement level, gems and transferred affixes stay.\n- A failure uses up the offerings and brings the penalties, but the equipment stays. Unique, self-made and Strange equipment cannot be rerolled.\n\n## Crevice\n\n- Crevice passes no longer have a Worldology level requirement: every difficulty can be opened at any level, Inferno included.\n- \"Retry\" now works after a Crevice clear: it uses up another Crevice pass of the same difficulty from your inventory.\n- Monsters in the Crevice drop everything half as often, equipment, gems and common ores included. The Golden Divine Pig and the barrels are unchanged.\n- Crevice Dungeon Passes drop far less: 0.2% instead of 1% from monsters elsewhere, 1% instead of 5% inside a Boss or Inferno crevice.\n- Class Reset Tickets drop at 0.02% instead of 0.05%.\n- Coins and rare materials are cut further: on average one rare material and one stack of coins per 28 monsters each.\n- Infusion Molds and Transcendent Enhancement Stones now drop from the Golden Divine Pig only, no longer from monsters or barrels: 1-3 molds and 1-2 stones on Boss and Inferno, one of each on Hard.\n\n## Other dungeons\n\n- Every dungeon but the Crevice drops a little more: a clear has a 20% chance of one more piece of equipment (one more gem in the Gemstone Hollow) and a 20% chance of one more material, and monsters inside drop equipment, gems, identification tickets and Dungeon Passes one fifth more often.\n- Dungeons that had no reward of their own now give every player one material on a clear, more on higher difficulties:\n  - Enhancement Stone: Apocalypse City, Rustbound Mine\n  - Ash: Spider Cave, Shadow Coffin\n  - Deconstruction Stone: Bone Forest, Ender Sanctum\n  - Curse-breaking Stone: Hushed Deep, Twin Gate Descent\n  - Gem Polymer: Goldhoard Burrows, Cinderfall Descent\n  - Netherite Upgrade template: End Realm, Wither Realm\n- The dungeon menu shows the material.\n- Dungeon entry tickets now drop at 2.5%.\n- Fixed ordinary players being able to change the whole server's settings on the dungeon settings page. Only operators can now. External dungeon portals, which had been switched on that way, are off again and open the dungeon menu.\n\n## Co-op objective dungeons\n\n- Fixed a whole strip of ground missing further along the way in the ten co-op objective dungeons, which cut the path and made them impossible to clear.\n\n## Unique weapon dungeons\n\n- Starfall Trail, End Mountains, Yaksha, Thundersnow, Rust Foundry, Gear Citadel, Crystal Remains and Thread Workshop: each player has an extra 15% chance of 1 Transcendent Enhancement Stone on a clear, on every difficulty.\n- A clear there also pays each player gold coins: 2 on Easy, 3 on Normal, 5 on Hard, 8 on Boss, 12 on Inferno.\n\n## Thundersnow\n\n- Fixed frost attacks still slowing you down heavily. No cold or slowness effect works on you inside Thundersnow now.\n\n## Exchange\n\n- The seller pays a commission on a sale, by bands: 3% up to 100 gold, 8% on the part from 100 to 1,000 gold, 15% on the part above 1,000. It applies to listings, auctions and the reward for fulfilling a wish; cancelling and refunds are free.\n- The shops have a new Daily tab: 5 Transcendent Enhancement Stones and 5 Infusion Molds a day for each player, at 200, 400, 800, 1,600 and 3,200 gold. It resets at midnight.\n\n## Skill points\n\n- A Wish Ticket now costs 1,750 skill points instead of 500.\n\n## Arrows\n\n- Right-click with a special arrow in the hand (tipped, spectral, with affixes and so on) and your next shots use it, one per shot.\n- When none is left or you switch weapons, the free plain arrows are back. Right-clicking it again, or a plain arrow, cancels it too.\n- Special arrows in your bags are no longer shot unless you choose them.\n\n## Weapons\n\n- Fixed the main-hand weapon sometimes vanishing and turning into the off-hand one during an off-hand attack.\n- Fixed attacks breaking off when hitting right after picking up a weapon with the Charge inscription.\n\n## Style books (move books)\n\n- Style books no longer drop from chests and monsters. The ones you already have still work and can be traded. Combat Styles accessories and weapons drop as often as before.\n\n## Legacyology\n\n- Fixed loading a single-player save wiping the skill points and talent points you had gained from items on the server. They stay now.\n- Extra points that a single-player save brings along still do not come to the server.\n- Skills, talents, spell variants and points lost through loading a save during v3.5 are put back with this update. Everything gained since then is kept.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5.1\n\n## 補償\n\n- 更新後上線的每個帳號可獲得一次：重製點數 ×1、超越的強化石 ×15、灌注模具 ×5、專屬地城券：夾縫（魔王）×3。\n\n## 強化\n\n- 超越的強化石改為固定 80% 成功率（+1 為 100%）。失敗時只消耗強化石，裝備保留原本的強化等級，不會變成失敗品。\n\n## 裝備耐久\n\n- 灰燼修復由每份 5% 提高為 20% 最大耐久，每份只需 1 等級（原本 5 等級）。\n- 在鐵砧放入一疊灰燼時，會一次用掉修滿所需的數量，按住 Shift 點一下就能修好，剩下的灰燼會留在鐵砧。\n- 武器改為每擊殺 5 隻怪物才消耗 1 點耐久（原本每隻 1 點）。\n- 死亡時，手持與穿戴的裝備改為扣除 45% 最大耐久（原本 15%）。競技場內死亡仍不扣除，獨一無二、自製裝備與鑲有永恆的裝備不受影響。請記得及時修復，耐久耗盡的裝備可能損壞。\n\n## 附魔台\n\n- 移除高階附魔台與進階高階附魔台。已經放置在世界中，以及放在背包與箱子裡的，都會自動變成原版附魔台。裝備上已有的附魔不受影響。\n\n## 公告與系統通知\n\n- 公告改為獨立顯示在畫面上方，多則公告會依序輪播，不再被其他系統訊息蓋掉。\n- 聊天頁新增「系統通知」頻道，怪物入侵、清理提醒等一般訊息移到這裡。「公告頻道」只保留伺服器公告、聖戰、世界王、PvP 挑戰與新的願望。\n- 安全區域的怪物入侵提示改為每 5 分鐘最多顯示一次。\n\n## 聖戰\n\n- 聖戰開放報名前 10 分鐘會在聊天欄提醒，剩下 5 分鐘時畫面頂部會顯示倒數計時。\n\n## 裝備門檻\n\n- 奇異裝備改為世界學等級 750 才能裝備與使用（原本 300 級）。其他品質不變：神話 100、超乎想像 200、無與倫比 300。\n- 等級不足時，已穿戴的奇異裝備會自動卸下放回背包，武器拿在手上不會有任何效果。\n\n## 獻祭壇\n\n- 刷新裝備稀有度改為只能在獻祭壇進行，鐵砧不再接受綠寶石與回聲碎片。地獄之星更換一條詞綴的功能不變。\n- 把已鑑定的裝備放進獻祭壇中央，再放齊肉類、寶石與材料即可獻祭。結果為史詩 74%、傳說 25%、超乎想像 0.99%、無與倫比 0.01%，與原本的回聲碎片相同。\n- 詞綴會依裝備類型全部重新抽取，強化等級、寶石與轉移詞綴不變。\n- 獻祭失敗時供品消耗並受到懲罰，但裝備會保留。獨一無二、自製武器與奇異裝備不能刷新。\n\n## 夾縫\n\n- 夾縫的專屬地城券取消世界學等級限制，任何等級都能開啟所有難度，包含煉獄。\n- 夾縫通關後可以使用「重新挑戰」：身上有相同難度的夾縫專屬地城券時，消耗 1 張直接再開一場。\n- 夾縫所有怪物的掉落率減半，包含裝備、寶石與一般礦物。金神豬與木桶不受影響。\n- 錢幣與稀有素材另外再降低：平均每 28 隻怪物掉落一次稀有素材，錢幣也是平均每 28 隻掉落一次。\n- 夾縫的專屬地城券掉落率大幅下調：一般怪物由 1% 改為 0.2%，魔王與煉獄夾縫內的怪物由 5% 改為 1%。\n- 職業重製券的掉落率由 0.05% 下調為 0.02%。\n- 灌注模具與超越的強化石改為只由金神豬掉落，小怪與木桶不再出現。魔王與煉獄難度必定掉落灌注模具 1～3 個、超越的強化石 1～2 顆，困難難度各 1 個。\n\n## 一般地城\n\n- 夾縫以外的所有地城掉落小幅提升：通關時有 20% 機率多得 1 件裝備（寶石晶窟為 1 顆寶石）與 20% 機率多得 1 份素材，地城內怪物的裝備、寶石、鑑定券與專屬地城券掉落率提高兩成。\n- 原本沒有標示專屬獎勵的地城，現在通關時每位玩家固定額外獲得一種素材，數量隨難度增加：\n  - 強化石：末日之城、鏽縛礦坑\n  - 灰燼：蜘蛛洞窟、暗影棺廊\n  - 解構石：骸骨森林、終界聖所\n  - 破咒石：寂靜深淵、雙門深淵\n  - 寶石聚合物：藏金地穴、燼落深淵\n  - 獄髓升級範本：終界、凋零界\n- 地城選單會顯示這些地城的素材獎勵。\n- 地城入場券的掉落率改為 2.5%。\n- 修正一般玩家可以在地城設定頁更改整個伺服器設定的問題，現在只有管理員能更改。被改動的外部地城傳送門恢復為停用，點擊時會開啟地城選單。\n\n## 多人流程副本\n\n- 修正十個多人流程副本走到後面時，前方地面缺一整排、路線中斷而無法通關的問題。\n\n## 獨一無二地城\n\n- 星墜古道、終結山脈、夜叉、雷雪、鏽海鑄場、千鋸機關城、晶骸礦脈與懸絲工坊通關時，每位玩家額外有 15% 機率獲得超越的強化石 ×1，所有難度皆適用。\n- 上述地城通關時，每位玩家額外獲得金幣：簡單 2、普通 3、困難 5、魔王 8、煉獄 12。\n\n## 雷雪\n\n- 修正被寒冰攻擊命中時仍會嚴重減速的問題。雷雪內現在不會受到任何寒冷與減速效果。\n\n## 交易所\n\n- 成交時向賣家收取佣金，依金額分段計算：100 金以內 3%，100～1,000 金的部分 8%，超過 1,000 金的部分 15%。適用於上架販售、拍賣與達成願望單的報酬，取消或退款不收取。\n- 商店新增「每日限購」：超越的強化石與灌注模具每人每天各可購買 5 個，價格依序為 200、400、800、1,600、3,200 金，午夜後重新計算。\n\n## 技能點數\n\n- 兌換許願券所需的技能點數由 500 點改為 1750 點。\n\n## 箭矢\n\n- 手持特殊箭矢（藥水箭、光靈箭、帶有詞綴的箭等）按右鍵，之後的射擊就會改用這種箭矢，每次射擊消耗 1 支。\n- 箭矢用完或切換武器後，恢復為免費的普通箭。再按一次右鍵，或對普通箭按右鍵，也能取消。\n- 沒有選用時，背包裡的特殊箭矢不會再被自動射出。\n\n## 武器\n\n- 修正副手攻擊時，主手武器可能消失並變成副手武器的問題。\n- 修正剛拿起帶有「充能」銘刻的武器就攻擊時，攻擊會中斷的問題。\n\n## 風格典籍（招式書）\n\n- 風格典籍不再從寶箱與怪物掉落，已持有的可照常使用與交換。戰鬥風格的飾品與武器掉落機率不變。\n\n## 傳承學\n\n- 修正讀取單人存檔時，在伺服器上用道具取得的技能點數與天賦點數會被清空的問題。現在這些點數會保留。\n- 單人存檔自己帶來的額外點數仍然不會帶入伺服器。\n- v3.5 期間因讀檔而遺失的技能、天賦、技能變體與點數會在這次更新時補回，之後取得的進度完全保留。\n",
+        "zh-Hans": "# Savaru IV v3.5.1\n\n## 补偿\n\n- 更新后上线的每个帐号可获得一次：重制点数 ×1、超越的强化石 ×15、灌注模具 ×5、专属地城券：夹缝（魔王）×3。\n\n## 强化\n\n- 超越的强化石改为固定 80% 成功率（+1 为 100%）。失败时只消耗强化石，装备保留原本的强化等级，不会变成失败品。\n\n## 装备耐久\n\n- 灰烬修复由每份 5% 提高为 20% 最大耐久，每份只需 1 等级（原本 5 等级）。\n- 在铁砧放入一叠灰烬时，会一次用掉修满所需的数量，按住 Shift 点一下就能修好，剩下的灰烬会留在铁砧。\n- 武器改为每击杀 5 只怪物才消耗 1 点耐久（原本每只 1 点）。\n- 死亡时，手持与穿戴的装备改为扣除 45% 最大耐久（原本 15%）。竞技场内死亡仍不扣除，独一无二、自制装备与镶有永恒的装备不受影响。请记得及时修复，耐久耗尽的装备可能损坏。\n\n## 附魔台\n\n- 移除高级附魔台与高级高级附魔台。已经放置在世界中，以及放在背包与箱子里的，都会自动变成原版附魔台。装备上已有的附魔不受影响。\n\n## 公告与系统通知\n\n- 公告改为独立显示在画面上方，多则公告会依序轮播，不再被其他系统消息盖掉。\n- 聊天页添加“系统通知”频道，怪物入侵、清理提醒等一般消息移到这里。“公告频道”只保留服务器公告、圣战、世界王、PvP 挑战与新的愿望。\n- 安全区域的怪物入侵提示改为每 5 分钟最多显示一次。\n\n## 圣战\n\n- 圣战开放报名前 10 分钟会在聊天栏提醒，剩下 5 分钟时画面顶部会显示倒数计时。\n\n## 装备门槛\n\n- 奇异装备改为世界学等级 750 才能装备与使用（原本 300 级）。其他品质不变：神话 100、超乎想像 200、无与伦比 300。\n- 等级不足时，已穿戴的奇异装备会自动卸下放回背包，武器拿在手上不会有任何效果。\n\n## 献祭坛\n\n- 刷新装备稀有度改为只能在献祭坛进行，铁砧不再接受绿宝石与回声碎片。地狱之星更换一条词缀的功能不变。\n- 把已鉴定的装备放进献祭坛中央，再放齐肉类、宝石与材料即可献祭。结果为史诗 74%、传说 25%、超乎想像 0.99%、无与伦比 0.01%，与原本的回声碎片相同。\n- 词缀会依装备类型全部重新抽取，强化等级、宝石与转移词缀不变。\n- 献祭失败时供品消耗并受到惩罚，但装备会保留。独一无二、自制武器与奇异装备不能刷新。\n\n## 夹缝\n\n- 夹缝的专属地城券取消世界学等级限制，任何等级都能打开所有难度，包含炼狱。\n- 夹缝通关后可以使用“重新挑战”：身上有相同难度的夹缝专属地城券时，消耗 1 张直接再开一场。\n- 夹缝所有怪物的掉落率减半，包含装备、宝石与一般矿物。金神猪与木桶不受影响。\n- 钱币与稀有素材另外再降低：平均每 28 只怪物掉落一次稀有素材，钱币也是平均每 28 只掉落一次。\n- 夹缝的专属地城券掉落率大幅下调：一般怪物由 1% 改为 0.2%，魔王与炼狱夹缝内的怪物由 5% 改为 1%。\n- 职业重制券的掉落率由 0.05% 下调为 0.02%。\n- 灌注模具与超越的强化石改为只由金神猪掉落，小怪与木桶不再出现。魔王与炼狱难度必定掉落灌注模具 1～3 个、超越的强化石 1～2 颗，困难难度各 1 个。\n\n## 一般地城\n\n- 夹缝以外的所有地城掉落小幅提升：通关时有 20% 概率多得 1 件装备（宝石晶窟为 1 颗宝石）与 20% 概率多得 1 份素材，地城内怪物的装备、宝石、鉴定券与专属地城券掉落率提高两成。\n- 原本没有标示专属奖励的地城，现在通关时每位玩家固定额外获得一种素材，数量随难度增加：\n  - 强化石：末日之城、锈缚矿坑\n  - 灰烬：蜘蛛洞窟、暗影棺廊\n  - 解构石：骸骨森林、终界圣所\n  - 破咒石：寂静深渊、双门深渊\n  - 宝石聚合物：藏金地穴、烬落深渊\n  - 狱髓升级范本：终界、凋零界\n- 地城菜单会显示这些地城的素材奖励。\n- 地城入场券的掉落率改为 2.5%。\n- 修正一般玩家可以在地城设置页更改整个服务器设置的问题，现在只有管理员能更改。被改动的外部地城发送门恢复为禁用，点击时会打开地城菜单。\n\n## 多人流程副本\n\n- 修正十个多人流程副本走到后面时，前方地面缺一整排、路线中断而无法通关的问题。\n\n## 独一无二地城\n\n- 星坠古道、终结山脉、夜叉、雷雪、锈海铸场、千锯机关城、晶骸矿脉与悬丝工坊通关时，每位玩家额外有 15% 概率获得超越的强化石 ×1，所有难度皆适用。\n- 上述地城通关时，每位玩家额外获得金币：简单 2、普通 3、困难 5、魔王 8、炼狱 12。\n\n## 雷雪\n\n- 修正被寒冰攻击命中时仍会严重减速的问题。雷雪内现在不会受到任何寒冷与减速效果。\n\n## 交易所\n\n- 成交时向卖家收取佣金，依金额分段计算：100 金以内 3%，100～1,000 金的部分 8%，超过 1,000 金的部分 15%。适用于上架贩售、拍卖与达成愿望单的报酬，取消或退款不收取。\n- 商店添加“每日限购”：超越的强化石与灌注模具每人每天各可购买 5 个，价格依序为 200、400、800、1,600、3,200 金，午夜后重新计算。\n\n## 技能点数\n\n- 兑换许愿券所需的技能点数由 500 点改为 1750 点。\n\n## 箭矢\n\n- 手持特殊箭矢（药水箭、光灵箭、带有词缀的箭等）按右键，之后的射击就会改用这种箭矢，每次射击消耗 1 支。\n- 箭矢用完或切换武器后，恢复为免费的普通箭。再按一次右键，或对普通箭按右键，也能取消。\n- 没有选用时，背包里的特殊箭矢不会再被自动射出。\n\n## 武器\n\n- 修正副手攻击时，主手武器可能消失并变成副手武器的问题。\n- 修正刚拿起带有“充能”铭刻的武器就攻击时，攻击会中断的问题。\n\n## 风格典籍（招式书）\n\n- 风格典籍不再从宝箱与怪物掉落，已持有的可照常使用与交换。战斗风格的饰品与武器掉落概率不变。\n\n## 传承学\n\n- 修正读取单人存档时，在服务器上用道具取得的技能点数与天赋点数会被清空的问题。现在这些点数会保留。\n- 单人存档自己带来的额外点数仍然不会带入服务器。\n- v3.5 期间因读档而遗失的技能、天赋、技能变体与点数会在这次更新时补回，之后取得的进度完全保留。\n"
+      }
+    },
     {
       "title": "v3.5",
       "date": "2026-12-30",
@@ -2041,15 +2050,6 @@
       ]
     },
     {
-      "path": "mods/EnchantingInfuser-v21.1.4-1.21.1-Fabric.jar",
-      "sha1": "b48335c0eacd0a5a2512cfab4fea8e7d68e7b28f",
-      "size": 192439,
-      "urls": [
-        "https://cdn.modrinth.com/data/ePv85y52/versions/lBRm6Aii/EnchantingInfuser-v21.1.4-1.21.1-Fabric.jar",
-        "https://mediafilez.forgecdn.net/files/7844/708/EnchantingInfuser-v21.1.4-1.21.1-Fabric.jar"
-      ]
-    },
-    {
       "path": "mods/enchant_limiter-fabric-1.0.8.jar",
       "sha1": "3531d2c70bdefc42e17655c0e554405c6f3382f8",
       "size": 70441,
@@ -3547,11 +3547,11 @@
       ]
     },
     {
-      "path": "mods/savaru_legacyology-0.5.5.jar",
-      "sha1": "64089e0e6c54349bcb4396de8fc933d85ab70c31",
-      "size": 152991,
+      "path": "mods/savaru_legacyology-0.5.6.jar",
+      "sha1": "8bd570e68a286a4f224116c352bd035d38b999f1",
+      "size": 153431,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru_legacyology-0.5.5.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru_legacyology-0.5.6.jar"
       ]
     },
     {
@@ -4524,11 +4524,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.31.jar",
-      "sha1": "60f585ff4a083a9656f88fe4666af4146f17304b",
-      "size": 620124,
+      "path": "mods/savaru-growthology-0.5.33.jar",
+      "sha1": "95580de590dee4ea779e2cbd21f9d98d720e61cb",
+      "size": 620858,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-growthology-0.5.31.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-growthology-0.5.33.jar"
       ]
     },
     {
@@ -4556,27 +4556,27 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.26.jar",
-      "sha1": "33de8515692d19c5d8406e675574a45f5f15d0ab",
-      "size": 418372,
+      "path": "mods/savaru-worldology-1.3.27.jar",
+      "sha1": "0013facfa209b1a517269b4392c15be6ef29eabb",
+      "size": 418475,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-worldology-1.3.26.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-worldology-1.3.27.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.11.jar",
-      "sha1": "8dc48f7d2cf0fa1e570a30644a16618ab6bca3d9",
-      "size": 1948096,
+      "path": "mods/savaru-affixes-3.18.14.jar",
+      "sha1": "057ef75ff8ff9d3f87d60b6c3809a4f9b023a156",
+      "size": 1959067,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-affixes-3.18.11.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-affixes-3.18.14.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.9.jar",
-      "sha1": "1bbf6cee2b180fb5061319cf548911072451a870",
-      "size": 701895,
+      "path": "mods/savaru-dungeonology-1.15.11.jar",
+      "sha1": "0efc7a1bf61bf550ece0b289028b4777184b26d0",
+      "size": 706895,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-dungeonology-1.15.9.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-dungeonology-1.15.11.jar"
       ]
     },
     {
@@ -4588,19 +4588,19 @@
       ]
     },
     {
-      "path": "mods/savaru-chat-0.6.2.jar",
-      "sha1": "02ecddc938e70324a32f0c5b51f27641bacfce03",
-      "size": 153609,
+      "path": "mods/savaru-chat-0.6.3.jar",
+      "sha1": "ea912f916859018aec3b4e29d666ffe780811b6f",
+      "size": 155318,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.4.5/savaru-chat-0.6.2.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-chat-0.6.3.jar"
       ]
     },
     {
-      "path": "mods/savaru-trading-1.14.0.jar",
-      "sha1": "6e1a119424e301cb8c8c6195393f7eccf9be065f",
-      "size": 208902,
+      "path": "mods/savaru-trading-1.15.0.jar",
+      "sha1": "92ed30a89b04d38244add7e3fa277692c58d2b15",
+      "size": 211378,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5/savaru-trading-1.14.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.1/savaru-trading-1.15.0.jar"
       ]
     }
   ]
