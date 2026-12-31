@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-30T15:34:33.159Z",
+  "generated": "2026-12-31T12:26:41.555Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.5.2",
+    "version": "v3.5.3",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/Savaru-IV-v3.5.2.zip",
-      "size": 13692222,
-      "sha1": "a9c24c106e83e420b6a40c75631dd1077ec90018"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/Savaru-IV-v3.5.3.zip",
+      "size": 13698426,
+      "sha1": "44658071029027b369da699092ea6465284a5ceb"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5.3",
+      "date": "2026-12-31",
+      "markdown": "# Savaru IV v3.5.3\n\n## New Year event: Spring Blossom\n\n- New co-op trail dungeon \"**Spring Blossom**\": clear 12 areas, then face the Void Blossom. It takes a party of 5 to 10 players, is open on Boss and Inferno difficulty only, and does not use dungeon passes.\n- There are more monsters on the way, with 5x health and 2x attack. Wave areas have five waves, and beast areas bring two beasts at once.\n- The boss is as strong as the Holy War King and follows the same rules: its health grows with the number of fighters, and the health it can lose per second is limited. Each time it loses a quarter of its health it plants blossoms that heal it, so break them at once.\n- Dungeon parties can now have 10 members; other dungeons still take 5. If you are too few, a \"Recruit in chat\" button appears, and the recruiting message names the dungeon and the party size.\n- Rewards for each player:\n  - 6 more pieces of equipment than an ordinary dungeon, double materials and experience\n  - 3 Infusion Molds (6 on Inferno), 8 Transcendent Enhancement Stones (15 on Inferno)\n  - 10 times the gold of a unique weapon dungeon\n  - 50% chance of an Enhancement Success Ticket, 1% chance of a Wish Ticket\n\n## Equipment\n\n- New secret melee inscription \"**Azure Wave**\": attacks send out a wave from you with a radius of 5 blocks, dealing 65% of the damage dealt as magic damage to the targets it hits.\n- New secret melee inscription \"**Energy Relay**\": the target you hit sends out a shockwave with a radius of 5 blocks. Targets it touches take (15% attack damage) + (25% of the damage dealt) as spell damage and send out a shockwave of their own, each at most five times more. If more than ten targets are hit, every target that sent one explodes at the end for 30% of its missing health.\n- New secret staff inscription \"**Final Echo**\": when a skill hits, the target sends out a shockwave with a radius of 5 blocks. Targets it touches take (30% spell power) + (65% of the damage dealt) as spell damage and send out a shockwave of their own, each at most twice more.\n- **The Enchanting Infuser is back**: it can be crafted again and lets you pick non-vanilla enchantments. The Advanced Enchanting Infuser, which repairs, stays closed: it cannot be crafted or obtained. Infusers that turned into vanilla enchanting tables since v3.5.1 do not turn back and need to be crafted again.\n- New recipe: 4 Ash + 4 Enhancement Stones + 1 Amethyst Shard = 1 Transcendent Enhancement Stone. Stones go in the corners, Ash on the sides. The old recipe stays.\n\n## Classes\n\n- Warriors, Paladins, Barbarians, Ninjas, Pugilists, Kung Fu Masters, Black Samurai, Witchers and Bards reach 3 blocks further while holding a weapon.\n- **Ninja**: 3 more rolls, and up to 5 jumps in a row (1 from the ground, 4 in the air). Rising resets the fall distance.\n- **Ninja**, new trait: after using a skill, the next damage dealt is increased by 1250% and is true damage. It replaces the 4x hit after Shadow Step and Vanish. Passive effects do not trigger it.\n- **Black Samurai**, new trait \"Iai\": every 7 seconds, the next attack also deals (150% physical damage × the target's attack damage) as true damage and sends out a sword wave 5 times the size, dealing 90% physical damage + 2% of the target's missing health.\n- **Priest** healing skills get a new skill skin, \"Brimming Light\": healing beyond full health becomes extra health, up to 100% of the target's max health. Each second it loses 20% and deals 5% of the Priest's max health as true damage to enemies within 5 blocks of the target.\n- Damage and healing of every mage skill is now 0.62 times what it was, including the attack of summons and the Earth Golem. Basic attacks and the health of summons are unchanged.\n- **Terra Mage**: Earthquake and Terra Circle no longer multiply by armor; each point of armor now adds 1% damage. Their base ratios are 2480% and 806%.\n- **Druid** Fatal Poison now follows nature spell power: each layer deals 50% of it every 1.25 seconds, up to 10 layers, and counts as the player's damage and kills (it was a fixed 2 to 3).\n- **Barbarian**: food, potions, natural regeneration and other players' heals restore 50% more. The per-second limit on lifesteal stays.\n- **Freelancers** (above Growthology level 50) get 20% from the gear of every class; learning one skill of a class no longer brings its gear back to full. Gear of no class works at 80%. Self-made one-handed swords, self-made polearms, Wuji and accessories stay at 100%.\n- A **Freelancer** who has learned any mage skill deals 5% with magic basic attacks, like a mage.\n- The class page lists the limits of a Freelancer. Rankings show \"Freelancer\" for mixed classes and \"No class\" only for players without a class skill.\n- Gear with a reduced effect keeps its full attack speed penalty (the wrong weapon used to swing faster).\n\n## Saves\n\n- The save and load screens now remind you what comes along and whether the selected save can be taken to the server. If it cannot, the reason is shown.\n- Loading on a server only brings back levels, skills and talents. Each character's items, accessories, purse and ender chest are kept on the server and return when you switch to that character.\n\n## New Year gift and compensation\n\n- **New Year gift**, once for every account that logs in after the update:\n  - 30 Transcendent Enhancement Stones\n  - 192 Ash\n  - 5 Infusion Molds\n  - 5 dungeon passes for the Crevice (Inferno)\n  - 1 random Inscription Proof; choose melee, ranged or staff in the chat message\n- Every account receives 50 Skill Points on its first login after the update.\n\n## Dungeons\n\n- Ordinary monsters in Apocalypse City, Rustbound Mine and Spring Blossom can now drop Enhancement Stones (10%) and Infusion Molds (1%). Luck raises the chance.\n- Luck now multiplies the chance of better gear and of Skill Points: every 10 luck raises it by 1% (it used to add one percentage point, which gave far too many Skill Points at high luck).\n- Holy War damage shares now follow the health the boss really lost, so one enormous hit no longer shows a single player at 100%.\n- Retry now starts the next run straight from the finished map, without a trip back to the overworld. Afterwards you return to where you first opened the dungeon.\n- The Holy War King now gains 80% health for each extra fighter (it was one third). The shortest possible fight grows by the same factor.\n- Inferno monsters other than bosses (elites and super monsters included) have 5x health, armour and attack, and take 30% less damage. Bosses and the Golden Divine Pig are unchanged.\n- A monster above your Worldology level takes 0.7% less damage from you for every level between you, 80% less at most. Bosses and true damage are not affected.\n\n## Stats\n\n- Attack damage no longer has an upper limit (it was 1,000,000). The limit on extra health (2,048) is gone too.\n- The Wing effect \"Mana Essence\" now adds (10% of max mana + 10% of all spell power) as spell crit damage; it used to be 1% times 1%.\n- Bow inscription \"Thunderfire Cannon\": the falling giant arrow now deals 1000 + 15% of the target's missing health.\n- Damage in the dungeon summary, party panel and scoreboard no longer stops at about 2.1 billion. From 100,000 up it is shortened, for example 1.23B.\n\n## Food\n\n- The level and duration of food effects now grow with the hunger a food restores: 6 or less and drinks keep their values, 12 doubles them, 24 gives four times as much. Vanilla effects such as night vision only last longer. \"Food Ward\" reduces damage by 60% at most.\n\n## Fixes\n\n- Cooldown reduction now matches its label: 40% means 40% shorter (it was about 28.6%). Physical ranged skills and Samurai skills, which ignored it before, now benefit from accessories and gear too. A skill skin's own cooldown change is separate and does not use up the 40% cap.\n- Fixed the Eternity gem's +50% base stat being added to other percentage bonuses, which made it fade as gear improved. It now multiplies on its own and always gives 50%.\n- Fixed cold and slowness lasting until a relog after being hit by frost in Thundersnow.\n- Frost attacks from monsters and skills no longer build up cold on players and slow them. Powder snow and the ice maze are unchanged.\n- Fixed kills by a staff's extra damage not being credited to the player, which lost many Skill Point and Dungeon Entry Ticket drops and quest progress.\n- Fixed Space Slash dealing almost nothing to nearby enemies when the target had little health left, and armor being counted twice.\n- Fixed skills of the Darkmoon Longbow and other special bows shooting plain arrows after an off-hand item was used.\n- Fixed bows not drawing while aiming at the target dummy from close by in the DPS practice area.\n- Fixed the giant arrow of Thunderfire Cannon staying on top of a target dummy.\n- Fixed skills cast while sneaking with an empty hand picking up a target dummy; only a sneaking bare-hand punch picks it up now.\n- Fixed Perfect Number using too low a damage value when the hit killed the target.\n- Fixed the World Boss spawning inside territories, against walls or on water. It now keeps 48 blocks away from territories and safe zones.\n- Fixed \"Format error\" in the descriptions of skills such as Battle Trance, Slice and Dice and Bloom.\n- Fixed English subtitles in the dungeon menu and a wrong rarity name on the Wish Ticket.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5.3\n\n## 新年活動：春之花\n\n- 新增多人流程副本「**春之花**」：連過 12 關後挑戰首領「虛空之花」。需要 5 至 10 人組隊，只開放魔王與煉獄難度，不使用專屬地城券。\n- 沿途的怪物更多，並且生命為 5 倍、攻擊力為 2 倍；進攻關卡有五波，巨獸關卡會同時出現兩隻。\n- 首領的實力與規則和聖戰之王相同：參戰人數越多血量越高，每秒能損失的生命有上限。每失去四分之一生命會種下花朵治療自己，需要立刻打碎。\n- 地城隊伍上限提高為 10 人，其他地城仍為 5 人。人數不足時會出現「在聊天招募」按鈕，招募訊息會顯示目標地城與人數。\n- 每位玩家的通關獎勵：\n  - 裝備 +6 件（一般地城的基礎上），素材與經驗加倍\n  - 灌注模具 ×3（煉獄 ×6）、超越的強化石 ×8（煉獄 ×15）\n  - 獨一無二地城的 10 倍金幣\n  - 50% 機率獲得強化成功券，1% 機率獲得許願券\n\n## 裝備\n\n- 新增近戰秘傳銘刻「**蒼波**」：攻擊時從自身向周圍半徑 5 格發出攻擊波，命中的目標受到造成傷害 65% 的魔法傷害。\n- 新增近戰秘傳銘刻「**遞能**」：命中目標後，目標向周圍半徑 5 格發出氣波，觸碰到的目標受到（15% 攻擊傷害）+（25% 造成傷害）的法術傷害，並且再度發出氣波；已經發出氣波的目標最多重新發出五次。命中超過十個目標時，發出過氣波的目標最後會爆炸，受到 30% 已損失生命的傷害。\n- 新增法杖秘傳銘刻「**絕響**」：技能命中後，目標向周圍半徑 5 格發出氣波，觸碰到的目標受到（30% 法術強度）+（65% 造成傷害）的法術傷害，並且再度發出氣波；已經發出氣波的目標最多重新發出兩次。\n- **高階附魔台**回歸：可以重新合成，並能自選非原版的附魔。可修復裝備的進階高階附魔台維持關閉，無法合成與取得。v3.5.1 期間已變成原版附魔台的方塊不會自動變回，需要重新合成。\n- 新增合成配方：4 灰燼 + 4 強化石 + 1 紫水晶碎片 = 1 超越的強化石。強化石放四個角，灰燼放上下左右。原本的配方保留。\n\n## 職業\n\n- 戰士、聖光騎士、野蠻人、忍者、拳王、功夫宗師、黑武士、獵魔巫師、吟遊詩人手持武器時，攻擊距離 +3 格。\n- **忍者**：翻滾次數 +3，並可連續跳躍 5 次（地面 1 次加空中 4 次），上升時會重置墜落距離。\n- **忍者**新特性：使用技能後，下一次造成的傷害提升 1250%，並且是真實傷害。取代原本暗影步與消失後的 4 倍傷害。被動觸發的效果不會啟動。\n- **黑武士**新特性「居合」：每 7 秒，下一次攻擊額外造成（150% 物理傷害 × 目標攻擊傷害）的真實傷害，並放出 5 倍大小的劍氣，造成 90% 物理傷害 + 目標已損失生命值 2% 的傷害。\n- **牧師**的治療技能新增幻化「滿溢聖光」：過量治療會變成額外血量，上限為目標最大生命的 100%。每秒扣除 20%，並對目標周圍 5 格的敵人造成牧師最大生命 5% 的真實傷害。\n- 所有法師技能的傷害與治療倍率調整為原本的 0.62 倍，包含召喚物的攻擊力與大地魔像。普通攻擊與召喚物的生命不變。\n- **大地法師**的地震術與鐘乳石陣不再直接乘上護甲值，改為每點護甲增加 1% 傷害。基礎倍率為地震術 2480%、鐘乳石陣 806%。\n- **德魯伊**的致命毒藥改為依自然法術強度計算：每層毒每 1.25 秒造成 50% 自然法術強度的傷害，最多計算 10 層，並算作玩家造成的傷害與擊殺（原本固定 2 至 3 點）。\n- **野蠻人**：食物、藥水、自然恢復與隊友治療的回復量 +50%。吸血的每秒上限不變。\n- **散人**（成長學超過 50 級）穿戴任何職業的裝備都只有 20% 效果，不再因為學過該職業的一個技能就恢復完整；不屬於任何職業的裝備為 80%。自製單手劍、自製長柄武器、無機與飾品維持 100%。\n- **散人**只要學過任何法師技能，法術普通攻擊就與法師相同，只有 5% 傷害。\n- 職業頁面會寫明散人的限制；排行榜上混職玩家顯示「散人」，沒學職業技能的才顯示「未選職業」。\n- 效果打折的裝備不再連攻速懲罰一起打折（原本拿別職業的武器反而揮得更快）。\n\n## 存檔\n\n- 存檔與讀檔畫面新增提醒：會帶回哪些內容，以及選取的存檔能不能帶進伺服器；不能帶時會直接顯示原因。\n- 在伺服器讀檔只換回等級、技能與天賦。每個角色的物品、飾品、錢包與終界箱都存在伺服器上，換角色時會自動換回。\n\n## 新年禮包與補償\n\n- **新年禮包**：更新後登入的每個帳號可獲得一次：\n  - 超越的強化石 ×30\n  - 灰燼 ×192\n  - 灌注模具 ×5\n  - 專屬地城券：夾縫（煉獄）×5\n  - 隨機銘刻之証 ×1，可在聊天訊息中選擇近戰、遠程或法杖\n- 更新後第一次登入的每個帳號可獲得技能點數 ×50。\n\n## 地城\n\n- 末日之城、鏽縛礦坑與春之花的一般怪物現在會掉落強化石（10%）與灌注模具（1%），幸運會提高機率。\n- 幸運對高品質裝備與技能點數的加成改為與原本的機率相乘：每 10 點幸運提升 1%（原本是直接增加 1 個百分點，高幸運時技能點數掉落過多）。\n- 聖戰的傷害統計改為依首領實際損失的生命計算，不再因為一次極高的傷害就讓一名玩家顯示 100%。\n- 重新挑戰改為從打完的地圖直接進入下一場，不必先回主世界。結束後會回到最初開啟地城的地方。\n- 聖戰之王的血量改為每多一名參戰玩家增加 0.8 倍（原本是三分之一），擊敗所需的最短時間同樣等比例變長。\n- 煉獄難度的一般怪物（含菁英與超級）：生命、護甲與攻擊力提升為 5 倍，並且受到的傷害減少 30%。首領與金神豬不變。\n- 怪物等級高於玩家時，每高 1 等，玩家造成的傷害減少 0.7%，最多減少 80%（以世界學等級計算）。首領與真實傷害不受影響。\n\n## 數值\n\n- 移除攻擊傷害的上限（原本最多 1,000,000）。額外血量的上限（原本 2,048）也一併移除。\n- 添翼效果「法蘊」增加的法術爆擊傷害改為（10% 最大魔力值 + 10% 全法術強度），原本是 1% × 1% 兩者相乘。\n- 弓的銘刻「天雷火炮」：巨大箭矢落下的爆炸傷害改為 1000 + 目標已損失生命值的 15%。\n- 地城統計、隊伍面板與記分板的傷害不再停在約 21 億。10 萬以上會縮寫，例如 12.3億。\n\n## 食物\n\n- 食物效果的等級與持續時間改為依飽食度等比放大：飽食度 6 以下與飲料維持原本數值，12 為 2 倍，24 為 4 倍。夜視、跳躍提升等原版效果只延長時間。「食盾」最多減少 60% 受到的傷害。\n\n## 修正\n\n- 冷卻縮減改為與標示一致：標示 40% 就是縮短 40%（原本實際約 28.6%）。遠程物理技能與武士技能原本不受飾品與裝備的冷卻縮減影響，現在同樣有效。技能幻化的冷卻另外計算，不佔用 40% 上限。\n- 修正永恆寶石的基礎數值 +50% 會與其他百分比加成相加，導致裝備越好效果越不明顯的問題。現在獨立相乘，固定提升 50%。\n- 修正在雷雪被冰霜攻擊命中後，寒冷與減速會持續到重新登入的問題。\n- 玩家不再因怪物或技能的冰霜攻擊累積寒冷並降低移動速度。粉雪與冰迷宮的寒冷維持不變。\n- 修正法杖附加傷害擊殺的怪物沒有算給玩家，導致技能點數、地城入場券掉落與任務進度大量漏算的問題。\n- 修正空間斬擊在目標剩餘生命很少時，對周圍敵人幾乎沒有傷害，以及護甲被重複計算的問題。\n- 修正使用副手物品後，暗月長弓等特殊弓的技能會射出普通箭矢的問題。\n- 修正在 DPS 木樁場近距離對準木樁時，弓無法拉弓的問題。\n- 修正天雷火炮的巨大箭矢會停在 DPS 木樁頭上的問題。\n- 修正蹲下空手施放技能時，訓練木樁會被收起來的問題；現在只有蹲下空手打木樁才會收起。\n- 修正完美數字擊殺目標時傷害計算偏低的問題。\n- 修正世界王生成在領地、牆壁或水面上的問題。生成點會與領地及安全區保持 48 格距離。\n- 修正戰鬥狂瀾、切割、綻放等技能說明顯示「Format error」的問題。\n- 修正地城選單副標顯示英文，以及許願券品質「超乎想像」的名稱錯誤。\n",
+        "zh-Hans": "# Savaru IV v3.5.3\n\n## 新年活动：春之花\n\n- 添加多人流程副本“**春之花**”：连过 12 关后挑战首领“虚空之花”。需要 5 至 10 人组队，只开放魔王与炼狱难度，不使用专属地城券。\n- 沿途的怪物更多，并且生命为 5 倍、攻击力为 2 倍；进攻关卡有五波，巨兽关卡会同时出现两只。\n- 首领的实力与规则和圣战之王相同：参战人数越多血量越高，每秒能损失的生命有上限。每失去四分之一生命会种下花朵治疗自己，需要立刻打碎。\n- 地城队伍上限提高为 10 人，其他地城仍为 5 人。人数不足时会出现“在聊天招募”按钮，招募消息会显示目标地城与人数。\n- 每位玩家的通关奖励：\n  - 装备 +6 件（一般地城的基础上），素材与经验加倍\n  - 灌注模具 ×3（炼狱 ×6）、超越的强化石 ×8（炼狱 ×15）\n  - 独一无二地城的 10 倍金币\n  - 50% 概率获得强化成功券，1% 概率获得许愿券\n\n## 装备\n\n- 添加近战秘传铭刻“**苍波**”：攻击时从自身向周围半径 5 格发出攻击波，命中的目标受到造成伤害 65% 的魔法伤害。\n- 添加近战秘传铭刻“**递能**”：命中目标后，目标向周围半径 5 格发出气波，触碰到的目标受到（15% 攻击伤害）+（25% 造成伤害）的法术伤害，并且再度发出气波；已经发出气波的目标最多重新发出五次。命中超过十个目标时，发出过气波的目标最后会爆炸，受到 30% 已损失生命的伤害。\n- 添加法杖秘传铭刻“**绝响**”：技能命中后，目标向周围半径 5 格发出气波，触碰到的目标受到（30% 法术强度）+（65% 造成伤害）的法术伤害，并且再度发出气波；已经发出气波的目标最多重新发出两次。\n- **高级附魔台**回归：可以重新合成，并能自选非原版的附魔。可修复装备的高级高级附魔台维持关闭，无法合成与取得。v3.5.1 期间已变成原版附魔台的方块不会自动变回，需要重新合成。\n- 添加合成配方：4 灰烬 + 4 强化石 + 1 紫水晶碎片 = 1 超越的强化石。强化石放四个角，灰烬放上下左右。原本的配方保留。\n\n## 职业\n\n- 战士、圣光骑士、野蛮人、忍者、拳王、功夫宗师、黑武士、猎魔巫师、吟游诗人手持武器时，攻击距离 +3 格。\n- **忍者**：翻滚次数 +3，并可连续跳跃 5 次（地面 1 次加空中 4 次），上升时会重置坠落距离。\n- **忍者**新特性：使用技能后，下一次造成的伤害提升 1250%，并且是真实伤害。取代原本暗影步与消失后的 4 倍伤害。被动触发的效果不会启动。\n- **黑武士**新特性“居合”：每 7 秒，下一次攻击额外造成（150% 物理伤害 × 目标攻击伤害）的真实伤害，并放出 5 倍大小的剑气，造成 90% 物理伤害 + 目标已损失生命值 2% 的伤害。\n- **牧师**的治疗技能添加幻化“满溢圣光”：过量治疗会变成额外血量，上限为目标最大生命的 100%。每秒扣除 20%，并对目标周围 5 格的敌人造成牧师最大生命 5% 的真实伤害。\n- 所有法师技能的伤害与治疗倍率调整为原本的 0.62 倍，包含召唤物的攻击力与大地魔像。普通攻击与召唤物的生命不变。\n- **大地法师**的地震术与钟乳石阵不再直接乘上护甲值，改为每点护甲增加 1% 伤害。基础倍率为地震术 2480%、钟乳石阵 806%。\n- **德鲁伊**的致命毒药改为依自然法术强度计算：每层毒每 1.25 秒造成 50% 自然法术强度的伤害，最多计算 10 层，并算作玩家造成的伤害与击杀（原本固定 2 至 3 点）。\n- **野蛮人**：食物、药水、自然恢复与队友治疗的回复量 +50%。吸血的每秒上限不变。\n- **散人**（成长学超过 50 级）穿戴任何职业的装备都只有 20% 效果，不再因为学过该职业的一个技能就恢复完整；不属于任何职业的装备为 80%。自制单手剑、自制长柄武器、无机与饰品维持 100%。\n- **散人**只要学过任何法师技能，法术普通攻击就与法师相同，只有 5% 伤害。\n- 职业页面会写明散人的限制；排行榜上混职玩家显示“散人”，没学职业技能的才显示“未选职业”。\n- 效果打折的装备不再连攻速惩罚一起打折（原本拿别职业的武器反而挥得更快）。\n\n## 存档\n\n- 存档与读档画面添加提醒：会带回哪些内容，以及选取的存档能不能带进服务器；不能带时会直接显示原因。\n- 在服务器读档只换回等级、技能与天赋。每个角色的物品、饰品、钱包与终界箱都存在服务器上，换角色时会自动换回。\n\n## 新年礼包与补偿\n\n- **新年礼包**：更新后登录的每个帐号可获得一次：\n  - 超越的强化石 ×30\n  - 灰烬 ×192\n  - 灌注模具 ×5\n  - 专属地城券：夹缝（炼狱）×5\n  - 随机铭刻之证 ×1，可在聊天消息中选择近战、远程或法杖\n- 更新后第一次登录的每个帐号可获得技能点数 ×50。\n\n## 地城\n\n- 末日之城、锈缚矿坑与春之花的一般怪物现在会掉落强化石（10%）与灌注模具（1%），幸运会提高概率。\n- 幸运对高品质装备与技能点数的加成改为与原本的概率相乘：每 10 点幸运提升 1%（原本是直接增加 1 个百分点，高幸运时技能点数掉落过多）。\n- 圣战的伤害统计改为依首领实际损失的生命计算，不再因为一次极高的伤害就让一名玩家显示 100%。\n- 重新挑战改为从打完的地图直接进入下一场，不必先回主世界。结束后会回到最初打开地城的地方。\n- 圣战之王的血量改为每多一名参战玩家增加 0.8 倍（原本是三分之一），击败所需的最短时间同样等比例变长。\n- 炼狱难度的一般怪物（含菁英与超级）：生命、护甲与攻击力提升为 5 倍，并且受到的伤害减少 30%。首领与金神猪不变。\n- 怪物等级高于玩家时，每高 1 等，玩家造成的伤害减少 0.7%，最多减少 80%（以世界学等级计算）。首领与真实伤害不受影响。\n\n## 数值\n\n- 移除攻击伤害的上限（原本最多 1,000,000）。额外血量的上限（原本 2,048）也一并移除。\n- 添翼效果“法蕴”增加的法术爆击伤害改为（10% 最大魔力值 + 10% 全法术强度），原本是 1% × 1% 两者相乘。\n- 弓的铭刻“天雷火炮”：巨大箭矢落下的爆炸伤害改为 1000 + 目标已损失生命值的 15%。\n- 地城统计、队伍面板与记分板的伤害不再停在约 21 亿。10 万以上会缩写，例如 12.3亿。\n\n## 食物\n\n- 食物效果的等级与持续时间改为依饱食度等比放大：饱食度 6 以下与饮料维持原本数值，12 为 2 倍，24 为 4 倍。夜视、跳跃提升等原版效果只延长时间。“食盾”最多减少 60% 受到的伤害。\n\n## 修正\n\n- 冷却缩减改为与标示一致：标示 40% 就是缩短 40%（原本实际约 28.6%）。远程物理技能与武士技能原本不受饰品与装备的冷却缩减影响，现在同样有效。技能幻化的冷却另外计算，不占用 40% 上限。\n- 修正永恒宝石的基础数值 +50% 会与其他百分比加成相加，导致装备越好效果越不明显的问题。现在独立相乘，固定提升 50%。\n- 修正在雷雪被冰霜攻击命中后，寒冷与减速会持续到重新登录的问题。\n- 玩家不再因怪物或技能的冰霜攻击累积寒冷并降低移动速度。粉雪与冰迷宫的寒冷维持不变。\n- 修正法杖附加伤害击杀的怪物没有算给玩家，导致技能点数、地城入场券掉落与任务进度大量漏算的问题。\n- 修正空间斩击在目标剩余生命很少时，对周围敌人几乎没有伤害，以及护甲被重复计算的问题。\n- 修正使用副手物品后，暗月长弓等特殊弓的技能会射出普通箭矢的问题。\n- 修正在 DPS 木桩场近距离对准木桩时，弓无法拉弓的问题。\n- 修正天雷火炮的巨大箭矢会停在 DPS 木桩头上的问题。\n- 修正蹲下空手施放技能时，训练木桩会被收起来的问题；现在只有蹲下空手打木桩才会收起。\n- 修正完美数字击杀目标时伤害计算偏低的问题。\n- 修正世界王生成在领地、墙壁或水面上的问题。生成点会与领地及安全区保持 48 格距离。\n- 修正战斗狂澜、切割、绽放等技能说明显示“Format error”的问题。\n- 修正地城菜单副标显示英文，以及许愿券品质“超乎想像”的名称错误。\n"
+      }
+    },
     {
       "title": "v3.5.2",
       "date": "2026-12-30",
@@ -3556,11 +3565,11 @@
       ]
     },
     {
-      "path": "mods/savaru_legacyology-0.5.7.jar",
-      "sha1": "673f769b2be7562be7aecc5ca4962bb2fda767ad",
-      "size": 157959,
+      "path": "mods/savaru_legacyology-0.5.8.jar",
+      "sha1": "a84266b742a1acf4dcb6d79acd7464046dc9f0f8",
+      "size": 158898,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru_legacyology-0.5.7.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/savaru_legacyology-0.5.8.jar"
       ]
     },
     {
@@ -4533,11 +4542,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.34.jar",
-      "sha1": "fafca2499a5944a480fc6d224825697f0b1f97ce",
-      "size": 657464,
+      "path": "mods/savaru-growthology-0.5.35.jar",
+      "sha1": "01ac6b9ade681e4903ac015a227af1ea2b72b888",
+      "size": 679155,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-growthology-0.5.34.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/savaru-growthology-0.5.35.jar"
       ]
     },
     {
@@ -4565,27 +4574,27 @@
       ]
     },
     {
-      "path": "mods/savaru-worldology-1.3.28.jar",
-      "sha1": "cc73118ce0a99707ba2f8daab58dedc40884d05e",
-      "size": 418675,
+      "path": "mods/savaru-worldology-1.3.29.jar",
+      "sha1": "83bcb5a1c637d72b16be20f2d14ca78877fe0445",
+      "size": 420938,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-worldology-1.3.28.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/savaru-worldology-1.3.29.jar"
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.15.jar",
-      "sha1": "3a34024cfda839da082b9faa15c48cd4c72d022f",
-      "size": 1967797,
+      "path": "mods/savaru-affixes-3.18.16.jar",
+      "sha1": "3d23c9b5938c1cf3aa9f2e2e8d16cf98cdbdc8c7",
+      "size": 1985692,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-affixes-3.18.15.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/savaru-affixes-3.18.16.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.13.jar",
-      "sha1": "cc9b0a30d2af7d33efd07d75614aa030a7133001",
-      "size": 714251,
+      "path": "mods/savaru-dungeonology-1.15.14.jar",
+      "sha1": "223061ede0cc52b1faedf4ba3833c7bcfa770885",
+      "size": 725857,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-dungeonology-1.15.13.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/savaru-dungeonology-1.15.14.jar"
       ]
     },
     {
@@ -4618,6 +4627,14 @@
       "size": 250221,
       "urls": [
         "https://mediafilez.forgecdn.net/files/6679/733/jecharacters-fabric-4.5.19.jar"
+      ]
+    },
+    {
+      "path": "mods/EnchantingInfuser-v21.1.4-1.21.1-Fabric.jar",
+      "size": 192439,
+      "sha1": "b48335c0eacd0a5a2512cfab4fea8e7d68e7b28f",
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/7844/708/EnchantingInfuser-v21.1.4-1.21.1-Fabric.jar"
       ]
     }
   ]
