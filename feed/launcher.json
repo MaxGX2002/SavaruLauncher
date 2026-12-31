@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-31T12:26:41.555Z",
+  "generated": "2026-12-31T16:13:17.518Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.5.3",
+    "version": "v3.5.4",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/Savaru-IV-v3.5.3.zip",
-      "size": 13698426,
-      "sha1": "44658071029027b369da699092ea6465284a5ceb"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4/Savaru-IV-v3.5.4.zip",
+      "size": 13698252,
+      "sha1": "472bd03a73e8e763a0be4eb55a394cb904fd8c3b"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5.4",
+      "date": "2027-01-01",
+      "markdown": "# Savaru IV v3.5.4\n\n## New Year event: 73rd Pillar Demon King\n\n- New limited-time party dungeon \"**73rd Pillar Demon King**\", open until February 28, 2027.\n- For parties of 6 to 10, on Boss and Inferno difficulty, with recruiting through chat. Clear 12 areas, then the Demon King shows itself once the whole party is in the boss room.\n- The boss fight has a 10-minute limit. Fallen players come back after 15 seconds without a death penalty; if everyone is down at once, the fight is lost.\n- Rewards are the same as in Spring Blossom: infusion molds, Transcendent Enhancement Stones, lots of gold, and chances for an Enhancement Success Ticket and a Wish Ticket.\n- 10 wins in a row give **10 Enhancement Success Tickets**, 20 give **10 Transcendent Enhancement Stones**, then the count starts over. Losing or leaving ends the streak.\n\n## Parties\n\n- Starting a dungeon with a party now opens an \"**Enter together?**\" screen with every member's face. Those who agreed get a tick, those not joining a cross, and those yet to answer are dimmed.\n- Answer right there with \"Enter\" or \"Not now\". After closing it with Esc, the buttons in chat still work.\n- If a member goes offline or leaves the party while everyone waits, their answer is no longer needed. If the one who started leaves, the entry is cancelled.\n- Fixed the party panel and party screen showing only the first 5 members of larger parties; they now show up to 10.\n\n## Gems\n\n- The attack damage bonuses of several **Ragnarok** gems on one melee weapon now add up instead of multiplying each other. Weapons with a single one are not affected.\n\n## Performance\n\n- Talent and skill bonuses are no longer recalculated on every hit, which reduces server lag in boss fights with many players. Effects and numbers are unchanged.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5.4\n\n## 新年活動：73柱魔王\n\n- 新增限時多人流程副本「**73柱魔王**」，開放到 2027 年 2 月 28 日。\n- 需要 6 至 10 人組隊，只開放魔王與煉獄難度，可以在聊天招募隊友。連過 12 關後，全隊走進首領房，魔王才會現身。\n- 首領戰有 10 分鐘時限。被擊倒的玩家 15 秒後復活，不會有死亡懲罰；全員同時倒下就會落敗。\n- 通關獎勵與春之花相同，包含灌注模具、超越的強化石、大量金幣，以及機率獲得強化成功券與許願券。\n- 連勝 10 場獲得**強化成功券 ×10**，連勝 20 場獲得**超越的強化石 ×10**，之後重新計算。落敗或中途離開會中斷連勝。\n\n## 組隊\n\n- 發起組隊入場時，會跳出「**隊伍入場確認**」畫面，顯示所有隊友的頭像。同意的頭像會打勾，不參加的會打叉，還沒回覆的會變暗。\n- 可以直接在畫面上按「同意進入」或「不參加」。按 Esc 關閉後，仍可使用聊天欄的按鈕回覆。\n- 等待確認時若有隊友離線或離開隊伍，不必再等他回覆。發起人離開時會取消入場。\n- 修正隊伍超過 5 人時，隊伍面板與隊伍畫面只顯示前 5 人的問題，現在最多顯示 10 人。\n\n## 寶石\n\n- 同一把近戰武器上的多顆「**諸神黃昏**」，攻擊傷害加成改為相加，不再彼此相乘。只裝一顆的武器不受影響。\n\n## 效能\n\n- 減少戰鬥時天賦與技能加成的重複計算，改善多人攻打首領時的伺服器卡頓。效果與數值不變。\n",
+        "zh-Hans": "# Savaru IV v3.5.4\n\n## 新年活动：73柱魔王\n\n- 添加限时多人流程副本“**73柱魔王**”，开放到 2027 年 2 月 28 日。\n- 需要 6 至 10 人组队，只开放魔王与炼狱难度，可以在聊天招募队友。连过 12 关后，全队走进首领房，魔王才会现身。\n- 首领战有 10 分钟时限。被击倒的玩家 15 秒后复活，不会有死亡惩罚；全员同时倒下就会落败。\n- 通关奖励与春之花相同，包含灌注模具、超越的强化石、大量金币，以及概率获得强化成功券与许愿券。\n- 连胜 10 场获得**强化成功券 ×10**，连胜 20 场获得**超越的强化石 ×10**，之后重新计算。落败或中途离开会中断连胜。\n\n## 组队\n\n- 发起组队入场时，会跳出“**队伍入场确认**”画面，显示所有队友的头像。同意的头像会打勾，不参加的会打叉，还没回复的会变暗。\n- 可以直接在画面上按“同意进入”或“不参加”。按 Esc 关闭后，仍可使用聊天栏的按钮回复。\n- 等待确认时若有队友离线或离开队伍，不必再等他回复。发起人离开时会取消入场。\n- 修正队伍超过 5 人时，队伍面板与队伍画面只显示前 5 人的问题，现在最多显示 10 人。\n\n## 宝石\n\n- 同一把近战武器上的多颗“**诸神黄昏**”，攻击伤害加成改为相加，不再彼此相乘。只装一颗的武器不受影响。\n\n## 性能\n\n- 减少战斗时天赋与技能加成的重复计算，改善多人攻打首领时的服务器卡顿。效果与数值不变。\n"
+      }
+    },
     {
       "title": "v3.5.3",
       "date": "2026-12-31",
@@ -4542,11 +4551,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.35.jar",
-      "sha1": "01ac6b9ade681e4903ac015a227af1ea2b72b888",
-      "size": 679155,
+      "path": "mods/savaru-growthology-0.5.36.jar",
+      "sha1": "3d87134ccdae2e818e63bc1b70de1d67c895f1dd",
+      "size": 684455,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/savaru-growthology-0.5.35.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4/savaru-growthology-0.5.36.jar"
       ]
     },
     {
@@ -4582,19 +4591,19 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.16.jar",
-      "sha1": "3d23c9b5938c1cf3aa9f2e2e8d16cf98cdbdc8c7",
-      "size": 1985692,
+      "path": "mods/savaru-affixes-3.18.17.jar",
+      "sha1": "e311404396db0284cc3eff19b8d756260647990e",
+      "size": 1986168,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/savaru-affixes-3.18.16.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4/savaru-affixes-3.18.17.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.15.14.jar",
-      "sha1": "223061ede0cc52b1faedf4ba3833c7bcfa770885",
-      "size": 725857,
+      "path": "mods/savaru-dungeonology-1.16.0.jar",
+      "sha1": "e1b0b51c8e84ce594f20f6c0606340f12224cb57",
+      "size": 755799,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/savaru-dungeonology-1.15.14.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4/savaru-dungeonology-1.16.0.jar"
       ]
     },
     {
