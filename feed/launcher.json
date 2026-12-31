@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-31T16:13:17.518Z",
+  "generated": "2026-12-31T19:34:36.719Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.5.4",
+    "version": "v3.5.4a",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4/Savaru-IV-v3.5.4.zip",
-      "size": 13698252,
-      "sha1": "472bd03a73e8e763a0be4eb55a394cb904fd8c3b"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4a/Savaru-IV-v3.5.4a.zip",
+      "size": 13695271,
+      "sha1": "28893c09f8b3361f28a87c797e266852d574cdc5"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5.4a",
+      "date": "2027-01-01",
+      "markdown": "# Savaru IV v3.5.4a hotfix\n\n## 73rd Pillar Demon King balance\n\n- Fixed the Demon King losing no health at all in some cases, which made it impossible to beat. Shields, blocking and immunity can no longer stop damage completely.\n- Damage in the boss fight is now **a percentage of health**: every hit takes 0.5% to 2% from the Demon King, and its hits take 10% to 35% from players.\n- The Demon King now has limits: at most 10,000 health; shields absorb at most 20% of health; at most 100 armour counts, halving damage at best.\n- The Demon King loses at most 5% health a second and cannot heal; players heal at most 5% health a second during the boss fight.\n- Attacks from summons and pets now hurt the Demon King too.\n\n## Talent texts\n\n- The talents \"Glancing Blow\" and \"Glancing Mastery\" now explain **dissolution**: taking damage lowers your maximum health until you take none for 4 seconds, and meanwhile you count as being at full health. Effect and numbers are unchanged.\n\n## Performance\n\n- Fewer repeated data updates when a party defeats monsters, which lightens the server load during dungeon fights.\n\n## Enchanting\n\n- Fixed gear with affixes refusing Sunfire, Soulfrost and Energize. Gear whose item has spell power of the matching school now takes them, on the anvil and the enchanting table.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5.4a 熱修版\n\n## 73柱魔王平衡調整\n\n- 修正魔王在部分情況下完全不會扣血、無法被擊敗的問題。護盾、格擋與免傷不再能完全擋下傷害。\n- 首領戰的傷害改為**以生命百分比計算**：每次命中魔王會扣除 0.5% 至 2% 生命，魔王每次命中玩家會扣除 10% 至 35% 生命。\n- 設定魔王的上限：生命最多 10,000；護盾最多抵擋 20% 生命；護甲最多計算 100 點，減傷最多一半。\n- 魔王每秒最多失去 5% 生命，且無法回復生命；其他玩家在首領戰中每秒最多回復 5% 生命。\n- 召喚物與寵物的攻擊現在也會對魔王造成傷害。\n\n## 天賦說明\n\n- 天賦「偏斜格擋」與「偏斜專精」補上「**消融**」的說明：受到傷害時生命上限會暫時降低，4 秒內沒有再受傷就會恢復，消融期間生命值視為全滿。效果與數值不變。\n\n## 效能\n\n- 減少組隊刷怪時重複的資料同步，減輕地城戰鬥時的伺服器負擔。\n\n## 附魔\n\n- 修正帶有詞綴的法師裝備無法附上「**靈魂冰霜**」「**陽炎**」「**充能**」附魔的問題。裝備本身有對應的法術屬性就能附上，鐵砧與附魔台都適用。\n",
+        "zh-Hans": "# Savaru IV v3.5.4a 热修版\n\n## 73柱魔王平衡调整\n\n- 修正魔王在部分情况下完全不会扣血、无法被击败的问题。护盾、格挡与免伤不再能完全挡下伤害。\n- 首领战的伤害改为**以生命百分比计算**：每次命中魔王会扣除 0.5% 至 2% 生命，魔王每次命中玩家会扣除 10% 至 35% 生命。\n- 设置魔王的上限：生命最多 10,000；护盾最多抵挡 20% 生命；护甲最多计算 100 点，减伤最多一半。\n- 魔王每秒最多失去 5% 生命，且无法回复生命；其他玩家在首领战中每秒最多回复 5% 生命。\n- 召唤物与宠物的攻击现在也会对魔王造成伤害。\n\n## 天赋说明\n\n- 天赋“偏斜格挡”与“偏斜专精”补上“**消融**”的说明：受到伤害时生命上限会暂时降低，4 秒内没有再受伤就会恢复，消融期间生命值视为全满。效果与数值不变。\n\n## 性能\n\n- 减少组队刷怪时重复的数据同步，减轻地城战斗时的服务器负担。\n\n## 附魔\n\n- 修正带有词缀的法师装备无法附上“**灵魂冰霜**”“**阳炎**”“**充能**”附魔的问题。装备本身有对应的法术属性就能附上，铁砧与附魔台都适用。\n"
+      }
+    },
     {
       "title": "v3.5.4",
       "date": "2027-01-01",
@@ -4551,11 +4560,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.36.jar",
-      "sha1": "3d87134ccdae2e818e63bc1b70de1d67c895f1dd",
-      "size": 684455,
+      "path": "mods/savaru-growthology-0.5.37.jar",
+      "sha1": "8dac73ce41c5f62fd0f584bb30aa1eb2dc53b727",
+      "size": 684738,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4/savaru-growthology-0.5.36.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4a/savaru-growthology-0.5.37.jar"
       ]
     },
     {
@@ -4591,19 +4600,19 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.17.jar",
-      "sha1": "e311404396db0284cc3eff19b8d756260647990e",
-      "size": 1986168,
+      "path": "mods/savaru-affixes-3.18.18.jar",
+      "sha1": "cf2287b342a51da8ecfb3c508c3bd2d1b8d96f88",
+      "size": 1987439,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4/savaru-affixes-3.18.17.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4a/savaru-affixes-3.18.18.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.16.0.jar",
-      "sha1": "e1b0b51c8e84ce594f20f6c0606340f12224cb57",
-      "size": 755799,
+      "path": "mods/savaru-dungeonology-1.16.1.jar",
+      "sha1": "b7b8c4da9f8374f776d1468bc8d2125472e4b978",
+      "size": 758513,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4/savaru-dungeonology-1.16.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4a/savaru-dungeonology-1.16.1.jar"
       ]
     },
     {
