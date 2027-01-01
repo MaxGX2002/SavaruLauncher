@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2027-01-01T07:18:20.399Z",
+  "generated": "2027-01-01T19:37:15.850Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.5.5a",
+    "version": "v3.5.6",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5a/Savaru-IV-v3.5.5a.zip",
-      "size": 13697859,
-      "sha1": "996c56f102ec0b901befbd7eb0c37ce433ef5f66"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/Savaru-IV-v3.5.6.zip",
+      "size": 13703282,
+      "sha1": "3cba660c4fbf39d9d2c7bf25bbde2206dc3bf240"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5.6",
+      "date": "2027-01-02",
+      "markdown": "# Savaru IV v3.5.6\n\n## New unique: Lakeheart Silver Oath (Witcher)\n\n- A legendary silver sword and Witcher class gear. Holding it raises sign intensity and adrenaline gain, and it hits what fears silver, such as the undead, harder.\n- **Five Signs**: casting a sign also strikes each target it hits with its element (Aard air, Igni fire, Yrden frost, Axii earth). Quen heals instead.\n- **Two Marks**: a sign leaves a mark on the blade, two at most. A melee hit spends the older one for its effect, and the newer one leaves a trace.\n- **Lakemoon Slash** (use key, 30 s cooldown): a crescent that deals 900% attack damage to every enemy in front of you, or 1,500% when it hits only one.\n- Summoned at the sacrificial altar with the **Lakeheart Silver Dew**. Owning it grants the title \"湖月誓者\".\n\n## New trail dungeon: Moonsunk Lake\n\n- Follow the moonlit shore through five areas: gather the moon dew, wake the sign stones, cross the lake bridge, defeat the ambush in the reeds and hold against three waves of the drowned dead. Then face the boss, the Silver Oathkeeper.\n- On Demon King or Inferno the boss has a 0.05% chance to drop the Lakeheart Silver Dew, as long as nobody on the server owns the sword.\n- Clear rewards are the same as on the other unique weapons' trails, and dungeon passes can pick this map.\n\n## Equipment fixes\n\n- Fixed **a whole set of armour breaking at once**: one very big hit could break armour at full durability. A hit now takes at most 1% durability from a player's gear and always leaves 1 point, so gear no longer breaks from being hit.\n- Gear with only 1 point of durability left no longer breaks from a hit either.\n- Fixed the **Medallion of Experience** refilling itself after its experience was taken out, which made it endless.\n\n## Affix fixes\n\n- Fixed **True Sword** dealing its delayed damage only once when two blows land at the same moment, such as a warrior's swing and Sword Wave. Every hit now deals its own.\n\n## Uniques\n\n- Unique equipment can now be **enhanced without limit** (the limit was +50). Its potential stays SS. Success rates and the bonus of each enhancement are unchanged.\n\n## New staff affixes\n\n- **Holy Spell Damage**: the same values as the other schools. It counts as healing spell power, so it raises healing too.\n- **Water Spell Damage**: the same values as the other schools.\n- Staffs you already own do not change; only newly found staffs and rerolled affixes can get them.\n\n## Class balance\n\n- War Archer, Tundra Hunter, Pugilist, Bard, Priest and Kung Fu Master: each rank of a class skill talent adds **20%** power, was 10% (ultimates excluded).\n- Earth Mage, Water Mage, Wind Mage and Druid: the class bonus to their own spell power is **+50%**, was +25%.\n- Soul Warden: the class bonus to soul spell power is **+50%**, was +20%.\n- The skill-point skill **Attack** is worth **3 times** as much, like Ranged and the spell power skills (its level 25 milestone goes from +3% to +9% total attack).\n- Druid: **Bramble Shot** and **Bramble Volley** no longer have a cast bar and go off at once; the old cast time is part of the cooldown now (2.2 s and 3.3 s). Number of shots and damage are unchanged.\n- Fixed the \"Spell power ratio\" line of **channelled skills** (beams, storms and the like), which showed too much. It now shows the real value and number of hits, for example 360% × 3 instead of 3600% × 3 for Bramble Volley. **Only the text changed, not the damage.**\n- New skill-point skill **Sign Intensity** for the Witcher.\n- Fixed some attack skills affecting **party members and other players**, such as the Bard's **Crescendo** stunning them. Attack skills that hit directly no longer affect other players. Healing and buffs still work, and PvP opponents are not affected by this change.\n- Fixed the Frost Mage being unable to roll while **Frost Shield** is active.\n- **Harp crossbows** now count as Bard class gear. The bow classes can still use them as before.\n\n## Self-made weapons\n\n- The Construction Cube's **edit mode** can now **rename** a weapon: start editing, change the name on the export page and save. Changing only the name costs 1 level; with changes to the design it stays at 50.\n- A self-made weapon renamed at an **anvil** keeps its moving colors, and a category remodel no longer brings the old name back.\n- **Auto-sell** and the quality sale no longer take self-made weapons.\n- A newly made weapon goes into the **storage** when the main bag has no room for it, and only drops when both are full. Detached gems do the same.\n- Fixed larger designs failing to upload to the server's template library: the size limit is **80 KB**, was 48 KB. A design that is too large now says so instead of claiming that the library is full.\n\n## Character saves\n\n- **Single player**: loading a character and starting a new one no longer have a daily limit or a wait. The server keeps its limit of 3 loads a day, 2 hours apart.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5.6\n\n## 新獨一無二：湖心銀誓（獵魔巫師）\n\n- 傳說銀劍，屬於獵魔巫師的職業裝備。手持時法印強度與腎上腺素獲取提高，對懼銀目標（不死生物等）造成更高傷害。\n- **五印元素**：施放法印時，對命中的目標額外造成一次元素法術傷害（阿爾德大氣、伊格尼火焰、亞登冰霜、亞克西大地）；昆恩改為治療。\n- **雙痕**：施放法印會留下劍痕，最多兩道。近戰命中時消耗較早的一道並觸發它的效果，較晚的一道給予餘痕。\n- **湖月斬**（使用鍵，冷卻 30 秒）：向前方揮出月牙，對每個敵人造成 900% 攻擊傷害；只命中一個敵人時改為 1500%。\n- 以**湖心銀露**在獻祭壇召喚。取得後獲得稱號【湖月誓者】。\n\n## 新流程副本：月沉鏡湖\n\n- 沿著月光下的湖岸前進，依序通過五個區域：收集月露、喚醒印石、走過湖橋、擊倒蘆葦叢的伏兵、守住三波沉湖亡者，最後擊敗首領「守誓銀騎」。\n- 在魔王或煉獄難度擊敗首領，有 0.05% 機率獲得湖心銀露（伺服器上已有湖心銀誓時不會掉落）。\n- 通關獎勵與其他獨一無二武器的流程副本相同，專屬地城券也能指定這張地圖。\n\n## 裝備修正\n\n- 修正**盔甲一瞬間全部碎掉**的問題：承受很高的單次傷害時，滿耐久的盔甲也會直接碎裂。現在玩家的裝備被攻擊時最多減少 1% 耐久，並至少保留 1 點，不會再因為被打而碎裂。\n- 耐久只剩 1 點的裝備，被攻擊時也不會碎裂。\n- 修正**經驗獎章**取出經驗後又自動補滿、可以無限領取經驗的問題。\n\n## 詞綴修正\n\n- 修正**真劍**在兩次攻擊同時命中時（例如戰士的揮砍與劍氣）只觸發一次延遲傷害的問題，現在每次命中都會各自觸發。\n\n## 獨一無二\n\n- 獨一無二裝備現在**可以無限強化**（原本上限為 +50）。潛力值維持 SS，成功率與每次強化的加成不變。\n\n## 法杖新詞綴\n\n- **神聖法術傷害**：與其他系的法術傷害詞綴數值相同，計入治療強度，因此也會提高治療量。\n- **水流法術傷害**：與其他系的法術傷害詞綴數值相同。\n- 已經持有的法杖不會改變，新獲得或重新刷新詞綴的法杖才會抽到。\n\n## 職業平衡\n\n- 戰弓手、凍原獵人、拳王、吟遊詩人、牧師、功夫宗師：職業技能天賦每級的威力加成由 10% 提高為 **20%**（終極技能除外）。\n- 大地法師、水元素法師、風暴法師、德魯伊：職業自帶的本系法術強度由 +25% 提高為 **+50%**。\n- 靈魂守護：職業自帶的靈魂強度由 +20% 提高為 **+50%**。\n- 技能點「**攻擊**」的效果提高為 **3 倍**，與「遠程」及各系法術強度相同（25 級里程碑的總攻擊加成也由 3% 變為 9%）。\n- 德魯伊的**荊棘射擊**與**荊棘凌空**取消讀條，改為瞬間施放，原本的讀條時間併入冷卻（2.2 秒與 3.3 秒）。發數與傷害不變。\n- 修正**引導技能**（射線、風暴等持續施放的技能）說明上的「法強倍率」顯示過高的問題，現在顯示每次命中的實際倍率與次數。例如荊棘凌空由 3600% × 3 改為 360% × 3。**只修正文字，實際傷害沒有改變。**\n- 新增技能點「**法印強度**」，供獵魔巫師使用。\n- 修正部分攻擊技能會對**隊友與其他玩家**生效的問題，例如吟遊詩人的**漸強**會暈眩隊友。現在直接命中的攻擊技能不再影響其他玩家，治療與增益照常生效，PvP 對手不受影響。\n- 修正冰霜法師開啟**寒冰護盾**後無法翻滾的問題。\n- 修正**豎琴弩**沒有被當成吟遊詩人職業裝備的問題，弓系職業仍然可以照常使用。\n\n## 自製武器\n\n- 建構魔方的**編輯模式**現在可以**改名**：進入編輯後到匯出頁修改名稱再儲存。只改名字時只花 1 級經驗，造型也有修改時維持原本的 50 級。\n- 用**鐵砧**改名的專屬武器會保留原本的動態變色，改裝武器種類後名稱也不會再變回舊的。\n- **自動販賣**與品質販賣不再賣掉專屬武器。\n- 製作專屬武器時，主背包放不下會改放進**行囊**，兩邊都滿才會掉在地上。拆下的寶石也一樣。\n- 修正較大的設計無法上傳到伺服器模板庫的問題：大小上限由 48 KB 提高為 **80 KB**。超過上限時會顯示設計太大，不再誤報「模板已滿」。\n\n## 傳承學\n\n- **單人遊戲**讀檔與建立新角色不再有次數限制，也沒有冷卻時間。伺服器維持每天 3 次、每次間隔 2 小時。\n",
+        "zh-Hans": "# Savaru IV v3.5.6\n\n## 新独一无二：湖心银誓（猎魔巫师）\n\n- 传说银剑，属于猎魔巫师的职业装备。手持时法印强度与肾上腺素获取提高，对惧银目标（不死生物等）造成更高伤害。\n- **五印元素**：施放法印时，对命中的目标额外造成一次元素法术伤害（阿尔德大气、伊格尼火焰、亚登冰霜、亚克西大地）；昆恩改为治疗。\n- **双痕**：施放法印会留下剑痕，最多两道。近战命中时消耗较早的一道并触发它的效果，较晚的一道给予余痕。\n- **湖月斩**（使用键，冷却 30 秒）：向前方挥出月牙，对每个敌人造成 900% 攻击伤害；只命中一个敌人时改为 1500%。\n- 以**湖心银露**在献祭坛召唤。取得后获得称号【湖月誓者】。\n\n## 新流程副本：月沉镜湖\n\n- 沿着月光下的湖岸前进，依序通过五个区域：收集月露、唤醒印石、走过湖桥、击倒芦苇丛的伏兵、守住三波沉湖亡者，最后击败首领“守誓银骑”。\n- 在魔王或炼狱难度击败首领，有 0.05% 概率获得湖心银露（服务器上已有湖心银誓时不会掉落）。\n- 通关奖励与其他独一无二武器的流程副本相同，专属地城券也能指定这张地图。\n\n## 装备修正\n\n- 修正**盔甲一瞬间全部碎掉**的问题：承受很高的单次伤害时，满耐久的盔甲也会直接碎裂。现在玩家的装备被攻击时最多减少 1% 耐久，并至少保留 1 点，不会再因为被打而碎裂。\n- 耐久只剩 1 点的装备，被攻击时也不会碎裂。\n- 修正**经验奖章**取出经验后又自动补满、可以无限领取经验的问题。\n\n## 词缀修正\n\n- 修正**真剑**在两次攻击同时命中时（例如战士的挥砍与剑气）只触发一次延迟伤害的问题，现在每次命中都会各自触发。\n\n## 独一无二\n\n- 独一无二装备现在**可以无限强化**（原本上限为 +50）。潜力值维持 SS，成功率与每次强化的加成不变。\n\n## 法杖新词缀\n\n- **神圣法术伤害**：与其他系的法术伤害词缀数值相同，计入治疗强度，因此也会提高治疗量。\n- **水流法术伤害**：与其他系的法术伤害词缀数值相同。\n- 已经持有的法杖不会改变，新获得或重新刷新词缀的法杖才会抽到。\n\n## 职业平衡\n\n- 战弓手、冻原猎人、拳王、吟游诗人、牧师、功夫宗师：职业技能天赋每级的威力加成由 10% 提高为 **20%**（终极技能除外）。\n- 大地法师、水元素法师、风暴法师、德鲁伊：职业自带的本系法术强度由 +25% 提高为 **+50%**。\n- 灵魂守护：职业自带的灵魂强度由 +20% 提高为 **+50%**。\n- 技能点“**攻击**”的效果提高为 **3 倍**，与“远程”及各系法术强度相同（25 级里程碑的总攻击加成也由 3% 变为 9%）。\n- 德鲁伊的**荆棘射击**与**荆棘凌空**取消读条，改为瞬间施放，原本的读条时间并入冷却（2.2 秒与 3.3 秒）。发数与伤害不变。\n- 修正**引导技能**（射线、风暴等持续施放的技能）说明上的“法强倍率”显示过高的问题，现在显示每次命中的实际倍率与次数。例如荆棘凌空由 3600% × 3 改为 360% × 3。**只修正文字，实际伤害没有改变。**\n- 新增技能点“**法印强度**”，供猎魔巫师使用。\n- 修正部分攻击技能会对**队友与其他玩家**生效的问题，例如吟游诗人的**渐强**会晕眩队友。现在直接命中的攻击技能不再影响其他玩家，治疗与增益照常生效，PvP 对手不受影响。\n- 修正冰霜法师打开**寒冰护盾**后无法翻滚的问题。\n- 修正**竖琴弩**没有被当成吟游诗人职业装备的问题，弓系职业仍然可以照常使用。\n\n## 自制武器\n\n- 建构魔方的**编辑模式**现在可以**改名**：进入编辑后到导出页修改名称再保存。只改名字时只花 1 级经验，造型也有修改时维持原本的 50 级。\n- 用**铁砧**改名的专属武器会保留原本的动态变色，改装武器种类后名称也不会再变回旧的。\n- **自动贩卖**与品质贩卖不再卖掉专属武器。\n- 制作专属武器时，主背包放不下会改放进**行囊**，两边都满才会掉在地上。拆下的宝石也一样。\n- 修正较大的设计无法上传到服务器模板库的问题：大小上限由 48 KB 提高为 **80 KB**。超过上限时会显示设计太大，不再误报“模板已满”。\n\n## 传承学\n\n- **单人游戏**读档与创建新角色不再有次数限制，也没有冷却时间。服务器维持每天 3 次、每次间隔 2 小时。\n"
+      }
+    },
     {
       "title": "v3.5.5a",
       "date": "2027-01-01",
@@ -3601,11 +3610,11 @@
       ]
     },
     {
-      "path": "mods/savaru_legacyology-0.5.8.jar",
-      "sha1": "a84266b742a1acf4dcb6d79acd7464046dc9f0f8",
-      "size": 158898,
+      "path": "mods/savaru_legacyology-0.5.9.jar",
+      "sha1": "cdf347e53bc74c4d953128f0f467471ec6e316f7",
+      "size": 158775,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.3/savaru_legacyology-0.5.8.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/savaru_legacyology-0.5.9.jar"
       ]
     },
     {
@@ -4578,11 +4587,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.37.jar",
-      "sha1": "8dac73ce41c5f62fd0f584bb30aa1eb2dc53b727",
-      "size": 684738,
+      "path": "mods/savaru-growthology-0.5.38.jar",
+      "sha1": "c44b214ea9e8f575b357854a1cf3cbbae7c2cee5",
+      "size": 687020,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4a/savaru-growthology-0.5.37.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/savaru-growthology-0.5.38.jar"
       ]
     },
     {
@@ -4618,19 +4627,19 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.19.jar",
-      "sha1": "86e5f3bdbda0f962d93481fdb42d79adfce9fc5d",
-      "size": 1988018,
+      "path": "mods/savaru-affixes-3.18.21.jar",
+      "sha1": "1a15f879fbf794ded7e1584805904ba8503d1ed5",
+      "size": 2034862,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5/savaru-affixes-3.18.19.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/savaru-affixes-3.18.21.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.17.1.jar",
-      "sha1": "5676732fd45ffff9ede23b5169e96888f0cf04ca",
-      "size": 783073,
+      "path": "mods/savaru-dungeonology-1.18.0.jar",
+      "sha1": "199b45705426b1a9e1be1f9f85d36c1afee6b40f",
+      "size": 786001,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5a/savaru-dungeonology-1.17.1.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/savaru-dungeonology-1.18.0.jar"
       ]
     },
     {
@@ -4650,11 +4659,11 @@
       ]
     },
     {
-      "path": "mods/savaru-trading-1.15.2.jar",
-      "sha1": "ffdf96f96761bf981520aefd9c4b89cbd558b784",
-      "size": 218655,
+      "path": "mods/savaru-trading-1.15.3.jar",
+      "sha1": "032e61ef4fa2c9f93f7b8e35fb985365e093022a",
+      "size": 218838,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-trading-1.15.2.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/savaru-trading-1.15.3.jar"
       ]
     },
     {
