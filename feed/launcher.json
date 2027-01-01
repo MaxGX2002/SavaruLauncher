@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2027-01-01T05:48:38.588Z",
+  "generated": "2027-01-01T07:18:20.399Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.5.5",
+    "version": "v3.5.5a",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5/Savaru-IV-v3.5.5.zip",
-      "size": 13697317,
-      "sha1": "c9c3a23dab33c03ae06c5b5afaebdadd74364ab4"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5a/Savaru-IV-v3.5.5a.zip",
+      "size": 13697859,
+      "sha1": "996c56f102ec0b901befbd7eb0c37ce433ef5f66"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5.5a",
+      "date": "2027-01-01",
+      "markdown": "# Savaru IV v3.5.5a hotfix\n\n## Summons\n\n- Players and other players' **summons** no longer hurt each other, in the overworld and in dungeons. Teammates cannot kill your summons, and your summons cannot hurt teammates.\n- Summons of different players no longer hurt each other either.\n- The PvP arena is unchanged: attacks still land there.\n\n## Damage limit\n\nFor Boundless Myth, Holy War and Spring Blossom.\n\n- **Big hits are no longer cut down more than small ones**: every hit counts in full and only the limit per second stays. Classes that hit seldom but hard, such as the lightning mage, are no longer at a disadvantage.\n- Monsters of Boundless Myth can lose up to **20%** of their health per second, was 4%: about 4 seconds at the fastest, was about 24.\n- The Myth Sovereign can lose up to **1%** of its health per second, was about 0.33% (5 minutes at the fastest).\n- 73rd Pillar Demon King, boss fight: one hit can take up to **5%** of the boss's health, was 2%. The limit per second is unchanged.\n\n## New: marks and shields\n\nFor the Holy War king, the Spring Blossom boss and the Myth Sovereign. The boss bar shows both.\n\n- **Marks**: a Priest, Bard, Paladin or Soul Warden who attacks the boss leaves the mark of their class on it for 10 seconds.\n- Each mark gives the whole party **+15%** damage to the boss and raises the limit per second by the same amount. Marks of different classes add up, three at most (+45%). Those four classes get a third of it themselves.\n- **Shield**: at 75%, 50% and 25% health the boss raises a shield and takes no damage. It breaks after 10 hits for each player present, and each player counts once per second. A hit of the four classes above counts as 5.\n- **Shield broken**: for 10 seconds the boss can lose three times as much health per second.\n\n## Boundless Myth\n\n- Fixed a run being **cleared before its boss had appeared**: only defeating the run's own Myth Sovereign clears it now.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5.5a 熱修版\n\n## 召喚物\n\n- 玩家與其他玩家的**召喚物**現在互不傷害，主世界與副本都適用。隊友不會再打死你的召喚物，召喚物也不會打傷隊友。\n- 不同玩家的召喚物之間也互不傷害。\n- PvP 競技場不受影響，仍可互相攻擊。\n\n## 限傷調整\n\n適用於浩瀚神話、聖戰與春之花。\n\n- **取消「單下傷害越高、計入比例越低」的規則**：每一下都完整計算，只保留每秒上限。攻擊次數少但單下很高的職業（例如雷電法師）不再吃虧。\n- 浩瀚神話的怪物每秒最多損失的生命由 4% 提高為 **20%**，最快約 4 秒擊敗（原本約 24 秒）。\n- 神話之主每秒最多損失的生命由約 0.33% 提高為 **1%**（原本最快要 5 分鐘）。\n- 73柱魔王首領戰：每次命中最多扣除的生命由 2% 提高為 **5%**，每秒上限不變。\n\n## 新機制：印記與破盾\n\n適用於聖戰王、春之花首領與神話之主，狀態會顯示在首領血條上。\n\n- **印記**：牧師、吟遊詩人、聖光騎士、靈魂守護攻擊首領時，會留下自己職業的印記，持續 10 秒。\n- 每種印記使全隊對首領的傷害 **+15%**，首領每秒可損失的生命上限也同步提高。不同職業可疊加，最多 3 種（+45%）。這四個職業自己獲得三分之一。\n- **護盾**：首領生命降到 75%、50%、25% 時會升起護盾，期間不會受到傷害。命中「在場人數 × 10」次即可擊破，每位玩家每秒計算 1 次。上述四個職業的命中計為 5 次。\n- **破盾**：護盾擊破後 10 秒內，首領每秒可損失的生命提高為 3 倍。\n\n## 浩瀚神話\n\n- 修正**沒見到首領就通關**的問題：現在只有擊敗這一場自己的「神話之主」才算通關。\n",
+        "zh-Hans": "# Savaru IV v3.5.5a 热修版\n\n## 召唤物\n\n- 玩家与其他玩家的**召唤物**现在互不伤害，主世界与副本都适用。队友不会再打死你的召唤物，召唤物也不会打伤队友。\n- 不同玩家的召唤物之间也互不伤害。\n- PvP 竞技场不受影响，仍可互相攻击。\n\n## 限伤调整\n\n适用于浩瀚神话、圣战与春之花。\n\n- **取消“单下伤害越高、计入比例越低”的规则**：每一下都完整计算，只保留每秒上限。攻击次数少但单下很高的职业（例如雷电法师）不再吃亏。\n- 浩瀚神话的怪物每秒最多损失的生命由 4% 提高为 **20%**，最快约 4 秒击败（原本约 24 秒）。\n- 神话之主每秒最多损失的生命由约 0.33% 提高为 **1%**（原本最快要 5 分钟）。\n- 73柱魔王首领战：每次命中最多扣除的生命由 2% 提高为 **5%**，每秒上限不变。\n\n## 新机制：印记与破盾\n\n适用于圣战王、春之花首领与神话之主，状态会显示在首领血条上。\n\n- **印记**：牧师、吟游诗人、圣光骑士、灵魂守护攻击首领时，会留下自己职业的印记，持续 10 秒。\n- 每种印记使全队对首领的伤害 **+15%**，首领每秒可损失的生命上限也同步提高。不同职业可叠加，最多 3 种（+45%）。这四个职业自己获得三分之一。\n- **护盾**：首领生命降到 75%、50%、25% 时会升起护盾，期间不会受到伤害。命中“在场人数 × 10”次即可击破，每位玩家每秒计算 1 次。上述四个职业的命中计为 5 次。\n- **破盾**：护盾击破后 10 秒内，首领每秒可损失的生命提高为 3 倍。\n\n## 浩瀚神话\n\n- 修正**没见到首领就通关**的问题：现在只有击败这一场自己的“神话之主”才算通关。\n"
+      }
+    },
     {
       "title": "v3.5.5",
       "date": "2027-01-01",
@@ -4617,11 +4626,11 @@
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.17.0.jar",
-      "sha1": "935dbdb56d1bb28fe002842132bcbce7d55e06b2",
-      "size": 777006,
+      "path": "mods/savaru-dungeonology-1.17.1.jar",
+      "sha1": "5676732fd45ffff9ede23b5169e96888f0cf04ca",
+      "size": 783073,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5/savaru-dungeonology-1.17.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5a/savaru-dungeonology-1.17.1.jar"
       ]
     },
     {
