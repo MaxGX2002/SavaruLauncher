@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2026-12-31T19:34:36.719Z",
+  "generated": "2027-01-01T05:48:38.588Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.5.4a",
+    "version": "v3.5.5",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4a/Savaru-IV-v3.5.4a-r2.zip",
-      "size": 13695268,
-      "sha1": "057f4721049d729e3a1e33fa077195236ad9e2da"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5/Savaru-IV-v3.5.5.zip",
+      "size": 13697317,
+      "sha1": "c9c3a23dab33c03ae06c5b5afaebdadd74364ab4"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5.5",
+      "date": "2027-01-01",
+      "markdown": "# Savaru IV v3.5.5\n\n## Compensation\n\n- Every account receives **32 Transcendent Enhancement Stones** (two stacks) once, on logging in to the official server.\n\n## New dungeon: Twin Hearts\n\n- A two-path dungeon for 2 to 4 players on every difficulty. The party splits into a left and a right path, and both meet in the boss room to defeat the **Heartbreaker**.\n- Eight areas. Both sides must finish the same area within 10 seconds of each other to open the gate, or both start it again. Five failures end the run.\n- In the colour area you see the colours the other side has to stand on, so tell each other.\n- The reward is mainly gold: 20 on Easy, 30 on Normal, 50 on Hard, 80 on Boss and 120 on Inferno, paid into the purse.\n\n## New dungeon: Boundless Myth\n\n- A long dungeon for 1 to 10 players with ten areas, open on Inferno only.\n- Every monster is of Holy War grade, five at a time at most. The last boss, the **Myth Sovereign**, is 70 times as strong as the Holy War king, so expect a long fight.\n- Clear reward: 360 gold, 30 Transcendent Enhancement Stones, 12 Infusion Molds, 3 Enhancement Success Tickets, a 5% chance of a Wish Ticket, and more gear than other dungeons.\n- The clear reward is paid **up to 5 times a day per player** and resets at 0:00. You can still enter after that.\n\n## Combat fixes\n\n- Fixed very large hits dealing 0 damage to monsters with high armour, such as the Golden Divine Pig and the Holy War king. Armour now stops at most 80% of the damage. **Players have the same limit**: more than 125 armour no longer blocks very large hits completely.\n- When **Multistrike** lands more than 5 extra strikes at once, they are dealt as 5 bigger ones. **The total damage is unchanged.** This fixes weapons with very many strikes stopping the server.\n\n## Performance\n\n- Fixed the server pausing when the Structure Analyzer adds a gem to a self-made weapon that already holds many gems.\n- Storage terminals are now saved in the background with less repeated work, which shortens the pause at every autosave.\n- Fewer repeated calculations of gem bonuses.\n- The DPS practice ground now removes arrows and projectiles that fly off the field.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5.5\n\n## 補償\n\n- 每個帳號登入後可獲得**超越的強化石 ×32**（兩組），限領一次。\n\n## 新副本：心同道\n\n- 2 至 4 人的雙路流程副本，所有難度都能挑戰。進場後分成左右兩路，各走各的，最後在首領房會合，擊敗「**斷心者**」。\n- 共 8 關。兩邊必須在 10 秒內先後完成同一關，閘門才會開啟，否則兩邊都要重來；整場失敗 5 次就結束。\n- 「配色」關卡中，你看到的是對面要站的顏色，請互相告知。\n- 獎勵以金幣為主：簡單 20、普通 30、困難 50、魔王 80、煉獄 120，直接進錢包。\n\n## 新副本：浩瀚神話\n\n- 1 至 10 人的長流程副本，只開放煉獄難度，共 10 關。\n- 每隻怪物都是聖戰等級，同時最多出現 5 隻。最後的首領「**神話之主**」強度是聖戰王的 70 倍，需要長時間作戰。\n- 通關獎勵：360 金幣、超越的強化石 ×30、灌注模具 ×12、強化成功券 ×3，並有 5% 機率獲得許願券，裝備數量也比其他副本多。\n- 通關獎勵**每人每天最多領 5 次**，每天 0:00 重新計算。次數用完後仍可進場。\n\n## 戰鬥修正\n\n- 修正單次傷害很高時，打在高護甲怪物（例如金神豬、聖戰王）身上反而變成 0 的問題。護甲現在最多減免 80% 傷害。**玩家也適用相同上限**：護甲超過 125 時，不再能完全擋下高額傷害。\n- 「**多重打擊**」一次觸發超過 5 下時，會合併成 5 下結算，**總傷害不變**。修正次數過多的武器讓伺服器停止回應的問題。\n\n## 效能\n\n- 修正在構造解析台替鑲有大量寶石的自製武器新增寶石時，伺服器會停頓的問題。\n- 儲物箱終端改在背景存檔，並減少重複處理，縮短自動存檔時的停頓。\n- 減少寶石加成的重複計算。\n- DPS 練習場會自動清除飛出場外的箭矢與投射物。\n",
+        "zh-Hans": "# Savaru IV v3.5.5\n\n## 补偿\n\n- 每个帐号登录后可获得**超越的强化石 ×32**（两组），限领一次。\n\n## 新副本：心同道\n\n- 2 至 4 人的双路流程副本，所有难度都能挑战。进场后分成左右两路，各走各的，最后在首领房会合，击败“**断心者**”。\n- 共 8 关。两边必须在 10 秒内先后完成同一关，闸门才会打开，否则两边都要重来；整场失败 5 次就结束。\n- “配色”关卡中，你看到的是对面要站的颜色，请互相告知。\n- 奖励以金币为主：简单 20、普通 30、困难 50、魔王 80、炼狱 120，直接进钱包。\n\n## 新副本：浩瀚神话\n\n- 1 至 10 人的长流程副本，只开放炼狱难度，共 10 关。\n- 每只怪物都是圣战等级，同时最多出现 5 只。最后的首领“**神话之主**”强度是圣战王的 70 倍，需要长时间作战。\n- 通关奖励：360 金币、超越的强化石 ×30、灌注模具 ×12、强化成功券 ×3，并有 5% 概率获得许愿券，装备数量也比其他副本多。\n- 通关奖励**每人每天最多领 5 次**，每天 0:00 重新计算。次数用完后仍可进场。\n\n## 战斗修正\n\n- 修正单次伤害很高时，打在高护甲怪物（例如金神猪、圣战王）身上反而变成 0 的问题。护甲现在最多减免 80% 伤害。**玩家也适用相同上限**：护甲超过 125 时，不再能完全挡下高额伤害。\n- “**多重打击**”一次触发超过 5 下时，会合并成 5 下结算，**总伤害不变**。修正次数过多的武器让服务器停止回应的问题。\n\n## 性能\n\n- 修正在构造解析台替镶有大量宝石的自制武器添加宝石时，服务器会停顿的问题。\n- 储物箱终端改在背景存档，并减少重复处理，缩短自动存档时的停顿。\n- 减少宝石加成的重复计算。\n- DPS 练习场会自动清除飞出场外的箭矢与投射物。\n"
+      }
+    },
     {
       "title": "v3.5.4a",
       "date": "2027-01-01",
@@ -4536,11 +4545,11 @@
       ]
     },
     {
-      "path": "mods/savaru-storageology-1.4.4.jar",
-      "sha1": "0e80897e15568999e7a5f47f305a9256da178a54",
-      "size": 137962,
+      "path": "mods/savaru-storageology-1.4.5.jar",
+      "sha1": "5e322409d3bfa6be08e1c66e9e3da060cdfbd93e",
+      "size": 139859,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/savaru-storageology-1.4.4.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5/savaru-storageology-1.4.5.jar"
       ]
     },
     {
@@ -4600,19 +4609,19 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.18.jar",
-      "sha1": "cf2287b342a51da8ecfb3c508c3bd2d1b8d96f88",
-      "size": 1987439,
+      "path": "mods/savaru-affixes-3.18.19.jar",
+      "sha1": "86e5f3bdbda0f962d93481fdb42d79adfce9fc5d",
+      "size": 1988018,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4a/savaru-affixes-3.18.18.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5/savaru-affixes-3.18.19.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.16.1.jar",
-      "sha1": "b7b8c4da9f8374f776d1468bc8d2125472e4b978",
-      "size": 758513,
+      "path": "mods/savaru-dungeonology-1.17.0.jar",
+      "sha1": "935dbdb56d1bb28fe002842132bcbce7d55e06b2",
+      "size": 777006,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.4a/savaru-dungeonology-1.16.1.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.5/savaru-dungeonology-1.17.0.jar"
       ]
     },
     {
