@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "generated": "2027-01-01T19:37:15.850Z",
+  "generated": "2027-01-02T12:11:40.494Z",
   "minecraft": "1.21.1",
   "loader": "0.20.1",
   "pack": {
-    "version": "v3.5.6",
+    "version": "v3.5.7",
     "fileId": 0,
     "zip": {
-      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/Savaru-IV-v3.5.6.zip",
-      "size": 13703282,
-      "sha1": "3cba660c4fbf39d9d2c7bf25bbde2206dc3bf240"
+      "url": "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.7/Savaru-IV-v3.5.7.zip",
+      "size": 13703946,
+      "sha1": "378ffd838963a248b7396a347790f7cc1881f714"
     }
   },
   "recommendedMemoryMb": 8192,
@@ -18,6 +18,15 @@
     "address": "china-sensors.gl.joinmc.link"
   },
   "news": [
+    {
+      "title": "v3.5.7",
+      "date": "2027-01-02",
+      "markdown": "# Savaru IV v3.5.7\n\n## Talent tree fix\n\n- Fixed the **attribute bonuses of the talent tree being three times too high** in v3.5.6. Talents that lower max health were affected too. The server was already repaired on January 2 at 12:15 (UTC+8); this update also fixes **single player**.\n- The tripled skill-point skill \"Attack\" is an intended change and stays.\n- The **luck** talents now give **3 times** as much for good: +0.5 is now +1.5, +3 is +9, +5% is +15% and +15% is +45%.\n- The descriptions of healing power talents now say that they raise **healing and holy** spell power in the Chinese versions. Holy skills have always used healing power for their damage; no value changed.\n\n## Skill effect settings\n\n- A new \"**Skill Effects**\" button at the bottom left of the Options screen sets how many skill particles are drawn for **yourself**, for **other players** and for **monsters and hits**, for a smoother picture.\n- Your own and other players' effects can be set to all, fewer or off. Monster and hit effects can be set to all or fewer, so the warnings of boss attacks stay visible.\n- This only changes your own screen, never the damage.\n\n## Priest\n\n- **Healing skills** also give the target 30% of the heal as max health and 30% as a shield, each up to 30% of its max health, for 10 seconds.\n- Enemies within 8 blocks of the healed one, and enemies hit by a priest's skills, deal **7% less damage every second**, up to 70%. This ends 5 seconds after the last contact. It works on bosses too.\n\n## Stormcaller\n\n- Class trait: **+100% vulnerability chance**. Lightning skills are now reckoned from **170% lightning spell power + 180% of the extra spell damage on vulnerable targets**, times (1 + vulnerability damage).\n- **Lightning Bolt**: 218% → **520%**, 2 → **8** bounces.\n- **Chain Lightning**: 630% → **715%**, 4 → **10** bounces.\n- **Lightning Nova**: 688% → **827%**, radius 6 → **12** blocks.\n- **Static Shield**: 258% → **528%** for each strike back.\n- **Thunderstorm**: 1,048% → **2,086%** a second.\n- **Storm Elemental**: about 970% → **1,268%** a bolt. Its bolts bounce 8 times too.\n- **Lightning Strike** (staff): 859% → **925%**, cooldown 7 → **3** seconds.\n- **Ball Lightning** (staff): zap 115% → **214%**, discharge 430% → **539%**, cooldown 21 → **12** seconds.\n\n## New overflow affixes (accessories)\n\n- **Vulnerability Overflow: Damage**: each 1% vulnerability chance above 100% becomes 6% vulnerability damage.\n- **Vulnerability Overflow: Spells**: each 1% becomes 3% extra spell damage on vulnerable targets.\n- **Vulnerability Overflow: Armor**: each 1% becomes 0.2% armor vulnerability chance.\n- As with the other overflows, only one counts at a time; sneak + right-click an accessory in hand to pick it.\n\n## Lakeheart Silver Oath\n\n- New fixed affixes: **25% Weakpoint Hit Chance, 570% Weakpoint Damage, 120% Mana Blade, 150% True Damage, True Sword and Thorn Cleaver**. A sword that is already owned changes by itself.\n- The cap of the True Damage attribute is **150%**, was 100%.\n\n## Dungeons\n\n- **Retrying** from inside a cleared dungeon no longer has a 5-second countdown. Parties still confirm first.\n- Clearing a dungeon can give a **pottery sherd**: **Hard 10%, Demon King 20%, Inferno 30%**. In the **Structure Analyzer** a sherd strengthens an affix a self-made weapon already has.\n\n## Skill cooldowns, the Attributes page and the Realm Breakthrough\n\n- Fixed skills that looked ready on the skill bar while the server still refused them, for example after a bard's **Encore** shortened an ally's cooldowns. The bar now keeps in step with the server.\n- Long numbers on the Attributes page are shortened, such as 6.04M%. Hover and hold **Shift** for every digit.\n- Fixed Spell Power above 1,000,000% showing as 100 times its real value on that page. Only the display was wrong.\n- The four armour pieces of the **Realm Breakthrough** only need to be **Legendary or better**, was Unrivaled or Strange.\n\n## Self-made weapons\n\n- Fixed the Construction Cube dropping to a few frames a second on the Export page while editing a weapon (since v3.5.6, worse on larger canvases).\n- The short pause after each stroke on a large canvas is gone too.\n\n## Growthology: Endurance becomes Affix Effect\n\n- The Endurance skill is gone. In its place, **Affix Effect** raises **every affix value on the gear you wear and hold by 0.12%** per level, **8.4%** at level 70 and **18%** at level 150, the limit after entering the Divine Realm.\n- Levels already put into Endurance carry over.\n- Curses and on/off affixes (such as True Sword) are not affected. Item tooltips keep showing the original values.\n\n## Off hand\n\n- Fixed Mana Boost, Mana Haste, Spell Charging and Spell Cooldown on a shield not working in the **off hand**. Existing shields do not need to be remade.\n- **Two melee weapons in hand:** the affixes of both now count, each as **the sum of both weapons divided by two**, for the attacks of both hands and for skills. Most affixes of an off-hand weapon, such as the **Blue Rose Sword**, used to do nothing.\n  - An affix only one weapon has is halved as well. On/off affixes, such as True Sword and Thorn Cleaver, work fully when either weapon has them.\n  - High Quality (durability), Wenwu and Poison Nova stay with their own weapon. Quality, enhancement and gems are not affected.\n- Fixed weapons with **Arcblade** never setting off the extra damage and effects of accessories and styles, such as the **Frostbound Loop**. The class splash and the passive of the **White Dragon Bone Claw Scythe** failed for the same reason and work again, as they do for the **Blue Rose Sword** in the main hand and for attacks turned into true damage. Arcblade still deals magic damage.\n\n## Ninja\n\n- **Daggers and sais** from other mods (such as the iron dagger, the iron sai and the Dagger of Greed) now also give a **Ninja** the class bonus.\n- Every class can still use these weapons in full; nothing changes for the others.\n\n## Removed mod\n\n- **Mutant Monsters** has been removed: mutant zombies, mutant creepers and the others no longer appear, and the items of that mod (such as the Hulk Hammer) disappear. Players who were carrying such items receive **5 Enhancement Stones** and **1 Wish Ticket** when they log in.\n- The title quest for 變異剋星 stays and now asks for 50 **husks**. Players who already have the title keep it.\n\n## Descriptions\n\n- **Corrupted** gems now state their penalty: -80% max health while worn, -95% with two or more, on top of the -70% of Eternity.\n- **Multistrike** now explains that it strikes 5 times at most, and that further strikes become a damage bonus on each of the five. The total damage is unchanged.\n",
+      "i18n": {
+        "zh-Hant": "# Savaru IV v3.5.7\n\n## 天賦樹修正\n\n- 修正 v3.5.6 的**天賦樹屬性加成被錯誤放大為 3 倍**的問題，會降低最大生命的天賦也受到影響。伺服器已在 1 月 2 日 12:15 先行修正，本次更新後**單人遊戲**也會恢復正常。\n- 技能點「攻擊」的 3 倍加成是正常調整，維持不變。\n- 天賦樹的**幸運**加成正式提高為原本的 **3 倍**：+0.5 改為 +1.5、+3 改為 +9、+5% 改為 +15%、+15% 改為 +45%。\n- 治療強度類天賦的說明改為「**治療與神聖法術強度**」：神聖技能的傷害同樣吃治療強度，數值沒有改變。\n\n## 技能特效設定\n\n- 「選項」畫面左下角新增「**技能特效**」按鈕，可以分別調整**自己**、**其他玩家**以及**怪物與命中**的粒子特效，減少畫面卡頓。\n- 自己與其他玩家的特效可以選擇全部、減少或關閉；怪物與命中特效可以選擇全部或減少，避免看不到首領招式的預警。\n- 只影響自己的畫面，不影響傷害。\n\n## 牧師\n\n- **回血技能**會額外給目標治療量 30% 的最大生命與 30% 的護盾，各最多為目標最大生命的 30%，持續 10 秒。\n- 回血目標周圍 8 格內的敵人，以及被牧師技能打到的敵人，造成的傷害**每秒降低 7%**，最多降低 70%。停止接觸 5 秒後恢復。對首領同樣有效。\n\n## 雷電法師\n\n- 職業特性：額外 **+100% 易傷機率**。雷電技能的傷害改以「**170% 雷電法術強度＋180% 易傷下法術額外傷害**」計算，再乘上（1＋易傷傷害）。\n- **閃電**：係數 218% → **520%**，彈跳 2 次 → **8 次**。\n- **連鎖閃電**：係數 630% → **715%**，彈跳 4 次 → **10 次**。\n- **閃電新星**：係數 688% → **827%**，範圍 6 格 → **12 格**。\n- **靜電護盾**：每次反擊 258% → **528%**。\n- **雷暴**：每秒 1048% → **2086%**。\n- **風暴元素**：每發約 970% → **1268%**，它的閃電同樣會彈跳 8 次。\n- **雷擊**（法杖）：係數 859% → **925%**，冷卻 7 秒 → **3 秒**。\n- **球狀閃電**（法杖）：打擊 115% → **214%**，放電 430% → **539%**，冷卻 21 秒 → **12 秒**。\n\n## 新溢流詞綴（飾品）\n\n- **易傷溢流・易傷傷害**：易傷機率超過 100% 時，每多 1% 轉換為 6% 易傷傷害。\n- **易傷溢流・法術**：每多 1% 轉換為 3% 易傷下法術額外傷害。\n- **易傷溢流・護甲**：每多 1% 轉換為 0.2% 護甲易傷機率。\n- 與其他溢流相同，同時只有一種溢流生效，可以拿在手上蹲下右鍵指定。\n\n## 湖心銀誓\n\n- 固定詞綴改為：**弱點命中率 25%、弱點傷害 570%、法力之刃 120%、真實傷害 150%、真劍、斬棘**。已經持有的也會自動更新。\n- 「真實傷害」屬性的上限由 100% 提高為 **150%**。\n\n## 地城\n\n- 在已通關的地城裡選擇**重新挑戰**，不再需要等待 5 秒倒數。隊伍仍然需要確認。\n- 通關地城有機率獲得一片**陶片**：**困難 10%、魔王 20%、煉獄 30%**。陶片可以在**構造解析台**強化自製武器既有的詞綴。\n\n## 技能冷卻、屬性頁與境界突破\n\n- 修正技能圖示已經冷卻完畢、實際卻還不能施放的問題（例如吟遊詩人的**安可**縮短隊友冷卻之後）。技能列的冷卻現在會持續與伺服器同步。\n- 成長學「屬性」頁的長數字改為縮寫，例如 604萬%，滑鼠停留時按住 **Shift** 可以看完整數字。\n- 修正「屬性」頁的法術強度超過 100 萬時，顯示成實際 100 倍的問題。只有顯示錯誤，實際數值與傷害不變。\n- **境界突破**的四件護甲條件由「無與倫比或奇異」放寬為「**傳說以上**」。\n\n## 自製武器\n\n- 修正編輯自製武器時，建構魔方的匯出頁會嚴重掉幀的問題（v3.5.6 起，畫布越大越明顯）。\n- 在大畫布上畫完一筆後的短暫停頓也一併改善。\n\n## 成長學：耐力改為詞綴效果\n\n- 技能「耐力」已移除，改為「**詞綴效果**」：每級讓穿戴與手持裝備上的**所有詞綴數值提高 0.12%**，70 級為 **8.4%**，進入神域後的上限 150 級為 **18%**。\n- 原本投入耐力的等級會直接保留，不需要重新分配。\n- 咒詛與開關型詞綴（例如真劍）不受影響；裝備說明仍顯示原本的數值。\n\n## 副手裝備\n\n- 修正盾牌拿在**副手**時，**法力提升、法力急速、法術充能、法術冷卻**沒有生效的問題。現有的盾牌不需重做。\n- **雙持兩把近戰武器**時，兩把的詞綴現在**都會生效**，數值為**兩把相加後除以二**，主手攻擊、副手攻擊與技能都適用（原本副手武器的詞綴大多沒有作用，例如副手的**藍薔薇之劍**）。\n  - 只有其中一把擁有的詞綴，也是除以二；開關型詞綴（例如真劍、斬棘）只要有一把擁有就完整生效。\n  - 高品質（耐久）、文武與群毒仍只屬於原本的武器；品質、強化與寶石不受影響。\n- 修正武器有**魔劍**詞綴時，**霜縛之環**等飾品與招式附帶的傷害與效果不會觸發的問題。職業濺射與**白龍骨爪鐮刀**的被動原本也會因此失效，現在一併恢復；**藍薔薇之劍**在主手，以及攻擊轉為真實傷害時也一樣。魔劍本身仍是魔法傷害。\n\n## 忍者\n\n- 其他模組的**匕首與三叉刺**（例如鐵製匕首、鐵三叉刺、貪婪匕首）由**忍者**使用時，現在也享有忍者的職業加成。\n- 這些武器仍適用全部職業，其他職業的效果不變。\n\n## 移除模組\n\n- 移除「**突變怪物**」（Mutant Monsters）模組：突變殭屍、突變苦力怕等怪物不再出現，該模組的物品（例如巨人之錘）會消失。身上持有該模組物品的玩家，登入後會收到**強化石 5 顆**與**許願券 1 張**作為補償。\n- 稱號任務【變異剋星】保留，條件改為擊殺 50 隻**屍殼**；已經取得稱號的玩家不受影響。\n\n## 說明文字\n\n- **污染**寶石的說明直接寫出數值：穿戴時最大生命 -80%，兩顆以上 -95%，與永恆的 -70% 分開計算。\n- **多重打擊**的說明補充：最多打 5 下，超過的次數會變成每一下的傷害加成，總傷害不變。\n",
+        "zh-Hans": "# Savaru IV v3.5.7\n\n## 天赋树修正\n\n- 修正 v3.5.6 的**天赋树属性加成被错误放大为 3 倍**的问题，会降低最大生命的天赋也受到影响。服务器已在 1 月 2 日 12:15 先行修正，本次更新后**单人游戏**也会恢复正常。\n- 技能点“攻击”的 3 倍加成是正常调整，维持不变。\n- 天赋树的**幸运**加成正式提高为原本的 **3 倍**：+0.5 改为 +1.5、+3 改为 +9、+5% 改为 +15%、+15% 改为 +45%。\n- 治疗强度类天赋的说明改为“**治疗与神圣法术强度**”：神圣技能的伤害同样吃治疗强度，数值没有改变。\n\n## 技能特效设置\n\n- “选项”画面左下角添加“**技能特效**”按钮，可以分别调整**自己**、**其他玩家**以及**怪物与命中**的粒子特效，减少画面卡顿。\n- 自己与其他玩家的特效可以选择全部、减少或关闭；怪物与命中特效可以选择全部或减少，避免看不到首领招式的预警。\n- 只影响自己的画面，不影响伤害。\n\n## 牧师\n\n- **回血技能**会额外给目标治疗量 30% 的最大生命与 30% 的护盾，各最多为目标最大生命的 30%，持续 10 秒。\n- 回血目标周围 8 格内的敌人，以及被牧师技能打到的敌人，造成的伤害**每秒降低 7%**，最多降低 70%。停止接触 5 秒后恢复。对首领同样有效。\n\n## 雷电法师\n\n- 职业特性：额外 **+100% 易伤概率**。雷电技能的伤害改以“**170% 雷电法术强度＋180% 易伤下法术额外伤害**”计算，再乘上（1＋易伤伤害）。\n- **闪电**：系数 218% → **520%**，弹跳 2 次 → **8 次**。\n- **连锁闪电**：系数 630% → **715%**，弹跳 4 次 → **10 次**。\n- **闪电新星**：系数 688% → **827%**，范围 6 格 → **12 格**。\n- **静电护盾**：每次反击 258% → **528%**。\n- **雷暴**：每秒 1048% → **2086%**。\n- **风暴元素**：每发约 970% → **1268%**，它的闪电同样会弹跳 8 次。\n- **雷击**（法杖）：系数 859% → **925%**，冷却 7 秒 → **3 秒**。\n- **球状闪电**（法杖）：打击 115% → **214%**，放电 430% → **539%**，冷却 21 秒 → **12 秒**。\n\n## 新溢流词缀（饰品）\n\n- **易伤溢流・易伤伤害**：易伤概率超过 100% 时，每多 1% 转换为 6% 易伤伤害。\n- **易伤溢流・法术**：每多 1% 转换为 3% 易伤下法术额外伤害。\n- **易伤溢流・护甲**：每多 1% 转换为 0.2% 护甲易伤概率。\n- 与其他溢流相同，同时只有一种溢流生效，可以拿在手上蹲下右键指定。\n\n## 湖心银誓\n\n- 固定词缀改为：**弱点命中率 25%、弱点伤害 570%、法力之刃 120%、真实伤害 150%、真剑、斩棘**。已经持有的也会自动更新。\n- “真实伤害”属性的上限由 100% 提高为 **150%**。\n\n## 地城\n\n- 在已通关的地城里选择**重新挑战**，不再需要等待 5 秒倒数。队伍仍然需要确认。\n- 通关地城有概率获得一片**陶片**：**困难 10%、魔王 20%、炼狱 30%**。陶片可以在**构造解析台**强化自制武器既有的词缀。\n\n## 技能冷却、属性页与境界突破\n\n- 修正技能图标已经冷却完毕、实际却还不能施放的问题（例如吟游诗人的**安可**缩短队友冷却之后）。技能列的冷却现在会持续与服务器同步。\n- 成长学“属性”页的长数字改为缩写，例如 604万%，鼠标停留时按住 **Shift** 可以看完整数字。\n- 修正“属性”页的法术强度超过 100 万时，显示成实际 100 倍的问题。只有显示错误，实际数值与伤害不变。\n- **境界突破**的四件护甲条件由“无与伦比或奇异”放宽为“**传说以上**”。\n\n## 自制武器\n\n- 修正编辑自制武器时，建构魔方的导出页会严重掉帧的问题（v3.5.6 起，画布越大越明显）。\n- 在大画布上画完一笔后的短暂停顿也一并改善。\n\n## 成长学：耐力改为词缀效果\n\n- 技能“耐力”已移除，改为“**词缀效果**”：每级让穿戴与手持装备上的**所有词缀数值提高 0.12%**，70 级为 **8.4%**，进入神域后的上限 150 级为 **18%**。\n- 原本投入耐力的等级会直接保留，不需要重新分配。\n- 咒诅与开关型词缀（例如真剑）不受影响；装备说明仍显示原本的数值。\n\n## 副手装备\n\n- 修正盾牌拿在**副手**时，**法力提升、法力急速、法术充能、法术冷却**没有生效的问题。现有的盾牌不需重做。\n- **双持两把近战武器**时，两把的词缀现在**都会生效**，数值为**两把相加后除以二**，主手攻击、副手攻击与技能都适用（原本副手武器的词缀大多没有作用，例如副手的**蓝蔷薇之剑**）。\n  - 只有其中一把拥有的词缀，也是除以二；开关型词缀（例如真剑、斩棘）只要有一把拥有就完整生效。\n  - 高品质（耐久）、文武与群毒仍只属于原本的武器；品质、强化与宝石不受影响。\n- 修正武器有**魔剑**词缀时，**霜缚之环**等饰品与招式附带的伤害与效果不会触发的问题。职业溅射与**白龙骨爪镰刀**的被动原本也会因此失效，现在一并恢复；**蓝蔷薇之剑**在主手，以及攻击转为真实伤害时也一样。魔剑本身仍是魔法伤害。\n\n## 忍者\n\n- 其他模组的**匕首与三叉刺**（例如铁制匕首、铁三叉刺、贪婪匕首）由**忍者**使用时，现在也享有忍者的职业加成。\n- 这些武器仍适用全部职业，其他职业的效果不变。\n\n## 移除模组\n\n- 移除“**突变怪物**”（Mutant Monsters）模组：突变僵尸、突变苦力怕等怪物不再出现，该模组的物品（例如巨人之锤）会消失。身上持有该模组物品的玩家，登录后会收到**强化石 5 颗**与**许愿券 1 张**作为补偿。\n- 称号任务【变异克星】保留，条件改为击杀 50 只**尸壳**；已经取得称号的玩家不受影响。\n\n## 说明文字\n\n- **污染**宝石的说明直接写出数值：穿戴时最大生命 -80%，两颗以上 -95%，与永恒的 -70% 分开计算。\n- **多重打击**的说明补充：最多打 5 下，超过的次数会变成每一下的伤害加成，总伤害不变。\n"
+      }
+    },
     {
       "title": "v3.5.6",
       "date": "2027-01-02",
@@ -3091,15 +3100,6 @@
       ]
     },
     {
-      "path": "mods/MutantMonsters-v21.1.1-1.21.1-Fabric.jar",
-      "sha1": "ea07a218e3c5a7e342505d33ca19d896ba5afd53",
-      "size": 1318293,
-      "urls": [
-        "https://cdn.modrinth.com/data/derP0ten/versions/2Sdb5JWj/MutantMonsters-v21.1.1-1.21.1-Fabric.jar",
-        "https://mediafilez.forgecdn.net/files/7232/508/MutantMonsters-v21.1.1-1.21.1-Fabric.jar"
-      ]
-    },
-    {
       "path": "mods/mythicmetals-0.24.6+1.21.jar",
       "sha1": "1fc7d7664da5228cf6bc11bf48be3049c817d2e4",
       "size": 3354014,
@@ -4587,11 +4587,11 @@
       ]
     },
     {
-      "path": "mods/savaru-growthology-0.5.38.jar",
-      "sha1": "c44b214ea9e8f575b357854a1cf3cbbae7c2cee5",
-      "size": 687020,
+      "path": "mods/savaru-growthology-0.5.39.jar",
+      "sha1": "414dcd90e14fcf81c81e58457338160dcc18f5ab",
+      "size": 710701,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/savaru-growthology-0.5.38.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.7/savaru-growthology-0.5.39.jar"
       ]
     },
     {
@@ -4611,11 +4611,11 @@
       ]
     },
     {
-      "path": "mods/svr-quests-0.7.20.jar",
-      "sha1": "dc7235bd1bfaf29f680281f9dea15256d8ce4c78",
-      "size": 925051,
+      "path": "mods/svr-quests-0.7.21.jar",
+      "sha1": "4ac1a20495dee22944ed9d5458fa0b0043ef6a4e",
+      "size": 925064,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.2/svr-quests-0.7.20.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.7/svr-quests-0.7.21.jar"
       ]
     },
     {
@@ -4627,19 +4627,19 @@
       ]
     },
     {
-      "path": "mods/savaru-affixes-3.18.21.jar",
-      "sha1": "1a15f879fbf794ded7e1584805904ba8503d1ed5",
-      "size": 2034862,
+      "path": "mods/savaru-affixes-3.18.22.jar",
+      "sha1": "0224c557e756b10778d4d18c690ed07414810e9b",
+      "size": 2047760,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/savaru-affixes-3.18.21.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.7/savaru-affixes-3.18.22.jar"
       ]
     },
     {
-      "path": "mods/savaru-dungeonology-1.18.0.jar",
-      "sha1": "199b45705426b1a9e1be1f9f85d36c1afee6b40f",
-      "size": 786001,
+      "path": "mods/savaru-dungeonology-1.18.1.jar",
+      "sha1": "dc0313b623c3c4268afd32e7466e87a71a41ba53",
+      "size": 786906,
       "urls": [
-        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.6/savaru-dungeonology-1.18.0.jar"
+        "https://github.com/MaxGX2002/SavaruLauncher/releases/download/pack-v3.5.7/savaru-dungeonology-1.18.1.jar"
       ]
     },
     {
